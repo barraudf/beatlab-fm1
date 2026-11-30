@@ -1,0 +1,6 @@
+dist/
+assets/sloop/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

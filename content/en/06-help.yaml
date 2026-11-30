@@ -1,0 +1,139 @@
+part: 6
+pages:
+
+- title: HELP! Fix-it page
+  lead: Something weird happening? Find it here.
+  blocks:
+  - table:
+      style: help
+      rows:
+      - ["Everything's confusing and I'm lost in some screen", "Tap [btn:HOME]. You're back on the TRACKS screen. Always works."]
+      - ["No sound at all", "Turn up [knob:MASTER]. Hold [btn:GLO] and check nothing is muted (lit MUTE tiles). Headphones plugged in?"]
+      - ["The keys do strange things, a button is blinking", "A layer is locked. Tap [btn:HOME] to unlock it."]
+      - ["The black keys make no sound", "Chords or magic keys are on. Hold [btn:SEL]: [knob:KNOB 1] to [scr:OFF] and [knob:KNOB 3] to [scr:OFF]. (Or that's how you set it. Then it's fine!)"]
+      - ["One key plays a whole chord", "Chord mode is on: hold [btn:SEL], [knob:KNOB 1] to [scr:OFF]. Or it's a STAB sound."]
+      - ["I recorded something horrible", "[btn:EDIT] + [btn:OCT-] = undo. Or hold [btn:REC] 2 seconds to clear the track."]
+      - ["It's recording and I don't want it to", "The REC light is on. Tap [btn:REC] to stop recording."]
+      - ["My notes moved a tiny bit after recording", "That's normal. The FM-1 snaps them onto the beat so they sound tight."]
+      - ["A sound I tweaked sounds awful now", "Turn [knob:PRESETS] one click away and back. It reloads."]
+      - ["The screen says [scr:STOP THE SONG FIRST]", "Press [btn:PLAY] to stop, then try again."]
+      - ["The screen says [scr:EMPTY SECTION: REC]", "That section has nothing saved in it. Save a loop there first ([btn:SAVE] + [w:5]–[w:8])."]
+      - ["The screen says [scr:AGAIN: …]", "It wants you to be sure. Turn the knob one more click to do it, or leave it to cancel."]
+      - ["The FM-1 won't switch on", "Charge it with the USB-C cable."]
+      - ["Buttons or knobs do the wrong thing", "Get a grown-up and show them the next page."]
+
+- title: For grown-ups
+  lead: >-
+    A few things a parent might need. The full reference is the SLOOP guide on GitHub
+    (isod89/sloop-fm1, GUIDE.md).
+  blocks:
+  - cols:
+      left:
+      - h3: Backups and multiple songs
+      - p: >-
+          The FM-1 holds one song (sections A–D). To keep more, open the web editor in Chrome or
+          Edge on a computer, plug the FM-1 in by USB-C (a data cable, no hub) and press **Connect**:
+      - url: isod89.github.io/sloop-fm1/webapp/editor/
+      - p: >-
+          Projects → Backup → **Save a backup** writes everything to one file. **Restore** puts a
+          file back (stop playback first). Save a backup before any firmware update.
+      - h3: Recording his tracks
+      - p: >-
+          Over USB the FM-1 shows up as an audio input called **Felucca**. Record it in GarageBand,
+          Audacity or similar. Keep MASTER well up, or set HOME menu (hold HOME) → AUDIO → USB AUDIO to FULL.
+      - h3: Version
+      - p: Hold HOME → SYSTEM → ABOUT. This book was written for SLOOP 2.8.5.
+      right:
+      - h3: Rescue
+      - table:
+          rows:
+          - ["Buttons/knobs misbehave", "Hold OCT− and OCT+ while switching on: hardware calibration. Or HOME menu → SYSTEM → HARDWARE CALIBRATION."]
+          - ["SLOOP won't start", "Hold OCT− while switching on (USB RESCUE), then reinstall from isod89.github.io/sloop-fm1"]
+          - ["Install stopped half-way", "Press INSTALL again on the installer page."]
+          - ["Accidental \"UPDATE MODE\"", "Holding OCT− and OCT+ for 5 s while stopped starts it. Let go during the countdown to cancel."]
+      - h3: Useful settings (hold HOME)
+      - p: >-
+          **SCREEN → COLOR** changes the screen palette. **LIGHTS** sets the key lights.
+          **AUDIO → SPEAKER LOWCUT** stops the little speaker from distorting on big bass.
+      - h3: Back to stock firmware
+      - p: >-
+          Use M-VAVE's M-UPGRADE tool with the official FM-1 firmware. Details are in the SLOOP
+          guide, section 25.
+  - note: >-
+      SLOOP is free, open-source firmware by isod89, based on Felucca by Leo Kuroshita / Hügelton
+      Instruments. M-VAVE and FM-1 are trademarks of their owners. Screen images are from the
+      SLOOP project.
+
+- title: Cheat sheet
+  blocks:
+  - cols:
+      left:
+      - h3: Buttons on their own
+      - table:
+          style: cs
+          rows:
+          - ["[btn:PLAY]", "start / stop"]
+          - ["[btn:REC]", "record now / stop recording"]
+          - ["hold [btn:REC] 2 s", "clear this track"]
+          - ["[btn:HOME]", "back to TRACKS"]
+          - ["[btn:OCT-] [btn:OCT+]", "octave down / up (both: middle)"]
+          - ["[btn:SEQ] on drums", "the beat grid (again: kit, sound)"]
+          - ["[btn:SAVE] on TRACKS", "SONG screen"]
+      - h3: Knobs
+      - table:
+          style: cs
+          rows:
+          - ["[knob:ALGORITHM]", "pick track 1–4"]
+          - ["[knob:PRESETS]", "sound / drum kit"]
+          - ["[knob:SELECT]", "tempo (on TRACKS)"]
+          - ["[knob:MASTER]", "volume"]
+          - ["[knob:KNOB 1] on TRACKS", "swing"]
+          - ["[knob:KNOB 2] on TRACKS", "track volume"]
+      - h3: Fix it
+      - table:
+          style: cs
+          rows:
+          - ["[btn:EDIT] + [btn:OCT-]", "UNDO"]
+          - ["[btn:EDIT] + [btn:OCT+]", "redo"]
+          - ["[btn:EDIT] + key", "erase that drum / note"]
+          - ["SAVE pages → TOOLS → NEW", "fresh empty loop"]
+      right:
+      - h3: Hold + …
+      - table:
+          style: cs
+          rows:
+          - ["[btn:FX] + key", "punch-in effect"]
+          - ["[btn:FX] + [knob:KNOB 1]", "DJ filter"]
+          - ["[btn:FX] + [knob:KNOB 3]", "duck / pump"]
+          - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "reverb / echo throw"]
+          - ["[btn:ARP] + key", "drum roll / note repeat"]
+          - ["[btn:SEQ] + key", "switch a step on / off"]
+          - ["[btn:SEQ] + [knob:KNOB 2]", "step speed (DIV)"]
+          - ["[btn:SEQ] + [knob:KNOB 4]", "how many steps"]
+          - ["[btn:SEL] + key", "key of the song"]
+          - ["[btn:SEL] + [knob:KNOB 1]", "chords"]
+          - ["[btn:SEL] + [knob:KNOB 2]", "scale"]
+          - ["[btn:SEL] + [knob:KNOB 3]", "magic keys (WHITE)"]
+          - ["[btn:GLO] + [w:1]–[w:4]", "mute"]
+          - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
+          - ["[btn:GLO] + [w:9]", "fill"]
+          - ["[btn:GLO] + [w:16]", "tap tempo"]
+          - ["[btn:SAVE] + [w:1]–[w:4]", "play section A–D"]
+          - ["[btn:SAVE] + [w:5]–[w:8]", "save section A–D"]
+          - ["[btn:SAVE] + [w:13]", "loop ↔ song mode"]
+          - ["[btn:SAVE] + [w:14]", "record song order"]
+          - ["any layer + [btn:HOME]", "lock it open"]
+
+- title: "Cheat sheet: keys"
+  blocks:
+  - h3: Drum sounds (track 4)
+  - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
+  - note: Labels above the black keys = which drum they pick on the beat grid.
+  - h3: Punch-in effects (hold FX)
+  - fxkeys: true
+  - h3: Tempos
+  - tempos: [[Hip hop, 85–95], [House, 120–126], [Techno, 125–135], [Dubstep, "140"], [Trap, "140"], [Drum & bass, 170–176]]
+  - h3: Magic keys (key C, MIN, WHITE)
+  - p: >-
+      [w:5] and [w:12] = home notes. Chords: [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm ·
+      [w:9] Gm · [w:10] A♭ · [w:11] B♭

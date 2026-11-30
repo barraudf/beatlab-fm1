@@ -1,0 +1,202 @@
+part: 5
+pages:
+
+- layout: opener
+  title: Songs
+  sub: A loop is cool. A SONG takes people on a journey.
+  learn:
+  - "Understand sections: intro, build, drop, outro"
+  - Save loops into slots A, B, C and D
+  - Change and fix a saved loop
+  - Play your song live or record the order
+  - Start fresh
+
+- title: How songs work
+  lead: >-
+    A song is a few loops played in order. The FM-1 has 4 slots for loops, called **sections**:
+    **A**, **B**, **C** and **D**.
+  blocks:
+  - sections:
+    - {letter: A, name: INTRO, hint: just drums & chords}
+    - {letter: B, name: BUILD, hint: "add bass, filter up"}
+    - {letter: C, name: DROP, hint: everything!}
+    - {letter: D, name: BREAK, hint: "no drums, chill"}
+  - h3: "Then a song might go:"
+  - songline: [[A, 4 bars], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - h3: "The trick: build the DROP first"
+  - p: >-
+      Make your biggest, best loop first: beat, bass, chords, melody. Then make the other sections
+      by **taking things away**. Way easier than starting from nothing each time.
+  - cols:
+      left:
+      - tip:
+          title: YOUR WORKING LOOP
+          body: >-
+            What you're playing and editing right now is your **working loop**. Sections A–D are
+            like save slots in a game. You copy your loop into a slot, and you can load a slot back
+            into your loop.
+      right:
+      - oops:
+          title: ONE SONG AT A TIME
+          body: >-
+            The FM-1 holds one song (four sections). Want to keep a finished song and start a new
+            one? Ask a grown-up to save a backup on the computer (see the back of this book).
+
+- title: Save your loops
+  lead: Hold [btn:SAVE] and the top two rows of keys become your section buttons.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: save-layer, width: 60mm, caption: "Holding SAVE: row 1 plays A–D, row 2 saves A–D."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]", "**Save** your loop into A, B, C, D"]
+          - ["[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]", "**Play** section A, B, C, D"]
+          - ["[btn:SAVE] + [w:13]", "Switch **loop** ↔ **song** mode"]
+          - ["[btn:SAVE] + [w:14]", "**Record** the song order"]
+          - ["[btn:SAVE] + [w:16]", "The **SONG** screen"]
+  - h3: Make sections from your drop
+  - steps:
+    - hold: "[btn:SAVE] + [w:7]: your full loop is saved as **C** (the drop). The screen says [scr:SAVE C]."
+    - hold: >-
+        Make the **intro**: stop, pick track 4 and erase the kick ([btn:EDIT] + [w:1]) and clear
+        the bass (track 1, hold [btn:REC]). Then [btn:SAVE] + [w:5] to save it as **A**.
+    - hold: >-
+        [btn:SAVE] + [w:3] (while stopped) loads the drop back. Change it into a **build**.
+        Save with [btn:SAVE] + [w:6] as **B**.
+    - hold: "Load C again, clear the drums (track 4, hold [btn:REC]). Save with [btn:SAVE] + [w:8] as **D**."
+  - oops:
+      title: SAVING OVER A SECTION
+      body: >-
+        If a slot already has something in it, the FM-1 asks you to be sure: press the same key
+        **again within 3 seconds** to save over it.
+
+- title: Change a saved loop
+  lead: Already saved section B, but want to fix it? Load it, change it, save it back.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: save-layer
+          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 press", "4 SAVE hold @640,522", "4 W6 press"]
+          lit: {W2: green, W6: green}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] to **stop**."
+        - hold: "[btn:SAVE] + [w:2]. Section B is now your working loop."
+        - press: "Change anything: drums, bass, sounds, effects, tempo."
+        - hold: "[btn:SAVE] + [w:6], then press [w:6] again within 3 seconds. B is updated!"
+  - h3: Switching loops live
+  - p: >-
+      While the music plays, [btn:SAVE] + [w:1]–[w:4] jumps to another section. It waits until the
+      end of the bar, so it's always in time. This is how you **perform** a song.
+  - tip:
+      title: QUICK CHAIN
+      body: >-
+        Keep [btn:SAVE] held and tap several section keys, like [w:1] [w:1] [w:2] [w:3]. Let go.
+        The FM-1 plays them in that order, round and round: A A B C A A B C…
+  - oops:
+      title: CAN'T CHANGE IT?
+      body: >-
+        If the screen says [scr:STOP THE SONG FIRST], press [btn:PLAY] to stop. Some changes only
+        work when the music is stopped.
+
+- title: Put your song in order
+  lead: Two ways to set the order of your song. Use whichever you like.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          title: "WAY 1: PLAY IT"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] your music."
+              - hold: "[btn:SAVE] + [w:14]. From the next bar, the FM-1 writes down everything you play."
+              - hold: "Switch sections with [btn:SAVE] + [w:1]–[w:4], whenever you want."
+              - tap: "[btn:PLAY] to stop. Your song is saved."
+      right:
+      - bigcard:
+          title: "WAY 2: WRITE IT"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] to stop. Go to [scr:TRACKS] ([btn:HOME]), then tap [btn:SAVE]. The SONG screen opens."
+              - turn: "[knob:KNOB 4] sets how many parts your song has (up to 16)."
+              - turn: >-
+                  [knob:KNOB 1] picks a part. [knob:KNOB 2] picks its section (A–D).
+                  [knob:KNOB 3] picks how many bars.
+              - tap: "[btn:SAVE] to save the song."
+  - h3: Play your song
+  - panel:
+      width: 78%
+      tags: true
+      marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
+      lit: {W13: yellow}
+  - p: >-
+      Hold [btn:SAVE], press [w:13]: the screen switches to **song** mode. Press [btn:PLAY]: your
+      whole song plays from start to end! Do [btn:SAVE] + [w:13] again to go back to **loop** mode.
+
+- title: Start fresh
+  lead: Want a brand new, empty loop? Here's how. Your saved sections A–D are **kept safe**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 PLAY tap", "2 GLO tap", "3 SAVE tap", "4 SELECT turn", "5 K4 turn"]}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] to stop the music."
+        - tap: "[btn:GLO] (any page will do; we just need to leave the TRACKS screen)."
+        - tap: "[btn:SAVE]. The SAVE pages open."
+        - turn: "[knob:SELECT] until the top of the screen says [scr:TOOLS]."
+        - turn: >-
+            [knob:KNOB 4] (NEW) one click. The screen says [scr:AGAIN: NEW]. Turn it **one more
+            click** straight away.
+      - p: Done! Four empty tracks with the starting sounds, at 90 BPM.
+  - cards:
+    - title: Just one track?
+      body: Hold [btn:REC] for 2 seconds. Only the track you picked is cleared.
+    - title: Just one drum?
+      body: "Stopped: hold [btn:EDIT] and press the drum's key. Gone from the whole beat."
+    - title: Oops, wrong one!
+      body: "[btn:EDIT] + [btn:OCT-] undoes it. Do it straight away."
+  - oops:
+      title: BE CAREFUL
+      body: >-
+        Before starting fresh, save anything you love into a section. NEW only keeps what's in
+        A, B, C and D.
+
+- kicker: FINAL MISSION
+  title: Make a whole track
+  lead: >-
+    You know everything you need. Plan your track here, then make it. Fill this page in with a pencil!
+  blocks:
+  - plan:
+    - "Track name:"
+    - ["Style:", "Tempo:"]
+    - "Drum kit:"
+    - "Bass sound (1):"
+    - "Chord sound (2):"
+    - "Melody sound (3):"
+  - h3: Song order (write a section and bars in each box)
+  - slots: {count: 8, label: bars}
+  - mission:
+      title: The big one
+      items:
+      - Build the DROP loop and save it as C.
+      - Make A, B and D by taking things away.
+      - Put the song in order and save it.
+      - Play it in song mode from start to finish.
+      - Play it for your family. Take a bow.
+  - cert:
+      title: ★ CERTIFIED PRODUCER ★
+      line: "Signed: ______________________ &nbsp;&nbsp; Date: ____________"

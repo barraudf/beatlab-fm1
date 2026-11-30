@@ -1,0 +1,192 @@
+part: 1
+pages:
+
+- layout: opener
+  title: Meet your<br>FM-1
+  sub: A tiny music studio that fits in your backpack.
+  learn:
+  - Turn it on and find every button
+  - Learn the four coloured tracks
+  - "Discover the big secret: TAP vs HOLD"
+  - Play drums and synths for the first time
+
+- title: Meet the FM-1
+  lead: Here's every control. Don't try to remember it all. You'll learn them one at a time.
+  blocks:
+  - panel:
+      view: labels
+      screen: live-tracks
+      callouts:   # [control, label, label x, label y, text anchor]
+      - [MASTER, Volume, 30, 262, end]
+      - [SELECT, Tempo, 30, 310, end]
+      - [PRESETS, Sounds & kits, 30, 380, end]
+      - [ALGORITHM, Pick a track, 30, 440, end]
+      - [OCT-, Octave, 30, 500, end]
+      - [SCREEN, Screen, 395, 225, middle]
+      - [K4, 4 knobs, 975, 290, start]
+      - [GLO, Buttons, 975, 400, start]
+      - [REC, REC + PLAY, 975, 473, start]
+      - [B11, Black keys, 975, 585, start]
+      - [W16, White keys, 975, 668, start]
+  - cols:
+      left:
+      - h3: Knobs (the round ones)
+      - text: |
+          [knob:MASTER] is the **volume**. [knob:ALGORITHM] picks which **track** you're playing.
+          [knob:PRESETS] picks the **sound**. [knob:SELECT] sets the **tempo** (how fast).
+
+          [knob:KNOB 1] to [knob:KNOB 4] change whatever the four little dials at the bottom of the
+          screen say. Their job changes on every screen!
+      right:
+      - h3: Buttons
+      - p: >-
+          [btn:PLAY] starts and stops. [btn:REC] records. [btn:HOME] always takes you back to the
+          main screen. The other buttons open tools you'll meet in this book.
+      - h3: Keys
+      - p: The keys play notes and drums. But they also do LOTS of other jobs. You'll see.
+
+- title: Know your keys
+  lead: >-
+    This book talks about keys by **number**. White keys are 1 to 16, from left to right.
+    Black keys are B1 to B11.
+  blocks:
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers}
+  - cols:
+      left:
+      - tip:
+          title: FIND KEYS WITHOUT LOOKING
+          body: >-
+            See the little dots between some white keys? They split the 16 white keys into
+            **4 groups of 4**: 1–4, 5–8, 9–12, 13–16. Musicians count in fours, so this is super handy.
+      right:
+      - oops:
+          title: IGNORE THE PRINTED WORDS
+          body: >-
+            Under the black keys it says things like **OP1**, **PIT** and **POLY**. Those are for
+            the FM-1's old software. Your FM-1 runs **SLOOP**, which uses the keys differently.
+            Just use the numbers in this book.
+  - h3: Write the numbers on stickers?
+  - p: >-
+      If you want, stick tiny number labels above the white keys (1 to 16). Lots of real
+      producers label their gear.
+
+- title: Switch it on
+  blocks:
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - press: Slide the **power switch** on the back of the FM-1 (next to the USB-C socket).
+        - look: The SLOOP sailboat logo appears, then the main screen. It's called the [scr:TRACKS] screen.
+        - turn: Turn [knob:MASTER] to about halfway. That's the volume.
+        - press: Press some white keys. You're playing music!
+      - oops:
+          title: NOTHING HAPPENS?
+          body: |
+            The battery might be flat. Plug the USB-C cable into a charger or computer and try again.
+
+            No sound? Turn MASTER up. Headphones plugged in? The sound goes there instead of the speaker.
+      right:
+      - panel: {marks: ["1 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - tip:
+          title: IT REMEMBERS
+          body: >-
+            When you stop playing, the FM-1 saves your music by itself after a few seconds.
+            Switch off, switch on: everything is still there.
+
+- title: The four tracks
+  lead: The FM-1 is like a band with **4 players**. Each one is called a **track** and has its own colour.
+  blocks:
+  - tracks:
+    - {name: BLUE, kind: a synth, hint: great for bass}
+    - {name: GREEN, kind: a synth, hint: great for chords}
+    - {name: YELLOW, kind: a synth, hint: great for melody}
+    - {name: ORANGE, kind: the drums!, hint: 16 drum sounds}
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: live-tracks
+          width: 66mm
+          caption: "The TRACKS screen: four tracks, one per row. The highlighted one is the one you're playing."
+      right:
+      - steps:
+        - turn: Turn [knob:ALGORITHM] to choose a track. The screen changes colour to match.
+        - press: Play the keys. You hear **that** track's sound.
+        - turn: Turn [knob:PRESETS] to change the sound of the track. There are over 150!
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: live-tracks}
+  - note: >-
+      The screens in this book come from the people who made SLOOP. Yours might use CAPITAL
+      LETTERS or look a tiny bit different. It's the same thing.
+
+- title: "The big secret: TAP or HOLD"
+  lead: Every button does **two different jobs**. It depends on how you press it.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          colour: tap
+          title: TAP
+          body: |
+            Press and let go quickly.
+
+            It opens **pages** of settings on the screen. Tap again for the next page.
+
+            [btn:HOME] takes you back.
+      right:
+      - bigcard:
+          colour: hold
+          title: HOLD
+          body: |
+            Keep your finger on it.
+
+            The keys and knobs get **new jobs** while you hold. This is called a **layer**.
+            Let go and everything goes back to normal.
+  - h3: "Try it: the mixer layer"
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      right:
+      - steps:
+        - hold: "[btn:GLO]. The screen shows 16 tiles. One tile for each white key."
+        - press: While holding, press [w:4]. The drums go silent (**mute**).
+        - press: Press [w:4] again. They come back.
+        - say: Let go of [btn:GLO]. Normal again!
+      - tip:
+          title: LOCK A LAYER
+          body: >-
+            Need both hands? Hold a layer button and **tap** [btn:HOME]. The layer stays open
+            (the screen says [scr:LOCK]). Tap [btn:HOME] again to unlock.
+
+- title: First jam
+  lead: Before you make anything, just play. Every sound in the FM-1 is waiting to be found.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: The drum track
+      - steps:
+        - turn: "[knob:ALGORITHM] to track **4** (orange)."
+        - press: Every white key is a different drum. [w:1] is a kick, [w:3] is a snare, [w:5] is a hi-hat.
+        - turn: "[knob:PRESETS] picks a different **drum kit**. Try [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
+      - h3: The synths
+      - steps:
+          start: 4
+          items:
+          - turn: "[knob:ALGORITHM] to track **1**, **2** or **3**."
+          - turn: "[knob:PRESETS]: basses, pianos, pads, leads, bells, weird noises…"
+          - tap: "[btn:OCT-] / [btn:OCT+] move the keys lower or higher. Tap both together to go back to the middle."
+      right:
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: live-tracks}
+      - tip:
+          title: THE HOLD-A-KEY TRICK
+          body: >-
+            On the drum track, hold [btn:OCT-] while you hit a drum for a **soft** hit.
+            Hold [btn:OCT+] for a **HARD** hit.
+  - mission:
+      title: Sound explorer
+      items:
+      - "Find 3 drum kits you like. Write them here: ______________________"
+      - Find a bass sound that makes the speaker wobble.
+      - "Find the weirdest sound in the FM-1. (Hint: look for SCRATCH, ROBOT or RISER.)"

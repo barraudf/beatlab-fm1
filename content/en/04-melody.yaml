@@ -1,0 +1,357 @@
+part: 4
+pages:
+
+- layout: opener
+  title: Melody
+  sub: Basslines, chords and tunes. This is where beats become MUSIC.
+  learn:
+  - Pick bass, chord and lead sounds
+  - Use the magic keys so every note fits
+  - Record a bassline
+  - Play big chords with one finger
+  - Make a wobble bass
+
+- title: Synth sounds
+  lead: >-
+    Tracks 1, 2 and 3 are synths. Here's a good way to use them: **1 = bass**, **2 = chords**,
+    **3 = melody**.
+  blocks:
+  - soundtab:
+      head: [1 · BASS, 2 · CHORDS, 3 · MELODY]
+      rows:
+      - [Techno, [ACID 303, MONO BASS], [RAVE STAB, DUB CHORD], [FM PLUCK, SUPERSAW]]
+      - [Dubstep, [WOBBLE, SUB BASS], [DARK STR, ATMOS PAD], [HOOVER, SYNC LEAD]]
+      - [Drum & bass, [REESE, SUB BASS], [WARM PAD, RHODES], [GLASS BELL, PWM LEAD]]
+      - [Chill, [808 BOOM, UP BASS], [RHODES, LOFI KEYS], [LOFI FLUTE, KALIMBA]]
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - turn: "[knob:ALGORITHM] to the track."
+        - turn: >-
+            [knob:PRESETS] until you see the sound name. Sounds are sorted by type: basses, keys,
+            organs, pads, leads, plucks & bells, stabs, FX.
+        - tap: "[btn:OCT-] / [btn:OCT+] if it's too low or too high."
+      right:
+      - tip:
+          title: FAVOURITES
+          body: >-
+            Found a sound you love? Make it a **favourite** so it comes first in the list: tap
+            [btn:GLO], tap [btn:SAVE], turn [knob:SELECT] until the screen says [scr:PRESETS], then
+            turn [knob:KNOB 4] right. [scr:FAV ADDED]!
+  - oops:
+      title: STABS ALREADY PLAY CHORDS
+      body: >-
+        Sounds called STAB or CHORD (like RAVE STAB) play a whole chord from one key by themselves.
+        Don't switch on chord mode for those. Too many notes!
+
+- title: The magic keys
+  lead: >-
+    Normally some notes sound great together and some sound… wrong. Let's set the FM-1 so
+    **every white key sounds good**.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: sel-layer, width: 58mm, caption: The KEY layer (hold SEL).}
+      right:
+      - steps:
+        - hold: "[btn:SEL] (the second button, next to FX)."
+        - press: "Still holding, press [w:5]. The screen says [scr:KEY C]. Your song is now in C."
+        - turn: >-
+            Still holding, turn [knob:KNOB 2] (SCALE) to [scr:MIN]. Minor = moody and dark.
+            Perfect for electronic music.
+        - turn: "Still holding, turn [knob:KNOB 3] (KEYS) to [scr:WHITE]."
+  - panel:
+      width: 80%
+      screen: sel-layer
+      marks: ["1 SEL hold", "2 W5 press", "3 K2 turn", "4 K3 turn"]
+      lit: {W5: green}
+  - cols:
+      left:
+      - tip:
+          title: WHAT JUST HAPPENED?
+          body: >-
+            Now the white keys only play notes from the scale. [w:5] is the **home note**.
+            Melodies love to end on it. The black keys go silent.
+      right:
+      - oops:
+          title: DO IT FOR EACH TRACK
+          body: Do step 4 again for tracks 1, 2 and 3. Pick the track with [knob:ALGORITHM] first.
+
+- title: Record a bassline
+  lead: Your beat plays, you play bass over it. Just like a real band.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: tracks-rec
+          marks: ["1 ALGORITHM turn", "2 PLAY tap", "3 REC tap @829,371", "4 W5 press", "5 REC tap"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] to track **1** (blue)."
+        - tap: "[btn:PLAY] your beat. Practise along a few times first!"
+        - tap: "[btn:REC] right on the **1**. (The PLAY light flashes on every beat. Watch it!)"
+        - press: Play your bassline. Hold a key down for a long note.
+        - tap: "[btn:REC] again to stop recording."
+      - oops:
+          title: DIDN'T LIKE IT?
+          body: >-
+            Hold [btn:EDIT] + [btn:OCT-] to undo it, then try again. Or hold [btn:REC] for
+            2 seconds to wipe track 1 completely.
+  - h3: "Or: put notes on the grid"
+  - p: "Easier for fast, bouncy basslines:"
+  - steps:
+      small: true
+      items:
+      - press: Play the note you want once, for example [w:5].
+      - hold: "[btn:SEQ]. Now the white keys are steps again, like the drum grid."
+      - press: Press the steps where that note should play. Let go of SEQ.
+      - say: Play a different note, then hold SEQ again and add its steps. Repeat!
+
+- title: Bassline recipes
+  lead: >-
+    Use the **magic keys** (key C, scale MIN, keys WHITE). Then use the grid method: play the
+    key, hold [btn:SEQ], press the steps.
+  blocks:
+  - cols3:
+    - - brec:
+          title: ACID TECHNO
+          colour: orange
+          meta: "[scr:ACID 303] · 130"
+          table:
+            head: [Play, Then SEQ + steps]
+            rows:   # [white key, [steps]]
+            - [5, [1, 3, 4, 7, 9, 11, 15]]
+            - [12, [6, 14]]
+            - [11, [12, 16]]
+          after: >-
+            **Squelch it:** tap [btn:EDIT] until the screen says [scr:FLT]. Turn [knob:KNOB 1] (CUT)
+            and [knob:KNOB 2] (RES) while it plays. That's the acid sound!
+    - - brec:
+          title: DUBSTEP
+          colour: violet
+          meta: "[scr:WOBBLE] · 140"
+          intro: "Wobble basses need **long** notes, so record this one live:"
+          table:
+            head: [Hold, For]
+            rows:
+            - [5, beats 1 and 2]
+            - [3, beat 3]
+            - [4, beat 4]
+          after: >-
+            Hit [btn:OCT-] first: lower = heavier. Then turn the page to make it **wobble** in time.
+    - - brec:
+          title: DRUM & BASS
+          colour: blue
+          meta: "[scr:REESE] · 174"
+          intro: "Long, growly notes. Record live, one per bar or two:"
+          table:
+            head: [Hold, For]
+            rows:
+            - [5, 1 bar]
+            - [3, 1 bar]
+            - [1, 1 bar]
+            - [2, 1 bar]
+          after: >-
+            This one is 4 bars long. Stop first, pick track 1, tap [btn:REC], turn [knob:KNOB 2] to
+            **4**, then tap [btn:PLAY] for the count-in.
+  - tip:
+      title: MAKE YOUR OWN
+      body: >-
+        Rule 1: start on [w:5], the home note. Rule 2: put the bass notes where the **kick** isn't,
+        so they take turns. Rule 3: less is more. Big gaps sound great.
+  - mission:
+      title: Bass
+      items:
+      - Make the acid bassline and squelch it.
+      - "Write your own bassline. Give it a name: ________________"
+
+- title: Wobble lab
+  lead: >-
+    The dubstep wobble is made by an **LFO**: an invisible hand that turns a knob up and down for
+    you, really fast. Let's control it.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          marks: ["1 ALGORITHM turn", "2 LFO tap @698,371", "3 K1 turn @528,226", "4 LFO tap @748,371", "5 K1 turn @578,226"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] to your bass track with [scr:WOBBLE] on it."
+        - tap: "[btn:LFO] until the top of the screen says [scr:LFO]."
+        - turn: "[knob:KNOB 1] RATE: slow wob… wob… or fast wububububub."
+        - tap: "[btn:LFO] again for the **LFO 2** page."
+        - turn: >-
+            [knob:KNOB 1] SYNC to [scr:1/8]. Now the wobble locks to your beat! Try [scr:1/4],
+            [scr:1/16] and [scr:8T].
+  - cols:
+      left:
+      - tip:
+          title: HOW STRONG?
+          body: >-
+            Tap [btn:LFO] once more for **LFO DEST**. [knob:KNOB 2] (FLT) is how much the wobble
+            opens and closes the sound. Max it for maximum WUB.
+      right:
+      - tip:
+          title: ANY SOUND CAN WOBBLE
+          body: >-
+            Try the LFO on a pad or a chord. Set FLT on LFO DEST, slow it right down. It sounds like
+            the sound is breathing.
+  - mission:
+      title: Wobble
+      items:
+      - "Make a wobble that changes speed: 1/8 for a bit, then 1/16."
+      - Make a pad breathe slowly.
+
+- title: One-finger chords
+  lead: >-
+    A **chord** is a few notes played together. Normally that needs lots of fingers. On the FM-1
+    it needs **one**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {screen: sel-layer, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] to track **2** (green). Pick a pad or keys sound."
+        - hold: "[btn:SEL]."
+        - turn: "[knob:KNOB 1] (CHORD) to [scr:TRIAD]. Let go of SEL."
+        - press: >-
+            Press [w:5]. A whole chord! Every white key plays a different chord, and they all fit
+            your key.
+  - h3: The "epic" progression
+  - p: "Play these chords one after the other, one bar each. It's used in loads of dance tracks:"
+  - prog: [[5, C minor], [10, A♭], [8, F minor], [9, G minor]]
+  - cols:
+      left:
+      - tip:
+          title: CHORD FLAVOURS
+          body: >-
+            CHORD also has [scr:7TH] (smooth), [scr:9TH] (dreamy), [scr:SUS4] (floaty) and
+            [scr:POWER] (rock!).
+      right:
+      - tip:
+          title: BLACK KEY MAGIC
+          body: >-
+            With chords on, **hold a black key** while you press a white key. It changes the chord:
+            [b:1] swaps major and minor, [b:2] adds a 7th. Experiment!
+
+- title: Chord pulse
+  lead: Let's put the epic progression on track 2 as a **4-bar loop** that pulses on every beat.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - hold: >-
+            [btn:SEQ] and turn [knob:KNOB 2] (DIV) to [scr:1/4]. Each step now lasts a whole beat,
+            so 16 steps = 4 bars.
+        - press: Let go. Press [w:5] (the C minor chord) once.
+        - hold: "[btn:SEQ] and press steps [w:1] [w:2] [w:3] [w:4]. Let go."
+        - press: "Press [w:10]. Hold [btn:SEQ], press steps [w:5] [w:6] [w:7] [w:8]."
+        - press: "Press [w:8]. Hold [btn:SEQ], press steps [w:9] [w:10] [w:11] [w:12]."
+        - press: "Press [w:9]. Hold [btn:SEQ], press steps [w:13] [w:14] [w:15] [w:16]."
+        - tap: "[btn:PLAY]. Big moody chords under your beat!"
+      right:
+      - screen: {img: seq-layer, width: 58mm, caption: "Holding SEQ on a synth track: lit tiles are steps with notes."}
+      - tip:
+          title: SMOOTH IT
+          body: >-
+            Tap [btn:SEL] twice for the **SEL 2** page. Turn [knob:KNOB 3] VLEAD to [scr:ON].
+            The chords glide into each other instead of jumping around.
+  - cols:
+      left:
+      - oops:
+          title: HELP, THE CHORDS ARE TOO LONG/SHORT
+          body: >-
+            Tap [btn:SEQ] twice for the **PATTERN** page. [knob:KNOB 4] GATE sets how long each note lasts.
+      right:
+      - mission:
+          title: Chords
+          items:
+          - Make the chord pulse.
+          - Try it with RAVE STAB (chord mode OFF!).
+          - Change one chord with a black key.
+
+- title: Write a melody
+  lead: >-
+    The melody is the bit people hum on the way home. Use track 3 (yellow), with the **magic
+    keys** on and chord mode **off**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: A starter hook
+      - p: "Use the grid method: play the note, hold [btn:SEQ], press the steps."
+      - notetable:
+          style: wide
+          head: [Play, Then SEQ + steps]
+          rows:
+          - [12, [1, 4]]
+          - [11, [3]]
+          - [9, [7, 11]]
+          - [10, [9]]
+          - [7, [12]]
+          - [8, [15]]
+      - p: >-
+          Sounds great with [scr:GLASS BELL], [scr:FM PLUCK] or [scr:KALIMBA] and a bit of echo
+          (DLY on the FX page).
+      right:
+      - h3: The arpeggiator
+      - p: "An **arp** plays the notes of a chord one at a time: da-da-da-da-da. Instant trance!"
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:ARP]. The ARP page opens."
+          - turn: "[knob:KNOB 1] MODE to [scr:UP]. [knob:KNOB 2] RATE to [scr:1/16]. [knob:KNOB 3] OCT to **2**."
+          - press: Hold a chord (or with chord mode on, one key). Da-da-da-da!
+      - tip:
+          title: HANDS FREE
+          body: >-
+            Tap [btn:ARP] again for ARP 2. [knob:KNOB 3] HOLD [scr:ON] keeps the arp running after
+            you let go. Jam over your beat!
+  - tip:
+      title: MELODY RULES
+      body: >-
+        Use a few notes, not loads. Repeat ideas. End on [w:5] or [w:12] (the home notes) and it
+        sounds finished. And copy the rhythm of the drums sometimes. It locks together.
+
+- title: Sound lab
+  lead: >-
+    Every sound can be twisted into a new one. On a synth track, try these pages. Turn knobs while
+    a note plays and **listen**.
+  blocks:
+  - cards:
+    - title: "[btn:EDIT] — the engine"
+      body: >-
+        Tap once for page 1, twice for page 2. The 8 knobs here are the guts of the sound, and
+        they're different for every type. Just turn things!
+    - title: "[btn:ENV] — the shape"
+      body: >-
+        [knob:KNOB 1] ATTACK: slow fade-in or instant. [knob:KNOB 4] RELEASE: how long it rings
+        after you let go. Short = plucky, long = dreamy.
+    - title: "[btn:LFO] — movement"
+      body: The wobble machine from Wobble Lab. Point it at PIT (pitch) on the LFO DEST page for a siren.
+    - title: "[btn:FX] — effects"
+      body: DST for crunch, DLY for echo, REV for space. Then the FILTER, SLICER and INSERT pages.
+  - oops:
+      title: I BROKE THE SOUND
+      body: >-
+        Turned too many knobs and it sounds awful? Just turn [knob:PRESETS] one click and back
+        again. The sound reloads fresh.
+  - tip:
+      title: THE SLICER
+      body: >-
+        Tap [btn:FX] until you reach **SLICER**. Set [knob:KNOB 1] to [scr:GATE]. Now a long pad
+        gets chopped into a rhythm: trance gate! [knob:KNOB 2] picks one of 16 patterns.
+  - mission:
+      title: Sound designer
+      items:
+      - Turn a piano into something that doesn't sound like a piano.
+      - Make a sound with a very slow attack.
+      - Chop a pad with the SLICER.

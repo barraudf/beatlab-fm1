@@ -1,0 +1,378 @@
+part: 2
+pages:
+
+- layout: opener
+  title: Beats
+  sub: Drums are the heartbeat of every track. Let's build some.
+  learn:
+  - Learn the 16 drum sounds
+  - Record a beat by playing it
+  - Build beats on the **beat grid**, step by step
+  - Make techno, dubstep, drum & bass and an amen break
+  - Fix mistakes and start again
+
+- title: The 16 drum sounds
+  lead: >-
+    On track 4, every white key is a drum. Learn where the big ones are: **kick**, **snare** and **hat**.
+  blocks:
+  - panel: {view: keys, lit: drums, key_numbers: true}
+  - drumtable: true
+  - cols:
+      left:
+      - h3: The big three
+      - text: |
+          **KICK** ([w:1]) is the BOOM. **SNARE** ([w:3]) and **CLAP** ([w:4]) are the CRACK.
+          **HAT** ([w:5]) is the tss-tss-tss that keeps time.
+
+          Almost every beat ever made is just those three in different places.
+      right:
+      - h3: Kits for your style
+      - table:
+          rows:
+          - [Techno, "[scr:TECHNO] [scr:909] [scr:MINIMAL]"]
+          - [Dubstep, "[scr:DUBSTEP] [scr:TRAP]"]
+          - [Drum & bass, "[scr:JUNGLE] [scr:BOOMBAP]"]
+          - [House, "[scr:HOUSE] [scr:D.HOUSE]"]
+          - [Weird, "[scr:GLITCH] [scr:CHIP] [scr:INDUSTR]"]
+
+- title: Record a beat (with a click)
+  lead: >-
+    You play, the FM-1 records, then it loops round and round forever. Let's set it up so you
+    get a **count-in** first.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: live-tracks
+          marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] to track **4** (drums)."
+        - turn: "[knob:SELECT] sets the tempo. Try **100** to start. It's easier slow."
+        - tap: "[btn:REC]. The screen says [scr:REC READY] and the REC light blinks."
+        - turn: "[knob:KNOB 1] to [scr:TEMPO]. <small>(Only shows on a brand-new empty loop.)</small>"
+        - turn: "[knob:KNOB 2] to **1** bar."
+        - turn: "[knob:KNOB 3] to [scr:COUNT]."
+        - tap: "[btn:PLAY]. You hear 4 clicks: **4, 3, 2, 1**… then GO! Play your beat."
+        - tap: "[btn:REC] when you're done. Your beat keeps looping. [btn:PLAY] stops it."
+  - cols:
+      left:
+      - h3: 'Your first beat: "boots and cats"'
+      - text: |
+          Say it out loud: **BOOTS** and **CATS** and **BOOTS** and **CATS**.
+
+          BOOTS = kick [w:1]. CATS = snare [w:3]. Then add hats [w:5] on every "and".
+      right:
+      - tip:
+          title: KEEP THE CLICK ON
+          body: |
+            Want to hear the click **while** you record? Tap [btn:GLO] to open the GLOBAL page and
+            turn [knob:KNOB 3] (CLICK) to [scr:REC].
+
+            The FM-1 moves your hits onto the beat for you, so they don't have to be perfect.
+
+- title: Add more on top
+  lead: >-
+    Press [btn:REC] while your beat is playing and anything you play gets **added** to it.
+    Producers call this **overdubbing**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: "[btn:PLAY] to start your beat."
+        - tap: "[btn:REC]. You're recording straight away (the REC light stays on)."
+        - press: Play some extra drums. A clap on beat 2 and 4? A crash at the start?
+        - tap: "[btn:REC] again to stop recording. The beat keeps playing."
+      - h3: Drum rolls!
+      - steps:
+          start: 5
+          items:
+          - hold: "[btn:ARP] and hold the hat [w:5]. Instant **brrrrrrt** hi-hat roll, perfectly in time."
+          - turn: Still holding [btn:ARP]? Turn [knob:KNOB 1] to make the roll faster or slower.
+      - note: Do steps 5 and 6 while recording and the roll gets recorded too.
+      right:
+      - panel:
+          screen: tracks-rec
+          marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
+      - tip:
+          title: SOFT AND HARD HITS
+          body: >-
+            Hold [btn:OCT-] while you hit for ghost notes (quiet hits). Hold [btn:OCT+] for HARD
+            hits. Real drummers mix soft and hard hits. That's what makes a beat **groove**.
+  - mission:
+      title: Rec it
+      items:
+      - Record "boots and cats" at 100 BPM.
+      - Overdub a clap or open hat on top.
+      - Record a hat roll with ARP.
+
+- title: Oops! Fixing mistakes
+  lead: Everyone messes up recordings. Pro producers do it all day. Here's how to fix things.
+  blocks:
+  - fixes:
+    - title: UNDO THE LAST THING
+      panel: {marks: ["1 EDIT hold", "2 OCT- press"], view: top, tags: true}
+      body: |
+        Hold [btn:EDIT], press [btn:OCT-]. The last thing you did is gone.<br>Changed your mind?
+        Hold [btn:EDIT], press [btn:OCT+] to **redo**.
+
+        *Undo only goes back **one** step, so undo straight away.*
+    - title: ERASE ONE DRUM SOUND
+      panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
+      body: |
+        Hold [btn:EDIT], press the drum you want gone (here the hat [w:5]).
+
+        **Stopped:** that drum is wiped from the whole beat.<br>**Playing:** it erases only while
+        you keep the key down. Like a rubber!
+  - cols:
+      left:
+      - oops:
+          title: START THIS TRACK AGAIN
+          body: |
+            Hold [btn:REC] for about 2 seconds. A ring fills up on the screen. When it's full, the
+            selected track is **cleared**. Let go early and nothing happens.
+
+            Changed your mind? Undo brings it back.
+      right:
+      - oops:
+          title: START EVERYTHING AGAIN
+          body: >-
+            Want a totally fresh, empty loop? That's on the **Start fresh** page in Part 5.
+            It keeps any songs you saved.
+
+- title: The beat grid
+  lead: >-
+    Recording is fun. But the **beat grid** is how you build PERFECT beats. One bar of music is
+    split into **16 steps**, and the 16 white keys ARE those steps.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: drums-grid, width: 62mm, caption: "The DRUMS grid. Each row is a drum sound, each column is a step."}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] to track **4**."
+        - tap: "[btn:SEQ]. The beat grid opens. (See pads instead of a grid? Tap [btn:SEQ] again.)"
+        - press: >-
+            A **black key** picks which drum you're working on. [b:1] = kick.
+            The [scr:SOUND] dial shows its name.
+        - press: >-
+            Now each **white key** is a step. Press [w:1] to put a kick on step 1. Press it again
+            to remove it. Lit keys = steps that play.
+        - tap: "[btn:PLAY] to hear it. You can keep adding steps while it plays."
+  - panel:
+      screen: drums-grid
+      width: 86%
+      marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
+      lit: {W1: orange, W5: orange, W9: orange, W13: orange}
+      caption: Four kicks on steps 1, 5, 9 and 13. That's the start of almost every dance track!
+
+- title: Picking drums with the black keys
+  lead: >-
+    On the beat grid, the black keys pick the drum **without making a sound**. Here's which one is which.
+  blocks:
+  - panel: {view: keys, key_text: black-numbers, black_labels: grid, lit: grid}
+  - cols:
+      left:
+      - h3: Pairs
+      - p: "Some black keys hold **two** sounds. Press once for the first, again for the second:"
+      - p: >-
+          [b:1] KICK ↔ KICK 2 · [b:2] SNARE ↔ SNARE 2<br>[b:5] HAT ↔ PEDAL HAT ·
+          [b:7] LOW TOM ↔ HI TOM<br>[b:10] SHAKER ↔ CONGA
+      - oops:
+          title: ALWAYS CHECK THE SCREEN
+          body: >-
+            Look at the [scr:SOUND] dial before you press white keys. If it says [scr:KICK 2] but
+            you wanted [scr:KICK], press the black key again.
+      right:
+      - h3: Reading the recipe cards
+      - p: >-
+          The next pages have beat recipes. Each row is one drum. Coloured squares are steps to
+          switch on. The number in the square is the white key to press.
+      - grid: [[KICK, [1, 5, 9, 13]]]
+      - p: "So this row means: press [b:1] to pick KICK, then press [w:1] [w:5] [w:9] [w:13]."
+      - p: A **pale** square means a **soft** hit. See the Amen page for how.
+
+- layout: recipe
+  title: TECHNO
+  sub: Four-on-the-floor. The kick never stops.
+  bpm: 130
+  kit: TECHNO
+  rows:
+  - [KICK, [1, 5, 9, 13]]
+  - [CLAP, [5, 13]]
+  - [OPEN HAT, [3, 7, 11, 15]]
+  - [RIM, [4, 11, 14]]
+  vibe: >-
+    Techno is all about the kick hitting every single beat: **BOOM BOOM BOOM BOOM**. The open hat
+    on the off-beats makes it go **boom-TSS boom-TSS**.
+  level_up: >-
+    Add a **SHAKER** ([b:10]) on every step, 1 to 16. Then hold [btn:FX] and turn [knob:KNOB 3]
+    (DUCK). Everything pumps with the kick, like a real club track.
+  mission:
+    title: Techno
+    items:
+    - Punch in the recipe and press PLAY.
+    - Try the 909 and MINIMAL kits. Which one hits hardest?
+    - Move the RIM to different steps until it sounds bouncy.
+
+- layout: recipe
+  title: DUBSTEP
+  sub: Half-time. Slow and HEAVY.
+  bpm: 140
+  kit: DUBSTEP
+  rows:
+  - [KICK, [1, 11]]
+  - [SNARE, [9]]
+  - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - [OPEN HAT, [16]]
+  vibe: >-
+    Dubstep is fast (140) but **feels** slow, because the snare only hits once a bar, right in the
+    middle on step 9. All that space is where the giant wobble bass goes (Part 4).
+  level_up: >-
+    Put a second kick on step **8** or **12** to make it bounce. Add a CLAP ([b:4]) on step 9 too,
+    so the snare and clap hit together. That's a much bigger CRACK.
+  mission:
+    title: Dubstep
+    items:
+    - Punch in the recipe.
+    - Try the TRAP kit with the same pattern.
+    - Record an ARP hat roll on steps 13 to 16.
+
+- layout: recipe
+  title: DRUM & BASS
+  sub: The two-step. Fast and rolling.
+  bpm: 174
+  kit: JUNGLE
+  rows:
+  - [KICK, [1, 11]]
+  - [SNARE, [5, 13]]
+  - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - [SHAKER, [2, 4, 6, 8, 10, 12, 14, 16]]
+  vibe: >-
+    Drum & bass races along at around **174**. The kick and snare dance around each other:
+    **BOOM - CRACK - - BOOM - CRACK**. This pattern is called the **two-step**.
+  level_up: >-
+    Turn swing up a little: on the [scr:TRACKS] screen, turn [knob:KNOB 1] (swing) to about
+    **20%**. It makes the hats shuffle. Then try a RIDE ([b:9]) instead of the HAT.
+  mission:
+    title: DnB
+    items:
+    - Punch in the two-step at 174.
+    - Slow it to 140, then speed it to 180. Where does it sound best?
+    - Add a ghost kick on step 14.
+
+- class: rec
+  blocks:
+  - recipe_head:
+      kicker: BEAT RECIPE · LEGENDARY
+      title: THE AMEN BREAK
+      sub: The most famous drum beat in history (our version).
+      bpm: 170
+      kit: JUNGLE
+  - lead: >-
+      In 1969 a drummer named Gregory Coleman played a 6-second drum solo. Decades later producers
+      chopped it up and invented **jungle** and **drum & bass** with it. Here's a version you can punch in.
+  - grid: &amen
+    - [KICK, [1, 3, 11, 12]]
+    - [SNARE, [5, 8, 10, 13, 16], [8, 10, 16]]   # third list = soft (ghost) hits
+    - [RIDE, [1, 3, 5, 7, 9, 11, 13, 15]]
+    - [CRASH, [1]]
+  - keylist: *amen
+  - cols:
+      ratio: w55
+      left:
+      - h3: Making the soft snares
+      - p: "The pale snares (8, 10, 16) are **ghost notes**: quiet little taps. On the grid:"
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:KNOB 1] to [scr:SNARE]."
+          - turn: "[knob:KNOB 2] to step **8**."
+          - turn: "[knob:KNOB 4] (LEVEL) to [scr:SOFT] or [scr:GHOST]."
+          - say: Do the same for steps 10 and 16.
+      right:
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - tip:
+          title: MAKE IT TWO BARS
+          body: >-
+            Hold [btn:EDIT] and turn [knob:KNOB 2] right one click: the beat doubles to 32 steps
+            (a copy of itself). On the grid, tap [btn:OCT+] to see steps 17–32. On that page pick
+            KICK ([b:1]) and press [w:12] to take it off. Then pick SNARE ([b:2]): press [w:13]
+            (off) and [w:15] (on). Now it doesn't repeat so much.
+
+- class: rec
+  kicker: MORE RECIPES
+  title: Bonus beats
+  lead: Same idea, different styles. Pick the kit, set the tempo, punch it in.
+  blocks:
+  - minirec:
+      title: HOUSE
+      bpm: 124
+      kit: HOUSE
+      rows:
+      - [KICK, [1, 5, 9, 13]]
+      - [CLAP, [5, 13]]
+      - [OPEN HAT, [3, 7, 11, 15]]
+      - [SHAKER, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]]
+  - minirec:
+      title: TRAP
+      bpm: 140
+      kit: TRAP
+      rows:
+      - [KICK, [1, 7, 11]]
+      - [CLAP, [9]]
+      - [HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
+      note: "Trap hats are all about rolls: record an ARP roll ([btn:ARP] + [w:5]) over steps 13–16."
+  - minirec:
+      title: BREAKBEAT
+      bpm: 132
+      kit: BOOMBAP
+      rows:
+      - [KICK, [1, 8, 11]]
+      - [SNARE, [5, 13]]
+      - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      - [OPEN HAT, [16]]
+
+- title: Groove tools
+  lead: Your beat works. Now make it **feel** good.
+  blocks:
+  - cards:
+    - title: Tempo
+      body: >-
+        On the [scr:TRACKS] screen, turn [knob:SELECT]. Or hold [btn:GLO] and tap [w:16] in time,
+        4 times. That's **tap tempo**.
+    - title: Swing
+      body: >-
+        On [scr:TRACKS], [knob:KNOB 1] is swing. 0 is robot-straight. Turn it up and the beat
+        shuffles. Hip hop loves it. Techno usually doesn't.
+    - title: Shift the beat
+      body: >-
+        Hold [btn:EDIT] and turn [knob:KNOB 1]. Every hit slides one step later or earlier.
+        It sounds like a totally new beat!
+    - title: Fills
+      body: >-
+        Hold [btn:GLO] + hold [w:9]: the drums play a **fill** while you hold.
+        [btn:GLO] + [w:10]: the whole next bar is a fill.
+    - title: Double it
+      body: >-
+        Hold [btn:EDIT] and turn [knob:KNOB 2] right: the beat gets twice as long (copied).
+        Left: half as long.
+    - title: Sound tweaks
+      body: >-
+        On the grid, tap [btn:SEQ] until the [scr:SOUND] page. Press a key to pick a drum, then
+        [knob:KNOB 2] TUNE makes it higher or lower, [knob:KNOB 3] DECAY makes it shorter or longer.
+  - tip:
+      title: A FILL THAT ONLY PLAYS SOMETIMES
+      body: >-
+        Want a snare roll that only plays when you ask for it? Hold [btn:SEQ], hold the step, and
+        tap [btn:OCT+] until it shows a little [scr:F]. That step is now **FILL ONLY**. It plays
+        only when you hold [btn:GLO] + [w:9]. Pro move!
+  - mission:
+      title: Groove
+      items:
+      - Make a beat at 90 BPM with lots of swing.
+      - Use EDIT + KNOB 1 to shift a beat, and decide if it sounds better.
+      - Tune the kick down until it sounds HUGE.
