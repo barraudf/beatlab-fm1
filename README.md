@@ -14,6 +14,15 @@ Written for **SLOOP 2.8.5**. See [`SLOOP_VERSION`](SLOOP_VERSION).
 
 > ⚠️ The steps follow SLOOP's guide, but not every page has been checked on a real FM-1 yet. If a step doesn't work on yours, please [open an issue](../../issues/new?template=wrong-step.md) with the page number and your SLOOP version.
 
+## Languages
+
+PDFs for all languages are attached to the [latest release](../../releases/latest):
+
+- **English (`en`)** — `beatlab-en.pdf`
+- **Português do Brasil (`pt-BR`)** — `beatlab-pt-BR.pdf` (translated by [@itsmegrave](https://github.com/itsmegrave))
+
+Want to add your language? See [Adding a language](CONTRIBUTING.md#adding-a-language).
+
 ## How it's made
 
 The book is generated from plain text, so anyone can fix a step, add a recipe or translate it.
@@ -41,7 +50,7 @@ source .venv/bin/activate               # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python -m playwright install chromium   # the browser used to make the PDF
 python tools/fetch_assets.py            # SLOOP screen images -> assets/sloop/
-python -m beatlab                       # -> dist/beatlab-en.html and dist/beatlab-en.pdf
+python -m beatlab                       # -> dist/beatlab-<lang>.html and .pdf
 ```
 
 If you already have Chrome or Chromium installed, you can skip the `playwright install` step and point `BEATLAB_CHROME` at its binary (for example, on macOS: `BEATLAB_CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" python -m beatlab`).
