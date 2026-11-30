@@ -1,0 +1,383 @@
+part: 2
+pages:
+
+- layout: opener
+  title: Beats
+  sub: A bateria é o coração de toda música. Vamos montar alguns beats.
+  learn:
+  - Conhecer os 16 sons de bateria
+  - Gravar um beat tocando ao vivo
+  - Montar beats no **grid**, passo a passo
+  - Fazer techno, dubstep, drum & bass e um amen break
+  - Consertar erros e começar de novo
+
+- title: Os 16 sons de bateria
+  lead: >-
+    No track 4, cada tecla branca é uma peça de bateria. Decore onde ficam as principais: **bumbo**, **caixa** e **chimbal**.
+  blocks:
+  - panel: {view: keys, lit: drums, key_numbers: true}
+  - drumtable: true
+  - cols:
+      left:
+      - h3: Os três principais
+      - text: |
+          O bumbo, **KICK** ([w:1]), é o TUM. A caixa, **SNARE** ([w:3]), e a palma, **CLAP** ([w:4]), são o TÁ.
+          O chimbal, **HAT** ([w:5]), é o tsi-tsi-tsi que marca o tempo.
+
+          Quase todo beat que já existiu é feito só desses três, em lugares diferentes.
+      right:
+      - h3: Kits para cada estilo
+      - table:
+          rows:
+          - [Techno, "[scr:TECHNO] [scr:909] [scr:MINIMAL]"]
+          - [Dubstep, "[scr:DUBSTEP] [scr:TRAP]"]
+          - [Drum & bass, "[scr:JUNGLE] [scr:BOOMBAP]"]
+          - [House, "[scr:HOUSE] [scr:D.HOUSE]"]
+          - [Esquisito, "[scr:GLITCH] [scr:CHIP] [scr:INDUSTR]"]
+
+- title: Grave um beat (com metrônomo)
+  lead: >-
+    Você toca, o FM-1 grava e depois repete sem parar, para sempre. Vamos ajustar para ter uma
+    **contagem** antes de começar.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: tracks-26
+          marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] até o track **4** (bateria)."
+        - turn: "[knob:SELECT] muda o andamento. Comece com **100**. Devagar é mais fácil."
+        - tap: "[btn:REC]. A tela mostra [scr:REC READY] e a luz do REC pisca."
+        - turn: "[knob:KNOB 1] até [scr:TEMPO]. <small>(Só aparece num loop novinho e vazio.)</small>"
+        - turn: "[knob:KNOB 2] até **1** compasso."
+        - turn: "[knob:KNOB 3] até [scr:COUNT]."
+        - tap: "[btn:PLAY]. Você ouve 4 cliques: **4, 3, 2, 1**… e VAI! Toque seu beat."
+        - tap: "[btn:REC] quando terminar. Seu beat continua em loop. [btn:PLAY] faz ele parar."
+  - cols:
+      left:
+      - h3: 'Seu primeiro beat: "tum tsi tá tsi"'
+      - text: |
+          Fale em voz alta: **TUM** tsi **TÁ** tsi **TUM** tsi **TÁ** tsi.
+
+          TUM = bumbo [w:1]. TÁ = caixa [w:3]. E cada "tsi" é o chimbal [w:5].
+      right:
+      - tip:
+          title: DEIXE O CLIQUE LIGADO
+          body: |
+            Quer ouvir o clique **enquanto** grava? Toque [btn:GLO] para abrir a página GLOBAL e
+            gire [knob:KNOB 3] (CLICK) até [scr:REC].
+
+            O FM-1 encaixa suas batidas no tempo para você, então elas não precisam sair perfeitas.
+
+- title: Grave mais coisas por cima
+  lead: >-
+    Aperte [btn:REC] com o beat tocando e tudo o que você tocar é **somado** a ele.
+    Produtores chamam isso de **overdub**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: "[btn:PLAY] para começar seu beat."
+        - tap: "[btn:REC]. A gravação começa na hora (a luz do REC fica acesa)."
+        - press: Toque mais peças de bateria. Uma palma nos tempos 2 e 4? Um prato de ataque no começo?
+        - tap: "[btn:REC] de novo para parar de gravar. O beat continua tocando."
+      - h3: Rufos!
+      - steps:
+          start: 5
+          items:
+          - hold: "[btn:ARP] e segure o chimbal [w:5]. Um rufo de chimbal **trrrrrrr** na hora, certinho no tempo."
+          - turn: Ainda segurando [btn:ARP]? Gire [knob:KNOB 1] para deixar o rufo mais rápido ou mais lento.
+      - note: Faça os passos 5 e 6 enquanto grava e o rufo também fica gravado.
+      right:
+      - panel:
+          screen: tracks-rec
+          marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
+      - tip:
+          title: BATIDAS LEVES E FORTES
+          body: >-
+            Segure [btn:OCT-] enquanto bate para fazer notas fantasma (batidas baixinhas). Segure
+            [btn:OCT+] para batidas FORTES. Bateristas de verdade misturam batidas leves e fortes.
+            É isso que dá **groove** ao beat.
+  - mission:
+      title: Grave
+      items:
+      - Grave o "tum tsi tá tsi" a 100 BPM.
+      - Faça um overdub com uma palma ou um chimbal aberto por cima.
+      - Grave um rufo de chimbal com o ARP.
+
+- title: Ops! Consertando erros
+  lead: Todo mundo erra gravando. Produtores profissionais erram o dia inteiro. Veja como consertar.
+  blocks:
+  - fixes:
+    - title: DESFAÇA A ÚLTIMA COISA
+      panel: {marks: ["1 EDIT hold", "2 OCT- press"], view: top, tags: true}
+      body: |
+        Segure [btn:EDIT], aperte [btn:OCT-]. A última coisa que você fez sumiu.<br>Mudou de ideia?
+        Segure [btn:EDIT], aperte [btn:OCT+] para **refazer**.
+
+        *O desfazer só volta **um** passo, então desfaça na hora.*
+    - title: APAGUE UM SOM DE BATERIA
+      panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
+      body: |
+        Segure [btn:EDIT] e aperte a peça que você quer tirar (aqui, o chimbal [w:5]).
+
+        **Parado:** essa peça é apagada do beat inteiro.<br>**Tocando:** ela só é apagada enquanto
+        você segura a tecla. Igual a uma borracha!
+  - cols:
+      left:
+      - oops:
+          title: COMECE ESTE TRACK DE NOVO
+          body: |
+            Segure [btn:REC] por uns 2 segundos. Um círculo vai se enchendo na tela. Quando ele
+            fecha, o track escolhido é **apagado**. Se soltar antes, nada acontece.
+
+            Mudou de ideia? O desfazer traz tudo de volta.
+      right:
+      - oops:
+          title: COMECE TUDO DE NOVO
+          body: >-
+            Quer um loop novinho e vazio? Isso está na página **Comece do zero**, na Parte 5.
+            As músicas que você salvou continuam lá.
+
+- title: O grid
+  lead: >-
+    Gravar é divertido. Mas é no **grid** que você monta beats PERFEITOS. Um compasso de música é
+    dividido em **16 passos**, e as 16 teclas brancas SÃO esses passos.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: drums-grid, width: 62mm, caption: "O grid DRUMS. Cada linha é um som de bateria, cada coluna é um passo."}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] até o track **4**."
+        - tap: "[btn:SEQ]. O grid abre. (Aparecem pads em vez de um grid? Toque [btn:SEQ] até ver o grid.)"
+        - press: >-
+            Uma **tecla preta** escolhe em qual peça você está mexendo. [b:1] = bumbo (KICK).
+            O mostrador [scr:SOUND] mostra o nome dela.
+        - press: >-
+            Agora cada **tecla branca** é um passo. Aperte [w:1] para pôr um bumbo no passo 1.
+            Aperte de novo para tirar. Teclas acesas = passos que tocam.
+        - tap: "[btn:PLAY] para ouvir. Você pode continuar pondo passos enquanto toca."
+  - panel:
+      screen: drums-grid
+      width: 86%
+      marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
+      lit: {W1: orange, W5: orange, W9: orange, W13: orange}
+      caption: Quatro bumbos nos passos 1, 5, 9 e 13. É assim que começa quase toda música de pista!
+
+- title: Escolhendo as peças com as teclas pretas
+  lead: >-
+    No grid, as teclas pretas escolhem a peça **sem fazer barulho**. Veja qual é qual.
+  blocks:
+  - panel: {view: keys, key_text: black-numbers, black_labels: grid, lit: grid}
+  - cols:
+      left:
+      - h3: Duplas
+      - p: "Algumas teclas pretas guardam **dois** sons. Aperte uma vez para o primeiro e de novo para o segundo:"
+      - p: >-
+          [b:1] KICK ↔ KICK 2 · [b:2] SNARE ↔ SNARE 2<br>[b:5] HAT ↔ PEDAL HAT ·
+          [b:7] LOW TOM ↔ HI TOM<br>[b:10] SHAKER ↔ CONGA
+      right:
+      - oops:
+          title: SEMPRE CONFIRA A TELA
+          body: >-
+            Olhe o mostrador [scr:SOUND] antes de apertar as teclas brancas. Se aparecer [scr:KICK 2]
+            mas você queria [scr:KICK], aperte a tecla preta de novo.
+  - h3: Como ler as receitas
+  - p: >-
+      As próximas páginas têm receitas de beat. Cada linha é uma peça de bateria. Os quadrados
+      coloridos são os passos para ligar. O número dentro do quadrado é a tecla branca que você aperta.
+  - grid: [[KICK, [1, 5, 9, 13]]]
+  - p: >-
+      Então esta linha quer dizer: aperte [b:1] para escolher KICK e depois aperte [w:1] [w:5] [w:9] [w:13].
+      Um quadrado **clarinho** é uma batida **leve**. Veja na página do Amen como fazer.
+
+- layout: recipe
+  title: TECHNO
+  sub: Bate-estaca. O bumbo nunca para.
+  bpm: 130
+  kit: TECHNO
+  rows:
+  - [KICK, [1, 5, 9, 13]]
+  - [CLAP, [5, 13]]
+  - [OPEN HAT, [3, 7, 11, 15]]
+  - [RIM, [4, 11, 14]]
+  vibe: >-
+    No techno, o bumbo bate em todos os tempos: **TUM TUM TUM TUM**. O chimbal aberto entre um
+    bumbo e outro faz o beat ir **tum-TSS tum-TSS**.
+  level_up: >-
+    Ponha um **SHAKER** ([b:10]) em todos os passos, de 1 a 16. Mais tarde, quando tiver baixo ou
+    acordes (Parte 4), segure [btn:FX] e gire [knob:KNOB 3] (DUCK) para os sintetizadores pulsarem
+    junto com o bumbo, igual música de balada.
+  mission:
+    title: Techno
+    items:
+    - Monte a receita e aperte PLAY.
+    - Experimente os kits 909 e MINIMAL. Qual bate mais forte?
+    - Mude o aro (RIM) de passo até o beat ficar com mais balanço.
+
+- layout: recipe
+  title: DUBSTEP
+  sub: Meio tempo. Lento e PESADO.
+  bpm: 140
+  kit: DUBSTEP
+  rows:
+  - [KICK, [1, 11]]
+  - [SNARE, [9]]
+  - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - [OPEN HAT, [16]]
+  vibe: >-
+    O dubstep é rápido (140), mas **parece** lento, porque a caixa só bate uma vez por compasso,
+    bem no meio, no passo 9. Todo esse espaço vazio é onde entra o baixo wobble gigante (Parte 4).
+  level_up: >-
+    Ponha um segundo bumbo no passo **8** ou **12** para dar balanço. Coloque também uma palma, CLAP ([b:4]),
+    no passo 9, para a caixa e a palma baterem juntas. O TÁ fica muito maior.
+  mission:
+    title: Dubstep
+    items:
+    - Monte a receita.
+    - Experimente o kit TRAP com o mesmo ritmo.
+    - Grave um rufo de chimbal com o ARP nos passos 13 a 16.
+
+- layout: recipe
+  title: DRUM & BASS
+  sub: O two-step. Rápido e rolando.
+  bpm: 174
+  kit: JUNGLE
+  rows:
+  - [KICK, [1, 11]]
+  - [SNARE, [5, 13]]
+  - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - [SHAKER, [2, 4, 6, 8, 10, 12, 14, 16]]
+  vibe: >-
+    O drum & bass corre a uns **174**. O bumbo e a caixa dançam um em volta do outro:
+    **TUM - TÁ - - TUM - TÁ**. Esse ritmo se chama **two-step**.
+  level_up: >-
+    Aumente um pouco o swing: na tela [scr:TRACKS], gire [knob:KNOB 1] (swing) até uns **20%**.
+    O chimbal fica gingado. Depois troque o chimbal (HAT) pelo prato de condução, RIDE ([b:9]).
+  mission:
+    title: DnB
+    items:
+    - Monte o two-step a 174.
+    - Diminua para 140 e depois acelere para 180. Onde fica melhor?
+    - Ponha um bumbo fantasma (leve) no passo 14.
+
+- class: rec
+  blocks:
+  - recipe_head:
+      kicker: RECEITA DE BEAT · LENDÁRIA
+      title: O AMEN BREAK
+      sub: O beat mais famoso da história (a nossa versão).
+      bpm: 170
+      kit: JUNGLE
+  - lead: >-
+      Em 1969, um baterista chamado Gregory Coleman tocou um solo de bateria de 6 segundos. Décadas
+      depois, produtores picotaram esse solo e inventaram o **jungle** e o **drum & bass** com ele.
+      Aqui está uma versão para você montar.
+  - grid: &amen
+    - [KICK, [1, 3, 11, 12]]
+    - [SNARE, [5, 8, 10, 13, 16], [8, 10, 16]]   # third list = soft (ghost) hits
+    - [RIDE, [1, 3, 5, 7, 9, 11, 13, 15]]
+    - [CRASH, [1]]
+  - keylist: *amen
+  - cols:
+      ratio: w55
+      left:
+      - h3: Fazendo as caixas leves
+      - p: "As caixas clarinhas (8, 10, 16) são **notas fantasma**: batidinhas bem baixas. No grid:"
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:KNOB 1] até [scr:SNARE]."
+          - turn: "[knob:KNOB 2] até o passo **8**."
+          - turn: "[knob:KNOB 4] (LEVEL) até [scr:SOFT] ou [scr:GHOST]."
+          - say: Faça o mesmo nos passos 10 e 16.
+      right:
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - tip:
+          title: DEIXE COM DOIS COMPASSOS
+          body: >-
+            Segure [btn:EDIT] e gire [knob:KNOB 2] um clique para a direita: o beat dobra para 32
+            passos (uma cópia dele mesmo). No grid, toque [btn:OCT+] para ver os passos 17–32. Nessa
+            página, escolha KICK ([b:1]) e aperte [w:12] para tirar. Depois escolha SNARE ([b:2]):
+            aperte [w:13] (tira) e [w:15] (põe). Agora ele não fica tão repetitivo.
+
+- class: rec
+  kicker: MAIS RECEITAS
+  title: Beats bônus
+  lead: Mesma ideia, outros estilos. Escolha o kit, acerte o andamento e monte.
+  blocks:
+  - minirec:
+      title: HOUSE
+      bpm: 124
+      kit: HOUSE
+      rows:
+      - [KICK, [1, 5, 9, 13]]
+      - [CLAP, [5, 13]]
+      - [OPEN HAT, [3, 7, 11, 15]]
+      - [SHAKER, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]]
+  - minirec:
+      title: TRAP
+      bpm: 140
+      kit: TRAP
+      rows:
+      - [KICK, [1, 7, 11]]
+      - [CLAP, [9]]
+      - [HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
+      note: "No trap, o chimbal é feito de rufos: grave um rufo com o ARP ([btn:ARP] + [w:5]) nos passos 13–16."
+  - minirec:
+      title: BREAKBEAT
+      bpm: 132
+      kit: BOOMBAP
+      rows:
+      - [KICK, [1, 8, 11]]
+      - [SNARE, [5, 13]]
+      - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      - [OPEN HAT, [16]]
+
+- title: Ferramentas de groove
+  lead: Seu beat funciona. Agora faça ele **soar** gostoso.
+  blocks:
+  - cards:
+    - title: Andamento
+      body: >-
+        Na tela [scr:TRACKS], gire [knob:SELECT]. Ou segure [btn:GLO] e toque [w:16] no ritmo,
+        4 vezes. Isso é o **tap tempo**.
+    - title: Swing
+      body: >-
+        Na [scr:TRACKS], o [knob:KNOB 1] é o swing. No 0, fica reto como um robô. Aumente e o beat
+        fica gingado. O hip hop adora. O techno normalmente não.
+    - title: Desloque o beat
+      body: >-
+        Segure [btn:EDIT] e gire [knob:KNOB 1]. Todas as batidas andam um passo para a frente ou
+        para trás. Parece um beat totalmente novo!
+    - title: Viradas
+      body: >-
+        Segure [btn:GLO] + segure [w:9]: a bateria faz uma **virada** enquanto você segura.
+        [btn:GLO] + [w:10]: o próximo compasso inteiro vira uma virada.
+    - title: Dobre o beat
+      body: >-
+        Segure [btn:EDIT] e gire [knob:KNOB 2] para a direita: o beat fica duas vezes mais longo
+        (copiado). Para a esquerda: metade do tamanho.
+    - title: Ajuste os sons
+      body: >-
+        No grid, toque [btn:SEQ] até a página [scr:SOUND]. Aperte uma tecla para escolher uma peça;
+        aí [knob:KNOB 2] TUNE deixa o som mais agudo ou mais grave, e [knob:KNOB 3] DECAY deixa
+        mais curto ou mais longo.
+  - tip:
+      title: UMA VIRADA QUE SÓ TOCA ÀS VEZES
+      body: >-
+        Quer um rufo de caixa que só toca quando você pede? Segure [btn:SEQ], segure o passo e
+        toque [btn:OCT+] até aparecer um [scr:F] pequenininho. Esse passo agora é **SÓ DE VIRADA**.
+        Ele só toca quando você segura [btn:GLO] + [w:9]. Coisa de profissional!
+  - mission:
+      title: Groove
+      items:
+      - Faça um beat a 90 BPM com bastante swing.
+      - Use EDIT + KNOB 1 para deslocar um beat e decida se ficou melhor.
+      - Deixe o bumbo mais grave até ele soar GIGANTE.
