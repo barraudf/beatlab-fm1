@@ -1,4 +1,4 @@
-# BEAT LAB
+# SLOOP FM-1 BEAT LAB
 
 **A hands-on manual for kids (and anyone new to music-making) for the M-VAVE FM-1 running the [SLOOP](https://github.com/isod89/sloop-fm1) firmware.**
 
