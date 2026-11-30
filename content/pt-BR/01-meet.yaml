@@ -77,7 +77,7 @@ pages:
       ratio: w60
       left:
       - steps:
-        - press: Empurre a **chave liga/desliga** na parte de trás do FM-1 (ao lado da entrada USB-C).
+        - press: Deslize a **chave liga/desliga** na parte de trás do FM-1 (ao lado da entrada USB-C).
         - look: Aparece o logo do SLOOP, um barquinho a vela, e depois a tela principal. Ela se chama tela [scr:TRACKS].
         - turn: Gire [knob:MASTER] até mais ou menos a metade. Esse é o volume.
         - press: Aperte algumas teclas brancas. Você está tocando música!

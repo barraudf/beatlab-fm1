@@ -24,7 +24,7 @@ pages:
 
 - title: Para os adultos
   lead: >-
-    Algumas coisas que pai, mãe ou responsável podem precisar. A referência completa é o guia do
+    Algumas coisas de que pais e responsáveis podem precisar. A referência completa é o guia do
     SLOOP no GitHub (isod89/sloop-fm1, GUIDE.md, em inglês).
   blocks:
   - cols:
@@ -47,7 +47,7 @@ pages:
       - h3: Resgate
       - table:
           rows:
-          - ["Botões/knobs com defeito", "Segure OCT− e OCT+ enquanto liga: calibração do hardware. Ou menu HOME → SYSTEM → HARDWARE CALIBRATION."]
+          - ["Botões/knobs funcionando errado", "Segure OCT− e OCT+ enquanto liga: calibração do hardware. Ou menu HOME → SYSTEM → HARDWARE CALIBRATION."]
           - ["O SLOOP não inicia", "Segure OCT− enquanto liga (USB RESCUE) e reinstale por isod89.github.io/sloop-fm1"]
           - ["A instalação parou no meio", "Clique em INSTALL de novo na página do instalador."]
           - ["\"UPDATE MODE\" sem querer", "Segurar OCT− e OCT+ por 5 s com a música parada ativa esse modo. Solte durante a contagem para cancelar."]

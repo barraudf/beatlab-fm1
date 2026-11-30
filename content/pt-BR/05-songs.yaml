@@ -92,7 +92,7 @@ pages:
         - hold: "[btn:SAVE] + [w:6] e aperte [w:6] de novo em até 3 segundos. B foi atualizada!"
   - h3: Trocando de loop ao vivo
   - p: >-
-      Com a música tocando, [btn:SAVE] + [w:1]–[w:4] pula para outra seção. Ele espera o fim do
+      Com a música tocando, [btn:SAVE] + [w:1]–[w:4] pula para outra seção. O FM-1 espera o fim do
       compasso, então sempre fica no tempo. É assim que você **apresenta** uma música ao vivo.
   - tip:
       title: SEQUÊNCIA RÁPIDA

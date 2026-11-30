@@ -59,8 +59,8 @@ pages:
         - hold: "[btn:SEL] (o segundo botão, ao lado do FX)."
         - press: "Sem soltar, aperte [w:5]. A tela mostra [scr:KEY C]. Sua música agora está em Dó (C)."
         - turn: >-
-            Ainda segurando, gire [knob:KNOB 2] (SCALE) até [scr:MIN]. Menor = melancólico e
-            sombrio. Perfeito para música eletrônica.
+            Ainda segurando, gire [knob:KNOB 2] (SCALE) até [scr:MIN]. Escala menor = melancólica e
+            sombria. Perfeito para música eletrônica.
         - turn: "Ainda segurando, gire [knob:KNOB 3] (KEYS) até [scr:WHITE]."
   - panel:
       width: 80%
@@ -146,7 +146,7 @@ pages:
           title: DRUM & BASS
           colour: blue
           meta: "[scr:REESE] · 174"
-          intro: "Notas longas e rosnando. Grave ao vivo, uma a cada um ou dois compassos:"
+          intro: "Notas longas que rosnam. Grave ao vivo, uma a cada um ou dois compassos:"
           table:
             head: [Segure, Durante]
             rows:
@@ -210,7 +210,7 @@ pages:
 
 - title: Acordes com um dedo
   lead: >-
-    Um **acorde** são algumas notas tocadas juntas. Normalmente isso precisa de vários dedos. No
+    Um **acorde** é um grupo de notas tocadas juntas. Normalmente isso precisa de vários dedos. No
     FM-1, precisa de **um**.
   blocks:
   - cols:
@@ -335,7 +335,7 @@ pages:
     - title: "[btn:ENV]: o formato"
       body: >-
         [knob:KNOB 1] ATTACK: o som surge devagar ou na hora. [knob:KNOB 4] RELEASE: quanto tempo
-        ele continua soando depois que você solta. Curto = beliscado, longo = sonhador.
+        ele continua soando depois que você solta. Curto = som de corda beliscada, longo = sonhador.
     - title: "[btn:LFO]: movimento"
       body: A máquina de wobble do Laboratório de wobble. Aponte para PIT (altura) na página LFO DEST e vira uma sirene.
     - title: "[btn:FX]: efeitos"

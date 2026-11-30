@@ -8,7 +8,7 @@ pages:
   - Usar 27 efeitos instantâneos com o beat tocando
   - Mexer no filtro como um DJ
   - Pôr eco e reverb
-  - Mutar, deixar solo e fazer um drop
+  - Usar o mute e o solo e fazer um drop
 
 - title: Efeitos na hora
   lead: >-
@@ -102,7 +102,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: mix-layer, width: 60mm, caption: "A camada MIX: a primeira linha muta, a segunda deixa solo."}
+      - screen: {img: mix-layer, width: 60mm, caption: "A camada MIX: a primeira linha muta, a segunda põe em solo."}
       right:
       - table:
           style: mini big

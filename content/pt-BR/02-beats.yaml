@@ -24,7 +24,7 @@ pages:
           O bumbo, **KICK** ([w:1]), é o TUM. A caixa, **SNARE** ([w:3]), e a palma, **CLAP** ([w:4]), são o TÁ.
           O chimbal, **HAT** ([w:5]), é o tsi-tsi-tsi que marca o tempo.
 
-          Quase todo beat que já existiu é só esses três em lugares diferentes.
+          Quase todo beat que já existiu é feito só desses três, em lugares diferentes.
       right:
       - h3: Kits para cada estilo
       - table:
@@ -55,7 +55,7 @@ pages:
         - turn: "[knob:KNOB 2] até **1** compasso."
         - turn: "[knob:KNOB 3] até [scr:COUNT]."
         - tap: "[btn:PLAY]. Você ouve 4 cliques: **4, 3, 2, 1**… e VAI! Toque seu beat."
-        - tap: "[btn:REC] quando terminar. Seu beat continua em loop. [btn:PLAY] para."
+        - tap: "[btn:REC] quando terminar. Seu beat continua em loop. [btn:PLAY] faz ele parar."
   - cols:
       left:
       - h3: 'Seu primeiro beat: "tum tsi tá tsi"'
@@ -235,7 +235,7 @@ pages:
     O dubstep é rápido (140), mas **parece** lento, porque a caixa só bate uma vez por compasso,
     bem no meio, no passo 9. Todo esse espaço vazio é onde entra o baixo wobble gigante (Parte 4).
   level_up: >-
-    Ponha um segundo bumbo no passo **8** ou **12** para dar balanço. Ponha também uma palma, CLAP ([b:4]),
+    Ponha um segundo bumbo no passo **8** ou **12** para dar balanço. Coloque também uma palma, CLAP ([b:4]),
     no passo 9, para a caixa e a palma baterem juntas. O TÁ fica muito maior.
   mission:
     title: Dubstep

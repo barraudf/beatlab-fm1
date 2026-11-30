@@ -20,7 +20,7 @@ pages:
           tap: Aperte e solte logo em seguida. Rápido!
           press: Aperte uma tecla (branca ou preta).
           hold: Deixe o dedo APERTANDO enquanto faz a próxima coisa.
-          turn: Gire um knob. Um clique de cada vez, ou rodando de uma vez.
+          turn: Gire um knob. Um clique de cada vez ou girando direto.
           look: Confira a tela.
       right:
       - h3: Como as coisas aparecem escritas
