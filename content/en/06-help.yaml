@@ -8,7 +8,7 @@ pages:
       style: help
       rows:
       - ["Everything's confusing and I'm lost in some screen", "Tap [btn:HOME]. You're back on the TRACKS screen. Always works."]
-      - ["No sound at all", "Turn up [knob:MASTER]. Hold [btn:GLO] and check nothing is muted (lit MUTE tiles). Headphones plugged in?"]
+      - ["No sound at all", "Turn up [knob:MASTER]. Hold [btn:GLO] and check nothing is muted (a muted track's MUTE tile is dark grey — press its key so it lights up in colour). Headphones plugged in?"]
       - ["The keys do strange things, a button is blinking", "A layer is locked. Tap [btn:HOME] to unlock it."]
       - ["The black keys make no sound", "Chords or magic keys are on. Hold [btn:SEL]: [knob:KNOB 1] to [scr:OFF] and [knob:KNOB 3] to [scr:OFF]. (Or that's how you set it. Then it's fine!)"]
       - ["One key plays a whole chord", "Chord mode is on: hold [btn:SEL], [knob:KNOB 1] to [scr:OFF]. Or it's a STAB sound."]

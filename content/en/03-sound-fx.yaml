@@ -18,7 +18,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: layer-punch-on, width: 60mm, caption: "Holding FX: each tile is a white key."}
+      - screen: {img: punch-26, width: 60mm, caption: "Holding FX: white keys are the wide tiles, black keys sit above them."}
       right:
       - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
       - steps:
@@ -42,7 +42,7 @@ pages:
       left:
       - panel:
           view: top
-          screen: punch-layer
+          screen: punch-26
           marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
       right:
       - steps:
@@ -51,7 +51,7 @@ pages:
             [knob:KNOB 1] **FILTER**. Left = muffled and underwater. Right = thin and tinny.
             Middle = off. Sweep it slowly for a build-up!
         - turn: "[knob:KNOB 2] **DUST**. Makes it sound like an old dusty record."
-        - turn: "[knob:KNOB 3] **DUCK**. Everything pumps with the kick. Very techno."
+        - turn: "[knob:KNOB 3] **DUCK**. Your synth tracks pump with the kick. Very techno."
         - turn: "[knob:KNOB 4] **TRACK FILTER**. Like KNOB 1, but only for the track you picked."
   - cols:
       left:

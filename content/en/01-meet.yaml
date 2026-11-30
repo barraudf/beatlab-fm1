@@ -15,7 +15,7 @@ pages:
   blocks:
   - panel:
       view: labels
-      screen: live-tracks
+      screen: tracks-26
       callouts:   # [control, label, label x, label y, text anchor]
       - [MASTER, Volume, 30, 262, end]
       - [SELECT, Tempo, 30, 310, end]
@@ -88,7 +88,7 @@ pages:
 
             No sound? Turn MASTER up. Headphones plugged in? The sound goes there instead of the speaker.
       right:
-      - panel: {marks: ["1 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
       - tip:
           title: IT REMEMBERS
           body: >-
@@ -107,7 +107,7 @@ pages:
       ratio: w45
       left:
       - screen:
-          img: live-tracks
+          img: tracks-26
           width: 66mm
           caption: "The TRACKS screen: four tracks, one per row. The highlighted one is the one you're playing."
       right:
@@ -115,10 +115,10 @@ pages:
         - turn: Turn [knob:ALGORITHM] to choose a track. The screen changes colour to match.
         - press: Play the keys. You hear **that** track's sound.
         - turn: Turn [knob:PRESETS] to change the sound of the track. There are over 150!
-      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: live-tracks}
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
   - note: >-
-      The screens in this book come from the people who made SLOOP. Yours might use CAPITAL
-      LETTERS or look a tiny bit different. It's the same thing.
+      The screens in this book come from the people who made SLOOP. Yours might show a newer
+      version number or look a tiny bit different. It's the same thing.
 
 - title: "The big secret: TAP or HOLD"
   lead: Every button does **two different jobs**. It depends on how you press it.
@@ -151,8 +151,8 @@ pages:
       right:
       - steps:
         - hold: "[btn:GLO]. The screen shows 16 tiles. One tile for each white key."
-        - press: While holding, press [w:4]. The drums go silent (**mute**).
-        - press: Press [w:4] again. They come back.
+        - press: "While holding, press [w:4]. The orange **MUTE 4** tile goes dark — the drums are muted!"
+        - press: "Press [w:4] again. It lights back up in orange — the drums are back."
         - say: Let go of [btn:GLO]. Normal again!
       - tip:
           title: LOCK A LAYER
@@ -179,7 +179,7 @@ pages:
           - turn: "[knob:PRESETS]: basses, pianos, pads, leads, bells, weird noises…"
           - tap: "[btn:OCT-] / [btn:OCT+] move the keys lower or higher. Tap both together to go back to the middle."
       right:
-      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: live-tracks}
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
       - tip:
           title: THE HOLD-A-KEY TRICK
           body: >-

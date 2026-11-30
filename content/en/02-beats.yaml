@@ -44,7 +44,7 @@ pages:
       ratio: w55
       left:
       - panel:
-          screen: live-tracks
+          screen: tracks-26
           marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
       right:
       - steps:
@@ -210,8 +210,8 @@ pages:
     Techno is all about the kick hitting every single beat: **BOOM BOOM BOOM BOOM**. The open hat
     on the off-beats makes it go **boom-TSS boom-TSS**.
   level_up: >-
-    Add a **SHAKER** ([b:10]) on every step, 1 to 16. Then hold [btn:FX] and turn [knob:KNOB 3]
-    (DUCK). Everything pumps with the kick, like a real club track.
+    Add a **SHAKER** ([b:10]) on every step, 1 to 16. Later, once you add bass or chords (Part 4),
+    hold [btn:FX] and turn [knob:KNOB 3] (DUCK) so the synths pump with the kick, like a real club track.
   mission:
     title: Techno
     items:

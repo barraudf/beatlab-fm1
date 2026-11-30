@@ -20,6 +20,8 @@ REPO = 'https://github.com/isod89/sloop-fm1.git'
 COMPOSITES = [
     ('sloop-screens.png', [36, 554, 1072], [36, 632, 1228], 480,
      [['drums-grid', 'drums-kit', 'seq-layer'], ['mix-layer', 'save-layer', 'phys'], ['fm6', 'sel-layer', 'visualiser']]),
+    ('sloop-2.6-screens.png', [36, 554, 1072], [36, 632, 1228], 480,
+     [['tracks-26', 'punch-26', 'insert-page'], ['lfo2-page', 'seq-step', 'texture-page'], ['midi-page', 'midi2-page', 'midi-learn']]),
     ('screens.png', [16, 392, 768, 1144], [16, 392, 768], 360,
      [['logo', 'tracks-rec', 'drums-techno', 'drums-kit-old'], ['presets', 'punch-layer', 'steps-old', 'key-old'],
       ['mix-old', 'erase-layer', 'free-take', 'fx-page']]),
