@@ -2,6 +2,10 @@
 
 **A hands-on manual for kids (and anyone new to music-making) for the M-VAVE FM-1 running the [SLOOP](https://github.com/isod89/sloop-fm1) firmware.**
 
+<p align="center">
+  <img src="assets/cover.png" alt="BEAT LAB manual cover" width="540">
+</p>
+
 48 illustrated A4 pages that take you from switching the FM-1 on to finishing a whole track: beats, the step grid, effects, basslines, chords, wobble bass and songs. Every page has a drawing of the FM-1 with numbered, colour-coded dots, like a LEGO instruction book. It includes beat recipes to punch in (techno, dubstep, drum & bass, an amen-style break, house, trap and breakbeat), a mission at the end of each section, a fix-it page and a cheat sheet.
 
 **[Download the latest PDF →](../../releases/latest)**. Print it at 100% scale ("actual size") on A4.
