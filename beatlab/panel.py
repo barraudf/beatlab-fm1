@@ -111,10 +111,6 @@ def fm1(marks=(), lit=None, screen=None, view='full', key_numbers=False,
     for ctrl, text, (lx, ly), anchor in callouts:
         x, y = pos(ctrl)
         o.append(f'<line x1="{x}" y1="{y}" x2="{lx}" y2="{ly}" stroke="{INK}" stroke-width="2"/>')
-    # landmark dots between white keys 4|5, 8|9, 12|13 (between key rows)
-    for i in (3, 7, 11):
-        x = (WHITE_X[i] + WHITE_X[i + 1]) / 2
-        o.append(f'<circle cx="{x:.1f}" cy="627" r="2.6" fill="{INK}"/>')
     # screen
     o.append(f'<rect x="296" y="285" width="199" height="200" rx="22" fill="#15161a" stroke="{INK}" stroke-width="2"/>')
     if screen:

@@ -56,8 +56,9 @@ pages:
       - tip:
           title: FIND KEYS WITHOUT LOOKING
           body: >-
-            See the little dots between some white keys? They split the 16 white keys into
-            **4 groups of 4**: 1–4, 5–8, 9–12, 13–16. Musicians count in fours, so this is super handy.
+            On the drum track (or while you hold a layer button), keys **1, 5, 9 and 13 glow dimly**.
+            That splits the 16 white keys into **4 groups of 4**: 1–4, 5–8, 9–12, 13–16. Musicians
+            count in fours, so this is super handy.
       right:
       - oops:
           title: IGNORE THE PRINTED WORDS

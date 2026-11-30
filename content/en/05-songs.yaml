@@ -60,7 +60,7 @@ pages:
           - ["[btn:SAVE] + [w:16]", "The **SONG** screen"]
   - h3: Make sections from your drop
   - steps:
-    - hold: "[btn:SAVE] + [w:7]: your full loop is saved as **C** (the drop). The screen says [scr:SAVE C]."
+    - hold: "[btn:SAVE] + [w:7]: your full loop is saved as **C** (the drop). The screen says [scr:SAVED C]."
     - hold: >-
         Make the **intro**: stop, pick track 4 and erase the kick ([btn:EDIT] + [w:1]) and clear
         the bass (track 1, hold [btn:REC]). Then [btn:SAVE] + [w:5] to save it as **A**.

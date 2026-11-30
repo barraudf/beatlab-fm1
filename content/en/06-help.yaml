@@ -35,8 +35,8 @@ pages:
           Edge on a computer, plug the FM-1 in by USB-C (a data cable, no hub) and press **Connect**:
       - url: isod89.github.io/sloop-fm1/webapp/editor/
       - p: >-
-          Projects → Backup → **Save a backup** writes everything to one file. **Restore** puts a
-          file back (stop playback first). Save a backup before any firmware update.
+          **Song & sections** → Backup → **Save a backup** writes everything to one file.
+          **Restore from a file** puts a file back (stop playback first). Save a backup before any firmware update.
       - h3: Recording their tracks
       - p: >-
           Over USB the FM-1 shows up as an audio input called **Felucca**. Record it in GarageBand,

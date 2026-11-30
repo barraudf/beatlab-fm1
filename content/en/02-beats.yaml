@@ -154,7 +154,7 @@ pages:
       right:
       - steps:
         - turn: "[knob:ALGORITHM] to track **4**."
-        - tap: "[btn:SEQ]. The beat grid opens. (See pads instead of a grid? Tap [btn:SEQ] again.)"
+        - tap: "[btn:SEQ]. The beat grid opens. (See pads instead of a grid? Tap [btn:SEQ] until you see the grid.)"
         - press: >-
             A **black key** picks which drum you're working on. [b:1] = kick.
             The [scr:SOUND] dial shows its name.

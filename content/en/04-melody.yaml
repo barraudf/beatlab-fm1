@@ -156,7 +156,7 @@ pages:
             - [2, 1 bar]
           after: >-
             This one is 4 bars long. Stop first, pick track 1, tap [btn:REC], turn [knob:KNOB 2] to
-            **4**, then tap [btn:PLAY] for the count-in.
+            **4** (and [knob:KNOB 3] to [scr:COUNT]), then tap [btn:PLAY] for the count-in.
   - tip:
       title: MAKE YOUR OWN
       body: >-
