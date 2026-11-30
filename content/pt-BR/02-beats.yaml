@@ -89,7 +89,7 @@ pages:
       - steps:
           start: 5
           items:
-          - hold: "[btn:ARP] e segure o chimbal [w:5]. Um rufo de chimbal **trrrrrrr** na hora, certinha no tempo."
+          - hold: "[btn:ARP] e segure o chimbal [w:5]. Um rufo de chimbal **trrrrrrr** na hora, certinho no tempo."
           - turn: Ainda segurando [btn:ARP]? Gire [knob:KNOB 1] para deixar o rufo mais rápido ou mais lento.
       - note: Faça os passos 5 e 6 enquanto grava e o rufo também fica gravado.
       right:
