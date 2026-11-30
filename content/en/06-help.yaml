@@ -18,7 +18,7 @@ pages:
       - ["A sound I tweaked sounds awful now", "Turn [knob:PRESETS] one click away and back. It reloads."]
       - ["The screen says [scr:STOP THE SONG FIRST]", "Press [btn:PLAY] to stop, then try again."]
       - ["The screen says [scr:EMPTY SECTION: REC]", "That section has nothing saved in it. Save a loop there first ([btn:SAVE] + [w:5]–[w:8])."]
-      - ["The screen says [scr:AGAIN: …]", "It wants you to be sure. Turn the knob one more click to do it, or leave it to cancel."]
+      - ["The screen says [scr:AGAIN: ...]", "It wants you to be sure. Turn the knob one more click to do it, or leave it to cancel."]
       - ["The FM-1 won't switch on", "Charge it with the USB-C cable."]
       - ["Buttons or knobs do the wrong thing", "Get a grown-up and show them the next page."]
 
@@ -37,7 +37,7 @@ pages:
       - p: >-
           Projects → Backup → **Save a backup** writes everything to one file. **Restore** puts a
           file back (stop playback first). Save a backup before any firmware update.
-      - h3: Recording his tracks
+      - h3: Recording their tracks
       - p: >-
           Over USB the FM-1 shows up as an audio input called **Felucca**. Record it in GarageBand,
           Audacity or similar. Keep MASTER well up, or set HOME menu (hold HOME) → AUDIO → USB AUDIO to FULL.

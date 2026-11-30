@@ -94,7 +94,7 @@ def fm1(marks=(), lit=None, screen=None, view='full', key_numbers=False,
     marks = [(m[0], norm(m[1])) + tuple(m[2:]) for m in marks]
     callouts = [(norm(c[0]),) + tuple(c[1:]) for c in callouts]
     marked = {m[1]: m for m in marks}
-    views = {'full': (40, 200, 920, 605), 'keys': (95, 500, 810, 310),
+    views = {'full': (40, 200, 920, 605), 'keys': (95, 512, 810, 298),
              'top': (40, 200, 920, 345), 'keysonly': (100, 530, 800, 200),
              'cover': (70, 240, 860, 520), 'labels': (-250, 175, 1490, 625)}
     vx, vy, vw, vh = views[view]
@@ -160,7 +160,7 @@ def fm1(marks=(), lit=None, screen=None, view='full', key_numbers=False,
         else:
             o.append(f'<rect x="{x - 2:.1f}" y="{BY - 22}" width="4" height="38" rx="2" fill="#f4f4f4"/>')
         if black_labels:
-            o.append(f'<text x="{x:.1f}" y="{BY - 44}" text-anchor="middle" font-size="11" fill="{INK}" font-weight="700">{black_labels.get(n, "")}</text>')
+            o.append(f'<text x="{x:.1f}" y="{BY - 57}" text-anchor="middle" font-size="11" fill="{INK}" font-weight="700">{black_labels.get(n, "")}</text>')
     # white keys
     for i, x in enumerate(WHITE_X):
         c = f'W{i + 1}'
@@ -204,13 +204,3 @@ def fm1(marks=(), lit=None, screen=None, view='full', key_numbers=False,
             o.append(f'<text x="{tx}" y="{by + 4.6}" text-anchor="middle" font-size="12.5" font-weight="700" fill="{col}" font-family="Fredoka, sans-serif">{lab}</text>')
     o.append('</svg>')
     return ''.join(o)
-
-
-if __name__ == '__main__':
-    marks = [(1, 'ALGORITHM', 'turn'), (2, 'SEQ', 'tap'), (3, 'F#3', 'press'),
-             (4, 'W1', 'press'), (5, 'W5', 'press'), (6, 'PLAY', 'tap'), (7, 'K2', 'turn'), (8, 'EDIT', 'hold'), (9, 'PRESETS', 'turn'), (10, 'OCT-', 'tap')]
-    html = f'''<html><head><style>@font-face{{font-family:Fredoka;src:url(fonts/fredoka-latin-600-normal.woff2)}}
-@font-face{{font-family:"Space Mono";src:url(fonts/space-mono-latin-700-normal.woff2);font-weight:700}}
-@font-face{{font-family:"Space Mono";src:url(fonts/space-mono-latin-400-normal.woff2);font-weight:400}}</style></head>
-<body style="margin:0;background:#fff;width:1000px">{fm1(marks, screen="live-tracks.png")}{fm1(view="keys", key_numbers=True)}</body></html>'''
-    open('/home/claude/book/test.html', 'w').write(html)

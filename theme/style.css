@@ -143,6 +143,7 @@ table.mini.big td { padding: 2.6mm 1.5mm; font-size: 11pt; }
 .pill.kit { background: #fff; color: #1f2126; border: .5mm solid #1f2126; }
 table.grid { border-collapse: separate; border-spacing: .9mm; width: 100%; margin: 1mm 0 2mm; table-layout: fixed; }
 table.grid th.lab, table.grid td.lab { width: 30mm; }
+.two table.grid th.lab, .two table.grid td.lab { width: auto; }
 table.grid caption { text-align: left; font-family: Fredoka; font-weight: 600; }
 table.grid th { font-family: Fredoka; font-weight: 600; font-size: 8.5pt; color: #5b616b; padding-bottom: .5mm; }
 table.grid th.lab { text-align: left; font-size: 7pt; letter-spacing: .08em; }

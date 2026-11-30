@@ -106,8 +106,10 @@ Each block is one `type: value` item.
    - anything inside `[scr:…]`, `[btn:…]` or `[knob:…]`. That's what the FM-1 shows, in English.
    - sound and kit names (`KICK`, `JUNGLE`, `ACID 303`), panel `marks`, `rows`, `bpm`, `kit`, `lit`.
    - the action keys of steps (`- turn:` stays `- turn:`). Their on-page words come from `strings.yaml` → `actions`.
-3. Run `python tools/check_translation.py <code>`. It lists any place where your copy's structure or device facts drifted from English.
+3. Run `python tools/check_translation.py <code>`. It checks `strings.yaml` keys/placeholders and lists any place where your copy's structure or device facts drifted from English.
 4. Build with `python -m beatlab <code>`.
+
+**Fonts:** `theme/fonts/` bundles `latin` and `latin-ext` subsets, so most European languages (French, Polish, German, Spanish, Czech, etc.) work out of the box. Languages using other scripts (such as Cyrillic, Japanese, Korean or Arabic) will need matching font files added to `theme/fonts/` and `beatlab/build.py`.
 
 When the English book changes, translations need the same change. Run the checker to find where.
 

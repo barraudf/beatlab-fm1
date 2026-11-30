@@ -181,19 +181,20 @@ pages:
       - p: >-
           [b:1] KICK ↔ KICK 2 · [b:2] SNARE ↔ SNARE 2<br>[b:5] HAT ↔ PEDAL HAT ·
           [b:7] LOW TOM ↔ HI TOM<br>[b:10] SHAKER ↔ CONGA
+      right:
       - oops:
           title: ALWAYS CHECK THE SCREEN
           body: >-
             Look at the [scr:SOUND] dial before you press white keys. If it says [scr:KICK 2] but
             you wanted [scr:KICK], press the black key again.
-      right:
-      - h3: Reading the recipe cards
-      - p: >-
-          The next pages have beat recipes. Each row is one drum. Coloured squares are steps to
-          switch on. The number in the square is the white key to press.
-      - grid: [[KICK, [1, 5, 9, 13]]]
-      - p: "So this row means: press [b:1] to pick KICK, then press [w:1] [w:5] [w:9] [w:13]."
-      - p: A **pale** square means a **soft** hit. See the Amen page for how.
+  - h3: Reading the recipe cards
+  - p: >-
+      The next pages have beat recipes. Each row is one drum. Coloured squares are steps to
+      switch on. The number in the square is the white key to press.
+  - grid: [[KICK, [1, 5, 9, 13]]]
+  - p: >-
+      So this row means: press [b:1] to pick KICK, then press [w:1] [w:5] [w:9] [w:13].
+      A **pale** square means a **soft** hit. See the Amen page for how.
 
 - layout: recipe
   title: TECHNO

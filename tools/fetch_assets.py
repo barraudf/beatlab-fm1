@@ -8,7 +8,8 @@ committed here, because their licence is SLOOP's to give.
     python tools/fetch_assets.py            # uses the pinned commit
     python tools/fetch_assets.py --src ~/dev/sloop-fm1   # use a local checkout instead
 """
-import argparse, os, shutil, subprocess, sys, tempfile
+import argparse, os, subprocess, tempfile
+from contextlib import nullcontext
 from PIL import Image, ImageChops
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -45,38 +46,33 @@ def main():
     ap.add_argument('--src', help='a local SLOOP checkout to use instead of fetching')
     a = ap.parse_args()
     commit, version = pinned()
-    tmp = None
-    if a.src:
-        src = os.path.expanduser(a.src)
-    else:
-        tmp = tempfile.mkdtemp()
-        print(f'Fetching SLOOP {version} ({commit[:7]})…')
-        checkout(commit, tmp)
-        src = tmp
-    screens = os.path.join(src, 'assets', 'screens')
-    os.makedirs(OUT, exist_ok=True)
-    n = 0
-    for fn, xs, ys, size, names in COMPOSITES:
-        im = Image.open(os.path.join(screens, fn)).convert('RGB')
-        for r, y in enumerate(ys):
-            for col, x in enumerate(xs):
-                tile = im.crop((x, y, x + size, y + size))
-                if size != 480:
-                    tile = tile.resize((480, 480), Image.LANCZOS)
-                tile.save(os.path.join(OUT, names[r][col] + '.png'))
-                n += 1
-    for name in SINGLES:
-        Image.open(os.path.join(screens, name + '.png')).convert('RGB').save(os.path.join(OUT, name + '.png'))
+    ctx = nullcontext(os.path.expanduser(a.src)) if a.src else tempfile.TemporaryDirectory()
+    with ctx as src:
+        if not a.src:
+            print(f'Fetching SLOOP {version} ({commit[:7]})…')
+            checkout(commit, src)
+        screens = os.path.join(src, 'assets', 'screens')
+        os.makedirs(OUT, exist_ok=True)
+        n = 0
+        for fn, xs, ys, size, names in COMPOSITES:
+            im = Image.open(os.path.join(screens, fn)).convert('RGB')
+            for r, y in enumerate(ys):
+                for col, x in enumerate(xs):
+                    tile = im.crop((x, y, x + size, y + size))
+                    if size != 480:
+                        tile = tile.resize((480, 480), Image.LANCZOS)
+                    tile.save(os.path.join(OUT, names[r][col] + '.png'))
+                    n += 1
+        for name in SINGLES:
+            Image.open(os.path.join(screens, name + '.png')).convert('RGB').save(os.path.join(OUT, name + '.png'))
+            n += 1
+        # the sailboat logo, black made transparent for the dark cover
+        logo = Image.open(os.path.join(src, 'assets', 'logo', 'sloop-logo.png')).convert('RGB')
+        r, g, b = logo.split()
+        alpha = ImageChops.lighter(ImageChops.lighter(r, g), b).point(lambda v: min(255, int(v * 1.6)))
+        logo.putalpha(alpha)
+        logo.save(os.path.join(OUT, 'sloop-logo-t.png'))
         n += 1
-    # the sailboat logo, black made transparent for the dark cover
-    logo = Image.open(os.path.join(src, 'assets', 'logo', 'sloop-logo.png')).convert('RGB')
-    r, g, b = logo.split()
-    alpha = ImageChops.lighter(ImageChops.lighter(r, g), b).point(lambda v: min(255, int(v * 1.6)))
-    logo.putalpha(alpha)
-    logo.save(os.path.join(OUT, 'sloop-logo-t.png'))
-    n += 1
-    if tmp:
-        shutil.rmtree(tmp, ignore_errors=True)
     print(f'{n} images -> {os.path.relpath(OUT, ROOT)}/')
 
 

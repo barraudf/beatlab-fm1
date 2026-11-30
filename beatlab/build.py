@@ -1,5 +1,6 @@
 """Build the manual: content/<lang>/*.yaml -> dist/beatlab-<lang>.html (+ .pdf)."""
 import argparse, glob, os, sys
+from pathlib import Path
 import yaml
 from .blocks import Ctx, render_blocks, asset_uri, panel_svg, ROOT
 from .markup import inline
@@ -135,7 +136,7 @@ def build_pdf(html_path):
             b = await p.chromium.launch(**({'executable_path': chrome} if chrome else {}))
             pg = await b.new_page()
             await pg.emulate_media(media='print')
-            await pg.goto('file://' + os.path.abspath(html_path))
+            await pg.goto(Path(html_path).resolve().as_uri())
             await pg.evaluate('document.fonts.ready')
             await pg.wait_for_timeout(500)
             scales = await pg.evaluate(FIT_JS)
@@ -153,7 +154,11 @@ def main(argv=None):
     ap.add_argument('langs', nargs='*', help='language folders under content/ (default: all)')
     ap.add_argument('--html-only', action='store_true', help='skip the PDF step')
     a = ap.parse_args(argv)
-    langs = a.langs or sorted(os.listdir(os.path.join(ROOT, 'content')))
+    content_dir = os.path.join(ROOT, 'content')
+    langs = a.langs or sorted(
+        d for d in os.listdir(content_dir)
+        if not d.startswith('.') and os.path.isdir(os.path.join(content_dir, d))
+    )
     for lang in langs:
         path, n = build_html(lang)
         print(f'{lang}: {n} pages -> {os.path.relpath(path, ROOT)}')

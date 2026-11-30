@@ -32,11 +32,15 @@ tools/
 Needs Python 3.10+.
 
 ```sh
+python3 -m venv .venv
+source .venv/bin/activate               # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python -m playwright install chromium   # the browser used to make the PDF
 python tools/fetch_assets.py            # SLOOP screen images -> assets/sloop/
 python -m beatlab                       # -> dist/beatlab-en.html and dist/beatlab-en.pdf
 ```
+
+If you already have Chrome or Chromium installed, you can skip the `playwright install` step and point `BEATLAB_CHROME` at its binary (for example, on macOS: `BEATLAB_CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" python -m beatlab`).
 
 `python -m beatlab en --html-only` skips the PDF and is much faster: open `dist/beatlab-en.html` in Chrome to preview (the layout is A4 pages). Each page's content is scaled to fill the page when the PDF is made, so the HTML preview looks a little smaller than the PDF.
 
