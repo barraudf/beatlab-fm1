@@ -34,7 +34,7 @@ def shape(x, path='', parent='', out=None):
             p = f'{path}.{k}'
             if k == 'screen' and isinstance(v, dict):
                 # a screen block: the image is a fact, the caption is text
-                out.append((p, repr((v.get('img'), v.get('width')))))
+                out.append((p, repr((sorted(v), v.get('img'), v.get('width')))))
             elif k in FACTS:
                 out.append((p, repr(v)))
             elif k == 'rows':

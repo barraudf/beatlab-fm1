@@ -85,13 +85,13 @@ pages:
         - tap: "[btn:REC]. A gravação começa na hora (a luz do REC fica acesa)."
         - press: Toque mais peças de bateria. Uma palma nos tempos 2 e 4? Um prato de ataque no começo?
         - tap: "[btn:REC] de novo para parar de gravar. O beat continua tocando."
-      - h3: Rufadas!
+      - h3: Rufos!
       - steps:
           start: 5
           items:
-          - hold: "[btn:ARP] e segure o chimbal [w:5]. Uma rufada de chimbal **trrrrrrr** na hora, certinha no tempo."
-          - turn: Ainda segurando [btn:ARP]? Gire [knob:KNOB 1] para deixar a rufada mais rápida ou mais lenta.
-      - note: Faça os passos 5 e 6 enquanto grava e a rufada também fica gravada.
+          - hold: "[btn:ARP] e segure o chimbal [w:5]. Um rufo de chimbal **trrrrrrr** na hora, certinha no tempo."
+          - turn: Ainda segurando [btn:ARP]? Gire [knob:KNOB 1] para deixar o rufo mais rápido ou mais lento.
+      - note: Faça os passos 5 e 6 enquanto grava e o rufo também fica gravado.
       right:
       - panel:
           screen: tracks-rec
@@ -107,7 +107,7 @@ pages:
       items:
       - Grave o "tum tsi tá tsi" a 100 BPM.
       - Faça um overdub com uma palma ou um chimbal aberto por cima.
-      - Grave uma rufada de chimbal com o ARP.
+      - Grave um rufo de chimbal com o ARP.
 
 - title: Ops! Consertando erros
   lead: Todo mundo erra gravando. Produtores profissionais erram o dia inteiro. Veja como consertar.
@@ -157,7 +157,7 @@ pages:
         - turn: "[knob:ALGORITHM] até o track **4**."
         - tap: "[btn:SEQ]. O grid abre. (Aparecem pads em vez de um grid? Toque [btn:SEQ] até ver o grid.)"
         - press: >-
-            Uma **tecla preta** escolhe em qual peça você está mexendo. [b:1] = bumbo.
+            Uma **tecla preta** escolhe em qual peça você está mexendo. [b:1] = bumbo (KICK).
             O mostrador [scr:SOUND] mostra o nome dela.
         - press: >-
             Agora cada **tecla branca** é um passo. Aperte [w:1] para pôr um bumbo no passo 1.
@@ -170,7 +170,7 @@ pages:
       lit: {W1: orange, W5: orange, W9: orange, W13: orange}
       caption: Quatro bumbos nos passos 1, 5, 9 e 13. É assim que começa quase toda música de pista!
 
-- title: Escolhendo a bateria com as teclas pretas
+- title: Escolhendo as peças com as teclas pretas
   lead: >-
     No grid, as teclas pretas escolhem a peça **sem fazer barulho**. Veja qual é qual.
   blocks:
@@ -242,7 +242,7 @@ pages:
     items:
     - Monte a receita.
     - Experimente o kit TRAP com o mesmo ritmo.
-    - Grave uma rufada de chimbal com o ARP nos passos 13 a 16.
+    - Grave um rufo de chimbal com o ARP nos passos 13 a 16.
 
 - layout: recipe
   title: DRUM & BASS
@@ -329,7 +329,7 @@ pages:
       - [KICK, [1, 7, 11]]
       - [CLAP, [9]]
       - [HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
-      note: "No trap, o chimbal é feito de rufadas: grave uma rufada com o ARP ([btn:ARP] + [w:5]) nos passos 13–16."
+      note: "No trap, o chimbal é feito de rufos: grave um rufo com o ARP ([btn:ARP] + [w:5]) nos passos 13–16."
   - minirec:
       title: BREAKBEAT
       bpm: 132
@@ -372,7 +372,7 @@ pages:
   - tip:
       title: UMA VIRADA QUE SÓ TOCA ÀS VEZES
       body: >-
-        Quer uma rufada de caixa que só toca quando você pede? Segure [btn:SEQ], segure o passo e
+        Quer um rufo de caixa que só toca quando você pede? Segure [btn:SEQ], segure o passo e
         toque [btn:OCT+] até aparecer um [scr:F] pequenininho. Esse passo agora é **SÓ DE VIRADA**.
         Ele só toca quando você segura [btn:GLO] + [w:9]. Coisa de profissional!
   - mission:

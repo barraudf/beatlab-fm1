@@ -106,7 +106,7 @@ pages:
           - ["[btn:FX] + [knob:KNOB 1]", "filtro de DJ"]
           - ["[btn:FX] + [knob:KNOB 3]", "duck / pulsar"]
           - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "banho de reverb / eco"]
-          - ["[btn:ARP] + tecla", "rufada / nota repetida"]
+          - ["[btn:ARP] + tecla", "rufo / nota repetida"]
           - ["[btn:SEQ] + tecla", "liga / desliga um passo"]
           - ["[btn:SEQ] + [knob:KNOB 2]", "velocidade dos passos (DIV)"]
           - ["[btn:SEQ] + [knob:KNOB 4]", "quantos passos"]

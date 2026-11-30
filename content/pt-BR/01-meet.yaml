@@ -63,7 +63,7 @@ pages:
       - oops:
           title: IGNORE AS PALAVRAS IMPRESSAS
           body: >-
-            Embaixo das teclas pretas está escrito coisas como **OP1**, **PIT** e **POLY**. Isso é
+            Embaixo das teclas pretas estão escritas coisas como **OP1**, **PIT** e **POLY**. Isso é
             do software antigo do FM-1. O seu FM-1 roda o **SLOOP**, que usa as teclas de outro
             jeito. Use só os números deste livro.
   - h3: Que tal colar adesivos com os números?
@@ -169,7 +169,7 @@ pages:
       - h3: O track da bateria
       - steps:
         - turn: "[knob:ALGORITHM] até o track **4** (laranja)."
-        - press: Cada tecla branca é uma peça de bateria. [w:1] é o bumbo, [w:3] é a caixa, [w:5] é o chimbal.
+        - press: Cada tecla branca é uma peça de bateria. [w:1] é o bumbo (KICK), [w:3] é a caixa (SNARE), [w:5] é o chimbal (HAT).
         - turn: "[knob:PRESETS] escolhe outro **kit de bateria**. Experimente [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
       - h3: Os sintetizadores
       - steps:
