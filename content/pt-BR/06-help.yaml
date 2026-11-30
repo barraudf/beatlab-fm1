@@ -1,0 +1,139 @@
+part: 6
+pages:
+
+- title: SOCORRO! Página do conserto
+  lead: Alguma coisa estranha acontecendo? Procure aqui.
+  blocks:
+  - table:
+      style: help
+      rows:
+      - ["Está tudo confuso e me perdi em alguma tela", "Toque [btn:HOME]. Você volta para a tela TRACKS. Sempre funciona."]
+      - ["Não sai som nenhum", "Aumente o [knob:MASTER]. Segure [btn:GLO] e confira se nada está mutado (o quadradinho MUTE de um track mutado fica cinza-escuro: aperte a tecla dele para ele acender colorido). Tem fone ligado?"]
+      - ["As teclas fazem coisas estranhas, um botão está piscando", "Tem uma camada travada. Toque [btn:HOME] para destravar."]
+      - ["As teclas pretas não fazem som", "Os acordes ou as teclas mágicas estão ligados. Segure [btn:SEL]: [knob:KNOB 1] em [scr:OFF] e [knob:KNOB 3] em [scr:OFF]. (Ou foi você que ajustou assim. Aí está tudo certo!)"]
+      - ["Uma tecla toca um acorde inteiro", "O modo de acorde está ligado: segure [btn:SEL], [knob:KNOB 1] em [scr:OFF]. Ou é um som de STAB."]
+      - ["Gravei uma coisa horrível", "[btn:EDIT] + [btn:OCT-] = desfazer. Ou segure [btn:REC] por 2 segundos para limpar o track."]
+      - ["Está gravando e eu não quero", "A luz do REC está acesa. Toque [btn:REC] para parar de gravar."]
+      - ["Minhas notas mudaram um pouquinho de lugar depois de gravar", "É normal. O FM-1 encaixa as notas no tempo para soarem certinhas."]
+      - ["Um som que eu mexi ficou horrível", "Gire [knob:PRESETS] um clique e volte. Ele recarrega."]
+      - ["A tela mostra [scr:STOP THE SONG FIRST]", "Aperte [btn:PLAY] para parar e tente de novo."]
+      - ["A tela mostra [scr:EMPTY SECTION: REC]", "Não tem nada salvo nessa seção. Salve um loop nela antes ([btn:SAVE] + [w:5]–[w:8])."]
+      - ["A tela mostra [scr:AGAIN: ...]", "Ela quer que você confirme. Gire o knob mais um clique para fazer, ou deixe quieto para cancelar."]
+      - ["O FM-1 não liga", "Carregue com o cabo USB-C."]
+      - ["Botões ou knobs fazem a coisa errada", "Chame um adulto e mostre a próxima página."]
+
+- title: Para os adultos
+  lead: >-
+    Algumas coisas que pai, mãe ou responsável podem precisar. A referência completa é o guia do
+    SLOOP no GitHub (isod89/sloop-fm1, GUIDE.md, em inglês).
+  blocks:
+  - cols:
+      left:
+      - h3: Backups e várias músicas
+      - p: >-
+          O FM-1 guarda uma música (seções A–D). Para guardar mais, abra o editor web no Chrome ou
+          no Edge num computador, ligue o FM-1 por USB-C (cabo de dados, sem hub) e clique em **Connect**:
+      - url: isod89.github.io/sloop-fm1/webapp/editor/
+      - p: >-
+          **Song & sections** → Backup → **Save a backup** grava tudo num arquivo só.
+          **Restore from a file** carrega um arquivo de volta (pare a reprodução antes). Faça um backup antes de qualquer atualização de firmware.
+      - h3: Gravando as músicas das crianças
+      - p: >-
+          Pelo USB, o FM-1 aparece como uma entrada de áudio chamada **Felucca**. Grave no GarageBand,
+          no Audacity ou num programa parecido. Deixe o MASTER bem alto, ou ajuste no menu HOME (segure HOME) → AUDIO → USB AUDIO para FULL.
+      - h3: Versão
+      - p: Segure HOME → SYSTEM → ABOUT. Este livro foi escrito para o SLOOP 2.8.5.
+      right:
+      - h3: Resgate
+      - table:
+          rows:
+          - ["Botões/knobs com defeito", "Segure OCT− e OCT+ enquanto liga: calibração do hardware. Ou menu HOME → SYSTEM → HARDWARE CALIBRATION."]
+          - ["O SLOOP não inicia", "Segure OCT− enquanto liga (USB RESCUE) e reinstale por isod89.github.io/sloop-fm1"]
+          - ["A instalação parou no meio", "Clique em INSTALL de novo na página do instalador."]
+          - ["\"UPDATE MODE\" sem querer", "Segurar OCT− e OCT+ por 5 s com a música parada ativa esse modo. Solte durante a contagem para cancelar."]
+      - h3: Ajustes úteis (segure HOME)
+      - p: >-
+          **SCREEN → COLOR** muda as cores da tela. **LIGHTS** ajusta as luzes das teclas.
+          **AUDIO → SPEAKER LOWCUT** evita que o alto-falante pequeno distorça com grave forte.
+      - h3: Voltar ao firmware original
+      - p: >-
+          Use a ferramenta M-UPGRADE da M-VAVE com o firmware oficial do FM-1. Os detalhes estão no
+          guia do SLOOP, seção 25.
+  - note: >-
+      O SLOOP é um firmware livre e de código aberto feito por isod89, baseado no Felucca, de Leo
+      Kuroshita / Hügelton Instruments. M-VAVE e FM-1 são marcas registradas de seus donos. As imagens
+      de tela são do projeto SLOOP.
+
+- title: Cola
+  blocks:
+  - cols:
+      left:
+      - h3: Botões sozinhos
+      - table:
+          style: cs
+          rows:
+          - ["[btn:PLAY]", "começa / para"]
+          - ["[btn:REC]", "grava agora / para de gravar"]
+          - ["segure [btn:REC] 2 s", "limpa este track"]
+          - ["[btn:HOME]", "volta para a TRACKS"]
+          - ["[btn:OCT-] [btn:OCT+]", "oitava abaixo / acima (os dois: meio)"]
+          - ["[btn:SEQ] na bateria", "o grid (de novo: kit, som)"]
+          - ["[btn:SAVE] na TRACKS", "tela SONG"]
+      - h3: Knobs
+      - table:
+          style: cs
+          rows:
+          - ["[knob:ALGORITHM]", "escolhe o track 1–4"]
+          - ["[knob:PRESETS]", "som / kit de bateria"]
+          - ["[knob:SELECT]", "andamento (na TRACKS)"]
+          - ["[knob:MASTER]", "volume"]
+          - ["[knob:KNOB 1] na TRACKS", "swing"]
+          - ["[knob:KNOB 2] na TRACKS", "volume do track"]
+      - h3: Conserte
+      - table:
+          style: cs
+          rows:
+          - ["[btn:EDIT] + [btn:OCT-]", "DESFAZER"]
+          - ["[btn:EDIT] + [btn:OCT+]", "refazer"]
+          - ["[btn:EDIT] + tecla", "apaga aquela peça / nota"]
+          - ["páginas SAVE → TOOLS → NEW", "loop novo e vazio"]
+      right:
+      - h3: Segure + …
+      - table:
+          style: cs
+          rows:
+          - ["[btn:FX] + tecla", "efeito na hora"]
+          - ["[btn:FX] + [knob:KNOB 1]", "filtro de DJ"]
+          - ["[btn:FX] + [knob:KNOB 3]", "duck / pulsar"]
+          - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "banho de reverb / eco"]
+          - ["[btn:ARP] + tecla", "rufada / nota repetida"]
+          - ["[btn:SEQ] + tecla", "liga / desliga um passo"]
+          - ["[btn:SEQ] + [knob:KNOB 2]", "velocidade dos passos (DIV)"]
+          - ["[btn:SEQ] + [knob:KNOB 4]", "quantos passos"]
+          - ["[btn:SEL] + tecla", "tom da música"]
+          - ["[btn:SEL] + [knob:KNOB 1]", "acordes"]
+          - ["[btn:SEL] + [knob:KNOB 2]", "escala"]
+          - ["[btn:SEL] + [knob:KNOB 3]", "teclas mágicas (WHITE)"]
+          - ["[btn:GLO] + [w:1]–[w:4]", "mutar"]
+          - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
+          - ["[btn:GLO] + [w:9]", "virada"]
+          - ["[btn:GLO] + [w:16]", "tap tempo"]
+          - ["[btn:SAVE] + [w:1]–[w:4]", "toca a seção A–D"]
+          - ["[btn:SAVE] + [w:5]–[w:8]", "salva a seção A–D"]
+          - ["[btn:SAVE] + [w:13]", "modo loop ↔ música"]
+          - ["[btn:SAVE] + [w:14]", "grava a ordem da música"]
+          - ["qualquer camada + [btn:HOME]", "trava aberta"]
+
+- title: "Cola: teclas"
+  blocks:
+  - h3: Sons de bateria (track 4)
+  - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
+  - note: Rótulos em cima das teclas pretas = qual peça elas escolhem no grid.
+  - h3: Efeitos na hora (segure FX)
+  - fxkeys: true
+  - h3: Andamentos
+  - tempos: [[Hip hop, 85–95], [House, 120–126], [Techno, 125–135], [Dubstep, "140"], [Trap, "140"], [Drum & bass, 170–176]]
+  - h3: Teclas mágicas (key C, MIN, WHITE)
+  - p: >-
+      [w:5] e [w:12] = notas de casa. Acordes: [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm ·
+      [w:9] Gm · [w:10] A♭ · [w:11] B♭

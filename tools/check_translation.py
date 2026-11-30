@@ -32,7 +32,10 @@ def shape(x, path='', parent='', out=None):
         for k in keys:
             v = x[k]
             p = f'{path}.{k}'
-            if k in FACTS:
+            if k == 'screen' and isinstance(v, dict):
+                # a screen block: the image is a fact, the caption is text
+                out.append((p, repr((v.get('img'), v.get('width')))))
+            elif k in FACTS:
                 out.append((p, repr(v)))
             elif k == 'rows':
                 if page_kind in ('recipe', 'minirec'):

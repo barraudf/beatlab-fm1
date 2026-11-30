@@ -1,0 +1,358 @@
+part: 4
+pages:
+
+- layout: opener
+  title: Melodia
+  sub: Linhas de baixo, acordes e melodias. É aqui que o beat vira MÚSICA.
+  learn:
+  - Escolher sons de baixo, de acorde e de lead
+  - Usar as teclas mágicas para toda nota combinar
+  - Gravar uma linha de baixo
+  - Tocar acordes enormes com um dedo só
+  - Fazer um baixo wobble
+
+- title: Sons de sintetizador
+  lead: >-
+    Os tracks 1, 2 e 3 são sintetizadores. Um bom jeito de usar: **1 = baixo**, **2 = acordes**,
+    **3 = melodia**.
+  blocks:
+  - soundtab:
+      head: [1 · BAIXO, 2 · ACORDES, 3 · MELODIA]
+      rows:
+      - [Techno, [ACID 303, MONO BASS], [RAVE STAB, DUB CHORD], [FM PLUCK, SUPERSAW]]
+      - [Dubstep, [WOBBLE, SUB BASS], [DARK STR, ATMOS PAD], [HOOVER, SYNC LEAD]]
+      - [Drum & bass, [REESE, SUB BASS], [WARM PAD, RHODES], [GLASS BELL, PWM LEAD]]
+      - [Chill, [808 BOOM, UP BASS], [RHODES, LOFI KEYS], [LOFI FLUTE, KALIMBA]]
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - turn: "[knob:ALGORITHM] até o track."
+        - turn: >-
+            [knob:PRESETS] até aparecer o nome do som. Os sons estão separados por tipo: baixos,
+            teclados, órgãos, pads, leads, plucks e sinos, stabs, efeitos.
+        - tap: "[btn:OCT-] / [btn:OCT+] se estiver grave ou agudo demais."
+      right:
+      - tip:
+          title: FAVORITOS
+          body: >-
+            Achou um som que você adorou? Marque como **favorito** para ele aparecer primeiro na
+            lista: toque [btn:GLO], toque [btn:SAVE], gire [knob:SELECT] até a tela mostrar
+            [scr:PRESETS] e então gire [knob:KNOB 4] para a direita. [scr:FAV ADDED]!
+  - oops:
+      title: OS STABS JÁ TOCAM ACORDES
+      body: >-
+        Sons com STAB ou CHORD no nome (como RAVE STAB) já tocam um acorde inteiro com uma tecla só.
+        Não ligue o modo de acorde com eles. Vira nota demais!
+
+- title: As teclas mágicas
+  lead: >-
+    Normalmente, algumas notas soam ótimas juntas e outras soam… erradas. Vamos ajustar o FM-1
+    para **toda tecla branca soar bem**.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: sel-layer, width: 58mm, caption: "A camada KEY (segurando SEL). No SLOOP 2.8, o Dó (C) acende nas teclas brancas 5 e 12."}
+      right:
+      - steps:
+        - hold: "[btn:SEL] (o segundo botão, ao lado do FX)."
+        - press: "Sem soltar, aperte [w:5]. A tela mostra [scr:KEY C]. Sua música agora está em Dó (C)."
+        - turn: >-
+            Ainda segurando, gire [knob:KNOB 2] (SCALE) até [scr:MIN]. Menor = melancólico e
+            sombrio. Perfeito para música eletrônica.
+        - turn: "Ainda segurando, gire [knob:KNOB 3] (KEYS) até [scr:WHITE]."
+  - panel:
+      width: 80%
+      screen: sel-layer
+      marks: ["1 SEL hold", "2 W5 press", "3 K2 turn", "4 K3 turn"]
+      lit: {W5: green}
+  - cols:
+      left:
+      - tip:
+          title: O QUE ACONTECEU?
+          body: >-
+            Agora as teclas brancas só tocam notas da escala. [w:5] é a **nota de casa** (os
+            músicos chamam de tônica). As melodias adoram terminar nela. As teclas pretas ficam mudas.
+      right:
+      - oops:
+          title: FAÇA ISSO EM CADA TRACK
+          body: Repita o passo 4 nos tracks 1, 2 e 3. Antes, escolha o track com [knob:ALGORITHM].
+
+- title: Grave uma linha de baixo
+  lead: Seu beat toca e você toca o baixo por cima. Igual a uma banda de verdade.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: tracks-rec
+          marks: ["1 ALGORITHM turn", "2 PLAY tap", "3 REC tap @829,371", "4 W5 press", "5 REC tap"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] até o track **1** (azul)."
+        - tap: "[btn:PLAY] no seu beat. Ensaie junto algumas vezes antes!"
+        - tap: "[btn:REC] bem no **1**. (A luz do PLAY pisca em cada tempo. Fique de olho!)"
+        - press: Toque sua linha de baixo. Segure a tecla para uma nota longa.
+        - tap: "[btn:REC] de novo para parar de gravar."
+      - oops:
+          title: NÃO GOSTOU?
+          body: >-
+            Segure [btn:EDIT] + [btn:OCT-] para desfazer e tente de novo. Ou segure [btn:REC] por
+            2 segundos para apagar o track 1 inteiro.
+  - h3: "Ou: ponha as notas no grid"
+  - p: "Mais fácil para linhas de baixo rápidas e saltitantes:"
+  - steps:
+      small: true
+      items:
+      - press: Toque uma vez a nota que você quer, por exemplo [w:5].
+      - hold: "[btn:SEQ]. Agora as teclas brancas voltam a ser passos, igual ao grid da bateria."
+      - press: Aperte os passos onde essa nota deve tocar. Solte o SEQ.
+      - say: Toque outra nota, segure o SEQ de novo e ponha os passos dela. Repita!
+
+- title: Receitas de linha de baixo
+  lead: >-
+    Use as **teclas mágicas** (key C, escala MIN, teclas WHITE). Depois use o jeito do grid: toque
+    a tecla, segure [btn:SEQ] e aperte os passos.
+  blocks:
+  - cols3:
+    - - brec:
+          title: ACID TECHNO
+          colour: orange
+          meta: "[scr:ACID 303] · 130"
+          table:
+            head: [Toque, Depois SEQ + passos]
+            rows:   # [white key, [steps]]
+            - [5, [1, 3, 4, 7, 9, 11, 15]]
+            - [12, [6, 14]]
+            - [11, [12, 16]]
+          after: >-
+            **Faça ele gritar:** toque [btn:EDIT] até a tela mostrar [scr:FLT]. Gire [knob:KNOB 1] (CUT)
+            e [knob:KNOB 2] (RES) com a música tocando. Esse é o som acid!
+    - - brec:
+          title: DUBSTEP
+          colour: violet
+          meta: "[scr:WOBBLE] · 140"
+          intro: "Baixo wobble precisa de notas **longas**, então grave este ao vivo:"
+          table:
+            head: [Segure, Durante]
+            rows:
+            - [5, tempos 1 e 2]
+            - [3, tempo 3]
+            - [4, tempo 4]
+          after: >-
+            Toque [btn:OCT-] antes: mais grave = mais pesado. Depois vire a página para fazer ele **wobblar** no ritmo.
+    - - brec:
+          title: DRUM & BASS
+          colour: blue
+          meta: "[scr:REESE] · 174"
+          intro: "Notas longas e rosnando. Grave ao vivo, uma a cada um ou dois compassos:"
+          table:
+            head: [Segure, Durante]
+            rows:
+            - [5, 1 compasso]
+            - [3, 1 compasso]
+            - [1, 1 compasso]
+            - [2, 1 compasso]
+          after: >-
+            Esta tem 4 compassos. Pare a música, escolha o track 1, toque [btn:REC], gire [knob:KNOB 2]
+            até **4** (e [knob:KNOB 3] até [scr:COUNT]) e toque [btn:PLAY] para a contagem.
+  - tip:
+      title: CRIE A SUA
+      body: >-
+        Regra 1: comece no [w:5], a nota de casa. Regra 2: ponha as notas do baixo onde o **bumbo**
+        não está, para eles se revezarem. Regra 3: menos é mais. Espaços vazios soam ótimos.
+  - mission:
+      title: Baixo
+      items:
+      - Faça a linha de baixo acid e deixe ela gritando.
+      - "Escreva sua própria linha de baixo. Dê um nome para ela: ________________"
+
+- title: Laboratório de wobble
+  lead: >-
+    O wobble do dubstep é feito por um **LFO**: uma mão invisível que gira um knob para cima e para
+    baixo por você, bem rápido. Vamos controlar essa mão.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: lfo2-page
+          marks: ["1 ALGORITHM turn", "2 LFO tap @698,371", "3 K1 turn @528,226", "4 LFO tap @748,371", "5 K1 turn @578,226"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] até o track do baixo, com o som [scr:WOBBLE]."
+        - tap: "[btn:LFO] até a parte de cima da tela mostrar [scr:LFO]."
+        - turn: "[knob:KNOB 1] RATE: lento, wob… wob…, ou rápido, wububububub."
+        - tap: "[btn:LFO] de novo para a página **LFO 2**."
+        - turn: >-
+            [knob:KNOB 1] SYNC até [scr:1/8]. Agora o wobble fica preso ao seu beat! Experimente
+            [scr:1/4], [scr:1/16] e [scr:8T].
+  - cols:
+      left:
+      - tip:
+          title: COM QUE FORÇA?
+          body: >-
+            Toque [btn:LFO] mais uma vez para o **LFO DEST**. O [knob:KNOB 2] (FLT) diz quanto o
+            wobble abre e fecha o som. Gire tudo para o WUB máximo.
+      right:
+      - tip:
+          title: QUALQUER SOM PODE WOBBLAR
+          body: >-
+            Experimente o LFO num pad ou num acorde. Ajuste o FLT no LFO DEST e deixe bem lento.
+            Parece que o som está respirando.
+  - mission:
+      title: Wobble
+      items:
+      - "Faça um wobble que muda de velocidade: 1/8 um pouco, depois 1/16."
+      - Faça um pad respirar devagar.
+
+- title: Acordes com um dedo
+  lead: >-
+    Um **acorde** são algumas notas tocadas juntas. Normalmente isso precisa de vários dedos. No
+    FM-1, precisa de **um**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {screen: sel-layer, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] até o track **2** (verde). Escolha um som de pad ou de teclado."
+        - hold: "[btn:SEL]."
+        - turn: "[knob:KNOB 1] (CHORD) até [scr:TRIAD]. Solte o SEL."
+        - press: >-
+            Aperte [w:5]. Um acorde inteiro! Cada tecla branca toca um acorde diferente, e todos
+            combinam com o seu tom.
+  - h3: A progressão "épica"
+  - p: "Toque estes acordes um depois do outro, um compasso cada. Muita música de pista usa essa sequência:"
+  - prog: [[5, Dó menor], [10, Lá♭], [8, Fá menor], [9, Sol menor]]
+  - cols:
+      left:
+      - tip:
+          title: SABORES DE ACORDE
+          body: >-
+            O CHORD também tem [scr:7TH] (suave), [scr:9TH] (sonhador), [scr:SUS4] (flutuante) e
+            [scr:POWER] (rock!).
+      right:
+      - tip:
+          title: A MÁGICA DAS TECLAS PRETAS
+          body: >-
+            Com os acordes ligados, **segure uma tecla preta** enquanto aperta uma branca. O acorde
+            muda: [b:1] troca maior por menor, [b:2] acrescenta uma sétima. Experimente!
+
+- title: Acordes pulsando
+  lead: Vamos pôr a progressão épica no track 2 como um **loop de 4 compassos** que pulsa em cada tempo.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - hold: >-
+            No track **2** (com os acordes ligados), segure [btn:SEQ] e gire [knob:KNOB 2] (DIV)
+            até [scr:1/4]. Cada passo agora dura um tempo inteiro, então 16 passos = 4 compassos.
+        - press: Solte. Aperte [w:5] (o acorde de Dó menor) uma vez.
+        - hold: "[btn:SEQ] e aperte os passos [w:1] [w:2] [w:3] [w:4]. Solte."
+        - press: "Aperte [w:10]. Segure [btn:SEQ] e aperte os passos [w:5] [w:6] [w:7] [w:8]."
+        - press: "Aperte [w:8]. Segure [btn:SEQ] e aperte os passos [w:9] [w:10] [w:11] [w:12]."
+        - press: "Aperte [w:9]. Segure [btn:SEQ] e aperte os passos [w:13] [w:14] [w:15] [w:16]."
+        - tap: "[btn:PLAY]. Acordes enormes e sombrios embaixo do seu beat!"
+      right:
+      - screen: {img: seq-layer, width: 58mm, caption: "Segurando SEQ num track de sintetizador: os quadrados acesos são passos com nota."}
+      - tip:
+          title: DEIXE MAIS SUAVE
+          body: >-
+            Toque [btn:SEL] duas vezes para a página **SEL 2**. Gire [knob:KNOB 3] VLEAD até [scr:ON].
+            Os acordes deslizam de um para o outro em vez de pular.
+  - cols:
+      left:
+      - oops:
+          title: SOCORRO, OS ACORDES ESTÃO LONGOS/CURTOS DEMAIS
+          body: >-
+            Toque [btn:SEQ] duas vezes para a página **PATTERN**. O [knob:KNOB 4] GATE define quanto tempo cada nota dura.
+      right:
+      - mission:
+          title: Acordes
+          items:
+          - Faça os acordes pulsarem.
+          - Experimente com RAVE STAB (modo de acorde DESLIGADO!).
+          - Mude um acorde com uma tecla preta.
+
+- title: Crie uma melodia
+  lead: >-
+    A melodia é aquela parte que as pessoas ficam cantarolando no caminho de casa. Use o track 3
+    (amarelo), com as **teclas mágicas** ligadas e o modo de acorde **desligado**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: Uma melodia-chiclete para começar
+      - p: "Use o jeito do grid: toque a nota, segure [btn:SEQ] e aperte os passos."
+      - notetable:
+          style: wide
+          head: [Toque, Depois SEQ + passos]
+          rows:
+          - [12, [1, 4]]
+          - [11, [3]]
+          - [9, [7, 11]]
+          - [10, [9]]
+          - [7, [12]]
+          - [8, [15]]
+      - p: >-
+          Fica ótima com [scr:GLASS BELL], [scr:FM PLUCK] ou [scr:KALIMBA] e um pouco de eco
+          (DLY na página FX).
+      right:
+      - h3: O arpejador
+      - p: "Um **arp** toca as notas de um acorde uma de cada vez: da-da-da-da-da. Trance na hora!"
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:ARP]. A página ARP abre."
+          - turn: "[knob:KNOB 1] MODE até [scr:UP]. [knob:KNOB 2] RATE até [scr:1/16]. [knob:KNOB 3] OCT até **2**."
+          - press: Segure um acorde (ou, com o modo de acorde ligado, uma tecla). Da-da-da-da!
+      - tip:
+          title: SEM AS MÃOS
+          body: >-
+            Toque [btn:ARP] de novo para o ARP 2. O [knob:KNOB 3] HOLD em [scr:ON] deixa o arp
+            tocando depois que você solta. Faça uma jam por cima do seu beat!
+  - tip:
+      title: REGRAS DA MELODIA
+      body: >-
+        Use poucas notas, não um monte. Repita ideias. Termine no [w:5] ou no [w:12] (as notas de
+        casa) e a melodia soa terminada. E, às vezes, copie o ritmo da bateria. Tudo se encaixa.
+
+- title: Laboratório de som
+  lead: >-
+    Todo som pode ser torcido até virar outro. Num track de sintetizador, experimente estas páginas.
+    Gire os knobs enquanto uma nota toca e **escute**.
+  blocks:
+  - cards:
+    - title: "[btn:EDIT]: o motor"
+      body: >-
+        Toque uma vez para a página 1, duas para a página 2. Os 8 knobs daqui são as entranhas do
+        som, e eles mudam em cada tipo de som. É só ir girando!
+    - title: "[btn:ENV]: o formato"
+      body: >-
+        [knob:KNOB 1] ATTACK: o som surge devagar ou na hora. [knob:KNOB 4] RELEASE: quanto tempo
+        ele continua soando depois que você solta. Curto = beliscado, longo = sonhador.
+    - title: "[btn:LFO]: movimento"
+      body: A máquina de wobble do Laboratório de wobble. Aponte para PIT (altura) na página LFO DEST e vira uma sirene.
+    - title: "[btn:FX]: efeitos"
+      body: DST para crocância, DLY para eco, REV para espaço. Depois vêm as páginas FILTER, SLICER e INSERT.
+  - oops:
+      title: QUEBREI O SOM
+      body: >-
+        Girou knob demais e agora está horrível? É só girar [knob:PRESETS] um clique e voltar.
+        O som recarrega novinho.
+  - tip:
+      title: O SLICER
+      body: >-
+        Toque [btn:FX] até chegar no **SLICER**. Ponha o [knob:KNOB 1] em [scr:GATE]. Agora um pad
+        longo é picado num ritmo: trance gate! O [knob:KNOB 2] escolhe um de 16 ritmos.
+  - mission:
+      title: Designer de som
+      items:
+      - Transforme um piano em algo que não parece piano.
+      - Faça um som com um attack bem lento.
+      - Pique um pad com o SLICER.
