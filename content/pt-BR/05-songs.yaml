@@ -1,0 +1,202 @@
+part: 5
+pages:
+
+- layout: opener
+  title: Músicas
+  sub: Um loop é legal. Uma MÚSICA leva as pessoas numa viagem.
+  learn:
+  - "Entender as seções: intro, build, drop, outro"
+  - Salvar loops nos espaços A, B, C e D
+  - Mudar e consertar um loop salvo
+  - Tocar sua música ao vivo ou gravar a ordem
+  - Começar do zero
+
+- title: Como uma música funciona
+  lead: >-
+    Uma música é um punhado de loops tocados em ordem. O FM-1 tem 4 espaços para loops, chamados
+    **seções**: **A**, **B**, **C** e **D**.
+  blocks:
+  - sections:
+    - {letter: A, name: INTRO, hint: só bateria e acordes}
+    - {letter: B, name: BUILD, hint: "entra o baixo, abre o filtro"}
+    - {letter: C, name: DROP, hint: tudo!}
+    - {letter: D, name: BREAK, hint: "sem bateria, de boa"}
+  - h3: "Aí uma música pode ser assim:"
+  - songline: [[A, 4 compassos], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - h3: "O truque: faça o DROP primeiro"
+  - p: >-
+      Faça primeiro o seu loop maior e melhor: beat, baixo, acordes, melodia. Depois faça as outras
+      seções **tirando coisas**. É muito mais fácil do que começar do nada toda vez.
+  - cols:
+      left:
+      - tip:
+          title: SEU LOOP DE TRABALHO
+          body: >-
+            O que você está tocando e editando agora é o seu **loop de trabalho**. As seções A–D são
+            como os espaços de salvar de um videogame. Você copia seu loop para um espaço, e pode
+            carregar um espaço de volta para o seu loop.
+      right:
+      - oops:
+          title: UMA MÚSICA DE CADA VEZ
+          body: >-
+            O FM-1 guarda uma música (quatro seções). Quer guardar uma música pronta e começar
+            outra? Peça para um adulto salvar um backup no computador (veja o fim deste livro).
+
+- title: Salve seus loops
+  lead: Segure [btn:SAVE] e as duas primeiras fileiras de teclas viram os botões das seções.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: save-layer, width: 60mm, caption: "Segurando SAVE: a fileira 1 toca A–D, a fileira 2 salva A–D."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]", "**Salva** seu loop em A, B, C, D"]
+          - ["[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]", "**Toca** a seção A, B, C, D"]
+          - ["[btn:SAVE] + [w:13]", "Troca entre modo **loop** ↔ **música**"]
+          - ["[btn:SAVE] + [w:14]", "**Grava** a ordem da música"]
+          - ["[btn:SAVE] + [w:16]", "A tela **SONG**"]
+  - h3: Faça as seções a partir do drop
+  - steps:
+    - hold: "[btn:SAVE] + [w:7]: seu loop completo fica salvo como **C** (o drop). A tela mostra [scr:SAVED C]."
+    - hold: >-
+        Faça a **intro**: pare a música, escolha o track 4 e apague o bumbo ([btn:EDIT] + [w:1]) e
+        limpe o baixo (track 1, segure [btn:REC]). Depois [btn:SAVE] + [w:5] para salvar como **A**.
+    - hold: >-
+        [btn:SAVE] + [w:3] (com a música parada) carrega o drop de volta. Transforme ele num **build**.
+        Salve com [btn:SAVE] + [w:6] como **B**.
+    - hold: "Carregue o C de novo e limpe a bateria (track 4, segure [btn:REC]). Salve com [btn:SAVE] + [w:8] como **D**."
+  - oops:
+      title: SALVANDO POR CIMA DE UMA SEÇÃO
+      body: >-
+        Se o espaço já tem alguma coisa, o FM-1 pede para você confirmar: aperte a mesma tecla
+        **de novo em até 3 segundos** para salvar por cima.
+
+- title: Mude um loop salvo
+  lead: Já salvou a seção B, mas quer consertar? Carregue, mude e salve de volta.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: save-layer
+          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 press", "4 SAVE hold @640,522", "4 W6 press"]
+          lit: {W2: green, W6: green}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] para **parar**."
+        - hold: "[btn:SAVE] + [w:2]. Agora a seção B é o seu loop de trabalho."
+        - press: "Mude o que quiser: bateria, baixo, sons, efeitos, andamento."
+        - hold: "[btn:SAVE] + [w:6] e aperte [w:6] de novo em até 3 segundos. B foi atualizada!"
+  - h3: Trocando de loop ao vivo
+  - p: >-
+      Com a música tocando, [btn:SAVE] + [w:1]–[w:4] pula para outra seção. O FM-1 espera o fim do
+      compasso, então sempre fica no tempo. É assim que você **apresenta** uma música ao vivo.
+  - tip:
+      title: SEQUÊNCIA RÁPIDA
+      body: >-
+        Mantenha [btn:SAVE] apertado e toque várias teclas de seção, como [w:1] [w:1] [w:2] [w:3]. Solte.
+        O FM-1 toca nessa ordem, sem parar: A A B C A A B C…
+  - oops:
+      title: NÃO CONSEGUE MUDAR?
+      body: >-
+        Se a tela mostrar [scr:STOP THE SONG FIRST], aperte [btn:PLAY] para parar. Algumas mudanças
+        só funcionam com a música parada.
+
+- title: Ponha sua música em ordem
+  lead: Dois jeitos de definir a ordem da sua música. Use o que preferir.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          title: "JEITO 1: TOCANDO"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] na sua música."
+              - hold: "[btn:SAVE] + [w:14]. A partir do próximo compasso, o FM-1 anota tudo o que você toca."
+              - hold: "Troque de seção com [btn:SAVE] + [w:1]–[w:4] quando quiser."
+              - tap: "[btn:PLAY] para parar. Sua música está salva."
+      right:
+      - bigcard:
+          title: "JEITO 2: ESCREVENDO"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] para parar. Vá para a [scr:TRACKS] ([btn:HOME]) e toque [btn:SAVE]. A tela SONG abre."
+              - turn: "[knob:KNOB 4] define quantas partes sua música tem (até 16)."
+              - turn: >-
+                  [knob:KNOB 1] escolhe uma parte. [knob:KNOB 2] escolhe a seção dela (A–D).
+                  [knob:KNOB 3] escolhe quantos compassos.
+              - tap: "[btn:SAVE] para salvar a música."
+  - h3: Toque sua música
+  - panel:
+      width: 78%
+      tags: true
+      marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
+      lit: {W13: yellow}
+  - p: >-
+      Segure [btn:SAVE] e aperte [w:13]: a tela passa para o modo **música**. Aperte [btn:PLAY]: sua
+      música inteira toca do começo ao fim! Faça [btn:SAVE] + [w:13] de novo para voltar ao modo **loop**.
+
+- title: Comece do zero
+  lead: Quer um loop novinho e vazio? Veja como. Suas seções salvas A–D **ficam guardadas**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 PLAY tap", "2 GLO tap", "3 SAVE tap", "4 SELECT turn", "5 K4 turn"]}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] para parar a música."
+        - tap: "[btn:GLO] (qualquer página serve; só precisamos sair da tela TRACKS)."
+        - tap: "[btn:SAVE]. As páginas SAVE abrem."
+        - turn: "[knob:SELECT] até a parte de cima da tela mostrar [scr:TOOLS]."
+        - turn: >-
+            [knob:KNOB 4] (NEW) um clique. A tela mostra [scr:AGAIN: NEW]. Gire **mais um
+            clique** logo em seguida.
+      - p: Pronto! Quatro tracks vazios com os sons iniciais, a 90 BPM.
+  - cards:
+    - title: Só um track?
+      body: Segure [btn:REC] por 2 segundos. Só o track escolhido é apagado.
+    - title: Só uma peça da bateria?
+      body: "Com a música parada: segure [btn:EDIT] e aperte a tecla da peça. Ela some do beat inteiro."
+    - title: Ops, apaguei a errada!
+      body: "[btn:EDIT] + [btn:OCT-] desfaz. Faça isso na hora."
+  - oops:
+      title: CUIDADO
+      body: >-
+        Antes de começar do zero, salve numa seção tudo o que você ama. O NEW só guarda o que está
+        em A, B, C e D.
+
+- kicker: MISSÃO FINAL
+  title: Faça uma música inteira
+  lead: >-
+    Você já sabe tudo o que precisa. Planeje sua música aqui e depois faça. Preencha esta página a lápis!
+  blocks:
+  - plan:
+    - "Nome da música:"
+    - ["Estilo:", "BPM:"]
+    - "Kit de bateria:"
+    - "Som do baixo (1):"
+    - "Som dos acordes (2):"
+    - "Som da melodia (3):"
+  - h3: Ordem da música (escreva uma seção e os compassos em cada quadro)
+  - slots: {count: 8, label: compassos}
+  - mission:
+      title: A grandona
+      items:
+      - Monte o loop do DROP e salve como C.
+      - Faça A, B e D tirando coisas.
+      - Ponha a música em ordem e salve.
+      - Toque no modo música, do começo ao fim.
+      - Toque para a sua família. Faça uma reverência.
+  - cert:
+      title: ★ CERTIFICADO DE BEATMAKER ★
+      line: "Assinatura: ______________________ &nbsp;&nbsp; Data: ____________"
