@@ -1,0 +1,125 @@
+part: 3
+pages:
+
+- layout: opener
+  title: Lyd<br>& FX
+  sub: Drej, knus, ekko, baglæns. Få det til at lyde som ingen andre.
+  learn:
+  - Bruge 27 lyneffekter, mens beatet spiller
+  - Feje med filteret som en DJ
+  - Tilføje ekko og rumklang
+  - Mute, solo og lave et drop
+
+- title: Punch-in-effekter
+  lead: >-
+    Hold [btn:FX] nede, og hver tangent bliver til en **effekt**. Den varer kun, mens du holder tangenten.
+    Slip, og alt er normalt igen. Intet optages, så du kan ikke ødelægge noget!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: punch-26, width: 60mm, caption: "Når du holder FX: hvide tangenter er de brede felter, de sorte sidder over dem."}
+      right:
+      - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:PLAY] for at starte dit beat."
+          - hold: "[btn:FX]."
+          - press: "Hold [w:7] nede: **tape stop**! Hele nummeret bremser og dør ud."
+  - fxkeys: true
+  - tip:
+      title: OGSÅ DE SORTE TANGENTER
+      body: >-
+        Når du holder [btn:FX], har de sorte tangenter 11 mere. De bedste: [b:1] **kill low** (bassen
+        forsvinder og brager så ind igen!), [b:4] **rewind**, [b:8] **freeze**, [b:11] **fade out**.
+
+- title: DJ-knapper
+  lead: Mens du holder [btn:FX], bliver de fire drejeknapper til DJ-knapper for hele nummeret.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: punch-26
+          marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
+      right:
+      - steps:
+        - hold: "[btn:FX] (eller lås den: hold [btn:FX] nede, og klik på [btn:HOME])."
+        - turn: >-
+            [knob:KNOB 1] **FILTER**. Venstre = dæmpet, som under vand. Højre = tyndt og skingert.
+            Midten = slukket. Drej langsomt for en opbygning!
+        - turn: "[knob:KNOB 2] **DUST**. Får det til at lyde som en gammel, støvet plade."
+        - turn: "[knob:KNOB 3] **DUCK**. Dine synthspor pumper sammen med kicken. Meget techno."
+        - turn: "[knob:KNOB 4] **TRACK FILTER**. Som KNOB 1, men kun for det spor, du har valgt."
+  - cols:
+      left:
+      - tip:
+          title: THROWS
+          body: >-
+            Hold [btn:FX] + [btn:OCT-]: alt drukner i **rumklang**, mens du holder.
+            [btn:FX] + [btn:OCT+]: et kæmpe **ekko**. Gør det på det sidste slag før droppet.
+      right:
+      - mission:
+          title: DJ
+          items:
+          - Drej filteret fra venstre til midten over 4 takter.
+          - Lav et tape stop i slutningen af en takt.
+          - Fjern bassen (kill low), og bring den tilbage på 1-slaget.
+
+- title: Ekko og rumklang
+  lead: "Rumklang (reverb) får en lyd til at føles, som om den er i et kæmpestort rum. Ekko (delay) gentager den: hey… hey… hey…"
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM]: vælg et synthspor (1, 2 eller 3)."
+        - tap: "[btn:FX]. FX-siden åbner."
+        - turn: "[knob:KNOB 3] **DLY**: mere ekko."
+        - turn: "[knob:KNOB 4] **REV**: mere rumklang."
+      - p: "[knob:KNOB 1] DST giver **forvrængning** (det knaser!). [knob:KNOB 2] CHO giver chorus (bredt og glitrende)."
+  - tip:
+      title: FLERE FX-SIDER
+      body: >-
+        Klik på [btn:FX] igen og igen for at bladre gennem flere sider: **FILTER**, **SLICER** (hakker
+        lyden i rytmer), **INSERT** (fuzz, crush, phaser…) og indstillingerne for ekko og rumklang.
+        Drej [knob:SELECT] for at gå en side tilbage.
+  - oops:
+      title: TROMMERNE ER ANDERLEDES
+      body: >-
+        Trommernes rumklang bor i trommegitteret: klik på [btn:SEQ] på spor 4, indtil du når **kit**-siden.
+        [knob:KNOB 3] er rumklang til trommerne.
+
+- title: Mixeren & DROPPET
+  lead: >-
+    Hold [btn:GLO] nede for at få **mixeren**. At mute (slukke for) spor og tænde dem igen er sådan,
+    DJ's og producere gør musikken spændende.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: mix-layer, width: 60mm, caption: "MIX-laget: øverste række muter, anden række er solo."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:GLO] + [w:1]–[w:4]", "**Mute** spor 1–4"]
+          - ["[btn:GLO] + [w:5]–[w:8]", "**Solo** spor 1–4 (kun det ene spiller)"]
+          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Lydstyrke** for spor 1–4"]
+          - ["[btn:GLO] + [w:9]", "Tromme-**fill**"]
+          - ["[btn:GLO] + [w:16]", "**Tap** tempo"]
+  - h3: Sådan laver du et DROP
+  - steps:
+    - hold: "[btn:GLO], og mute trommerne ([w:4]) og bassen ([w:1]). Kun akkorderne eller melodien spiller videre."
+    - hold: "[btn:FX], og drej langsomt [knob:KNOB 1] til højre over nogle takter. Spændingen stiger…"
+    - hold: "På det sidste slag: [btn:FX] + [btn:OCT-] for et rumklangs-throw."
+    - press: "Præcis på **1**: drej filteret tilbage til midten, og tænd for trommer og bas igen. **DROP!**"
+  - mission:
+      title: Drop det
+      items:
+      - Lav et drop med dit techno- eller dubstep-beat.
+      - Vis det til nogen. Hold øje med deres ansigt.

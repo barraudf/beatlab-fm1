@@ -1,0 +1,193 @@
+part: 1
+pages:
+
+- layout: opener
+  title: Mød din<br>FM-1
+  sub: Et lillebitte musikstudie, der kan være i din rygsæk.
+  learn:
+  - Tænde den og finde alle knapperne
+  - Lære de fire farvede spor at kende
+  - "Opdage den store hemmelighed: KLIK eller HOLD"
+  - Spille trommer og synths for første gang
+
+- title: Mød FM-1'eren
+  lead: Her er alle knapperne. Du behøver ikke huske det hele. Du lærer dem én ad gangen.
+  blocks:
+  - panel:
+      view: labels
+      screen: tracks-26
+      callouts:   # [control, label, label x, label y, text anchor]
+      - [MASTER, Lydstyrke, 30, 262, end]
+      - [SELECT, Tempo, 30, 310, end]
+      - [PRESETS, Lyde & kits, 30, 380, end]
+      - [ALGORITHM, Vælg spor, 30, 440, end]
+      - [OCT-, Oktav, 30, 500, end]
+      - [SCREEN, Skærm, 395, 225, middle]
+      - [K4, 4 drejeknapper, 975, 290, start]
+      - [GLO, Knapper, 975, 400, start]
+      - [REC, REC + PLAY, 975, 473, start]
+      - [B11, Sorte tangenter, 975, 585, start]
+      - [W16, Hvide tangenter, 975, 668, start]
+  - cols:
+      left:
+      - h3: Drejeknapper (de runde)
+      - text: |
+          [knob:MASTER] er **lydstyrken**. [knob:ALGORITHM] vælger, hvilket **spor** du spiller på.
+          [knob:PRESETS] vælger **lyden**. [knob:SELECT] sætter **tempoet** (hvor hurtigt det går).
+
+          [knob:KNOB 1] til [knob:KNOB 4] styrer det, der står ved de fire små drejeskiver nederst på
+          skærmen. Deres job skifter på hver skærm!
+      right:
+      - h3: Knapper
+      - p: >-
+          [btn:PLAY] starter og stopper. [btn:REC] optager. [btn:HOME] fører dig altid tilbage til
+          hovedskærmen. De andre knapper åbner værktøjer, som du møder i denne bog.
+      - h3: Tangenter
+      - p: Tangenterne spiller toner og trommer. Men de har også EN MASSE andre jobs. Det får du at se.
+
+- title: Lær dine tangenter at kende
+  lead: >-
+    Bogen her bruger **numre** til tangenterne. De hvide tangenter er 1 til 16, fra venstre mod højre.
+    De sorte tangenter er B1 til B11.
+  blocks:
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers}
+  - cols:
+      left:
+      - tip:
+          title: FIND TANGENTER UDEN AT KIGGE
+          body: >-
+            På trommesporet (eller mens du holder en lag-knap nede) **lyser tangent 1, 5, 9 og 13 svagt**.
+            Det deler de 16 hvide tangenter i **4 grupper med 4**: 1–4, 5–8, 9–12, 13–16. Musikere
+            tæller til fire, så det er superpraktisk.
+      right:
+      - oops:
+          title: GLEM DE TRYKTE ORD
+          body: >-
+            Under de sorte tangenter står der ting som **OP1**, **PIT** og **POLY**. De hører til
+            FM-1'erens gamle software. Din FM-1 kører **SLOOP**, som bruger tangenterne på en anden måde.
+            Brug bare numrene i denne bog.
+  - h3: Skriv numrene på klistermærker?
+  - p: >-
+      Hvis du har lyst, kan du sætte små klistermærker med tal over de hvide tangenter (1 til 16).
+      Mange rigtige producere sætter mærker på deres udstyr.
+
+- title: Tænd den
+  blocks:
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - press: Skub **tænd/sluk-knappen** bag på FM-1'eren (ved siden af USB-C-stikket).
+        - look: SLOOP-logoet med sejlbåden dukker op, og så kommer hovedskærmen. Den hedder [scr:TRACKS]-skærmen.
+        - turn: Drej [knob:MASTER] cirka halvt op. Det er lydstyrken.
+        - press: Tryk på nogle hvide tangenter. Du spiller musik!
+      - oops:
+          title: SKER DER INGENTING?
+          body: |
+            Batteriet er måske fladt. Sæt USB-C-kablet i en oplader eller en computer, og prøv igen.
+
+            Ingen lyd? Skru op for MASTER. Sidder der høretelefoner i? Så kommer lyden dér i stedet for i højttaleren.
+      right:
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - tip:
+          title: DEN HUSKER
+          body: >-
+            Når du holder op med at spille, gemmer FM-1'eren selv din musik efter et par sekunder.
+            Sluk, tænd: det hele er der stadig.
+
+- title: De fire spor
+  lead: FM-1'eren er som et band med **4 musikere**. Hver af dem kaldes et **spor** og har sin egen farve.
+  blocks:
+  - tracks:
+    - {name: BLÅ, kind: en synth, hint: god til bas}
+    - {name: GRØN, kind: en synth, hint: god til akkorder}
+    - {name: GUL, kind: en synth, hint: god til melodi}
+    - {name: ORANGE, kind: trommerne!, hint: 16 trommelyde}
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: tracks-26
+          width: 66mm
+          caption: "TRACKS-skærmen: fire spor, ét i hver række. Det fremhævede er det, du spiller på."
+      right:
+      - steps:
+        - turn: Drej [knob:ALGORITHM] for at vælge et spor. Skærmen skifter farve, så den passer.
+        - press: Spil på tangenterne. Du hører lyden fra **det** spor.
+        - turn: Drej [knob:PRESETS] for at skifte sporets lyd. Der er over 150!
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
+  - note: >-
+      Skærmbillederne i bogen kommer fra dem, der har lavet SLOOP. Din skærm viser måske et nyere
+      versionsnummer eller ser en lille smule anderledes ud. Det er det samme.
+
+- title: "Den store hemmelighed: KLIK eller HOLD"
+  lead: Hver knap har **to forskellige jobs**. Det kommer an på, hvordan du trykker på den.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          colour: tap
+          title: KLIK
+          body: |
+            Tryk og slip hurtigt.
+
+            Det åbner **sider** med indstillinger på skærmen. Klik igen for næste side.
+
+            [btn:HOME] fører dig tilbage.
+      right:
+      - bigcard:
+          colour: hold
+          title: HOLD
+          body: |
+            Bliv ved med at holde fingeren på den.
+
+            Tangenterne og drejeknapperne får **nye jobs**, mens du holder. Det kaldes et **lag**.
+            Slip, og alt er som før.
+  - h3: "Prøv det: mixer-laget"
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      right:
+      - steps:
+        - hold: "[btn:GLO]. Skærmen viser 16 felter. Ét felt for hver hvid tangent."
+        - press: "Tryk på [w:4], mens du holder. Det orange **MUTE 4**-felt bliver mørkt — der er slukket for trommerne!"
+        - press: "Tryk på [w:4] igen. Det lyser orange igen — trommerne er tilbage."
+        - say: Slip [btn:GLO]. Alt er normalt igen!
+      - tip:
+          title: LÅS ET LAG
+          body: >-
+            Skal du bruge begge hænder? Hold en lag-knap nede, og **klik** på [btn:HOME]. Laget bliver
+            åbent (der står [scr:LOCK] på skærmen). Klik på [btn:HOME] igen for at låse op.
+
+- title: Første jam
+  lead: Før du laver noget, så bare spil. Alle lydene i FM-1'eren venter på at blive fundet.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: Trommesporet
+      - steps:
+        - turn: "[knob:ALGORITHM] til spor **4** (orange)."
+        - press: Hver hvid tangent er en ny tromme. [w:1] er en kick (stortromme), [w:3] er en snare (lilletromme), [w:5] er en hi-hat.
+        - turn: "[knob:PRESETS] vælger et andet **trommesæt** (kit). Prøv [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
+      - h3: Synthene
+      - steps:
+          start: 4
+          items:
+          - turn: "[knob:ALGORITHM] til spor **1**, **2** eller **3**."
+          - turn: "[knob:PRESETS]: basser, klaverer, pads, leads, klokker, mærkelige lyde…"
+          - tap: "[btn:OCT-] / [btn:OCT+] flytter tangenterne længere ned eller op. Klik på begge samtidig for at komme tilbage til midten."
+      right:
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
+      - tip:
+          title: HOLD EN KNAP-TRICKET
+          body: >-
+            På trommesporet: hold [btn:OCT-] nede, mens du slår på en tromme, for et **blødt** slag.
+            Hold [btn:OCT+] nede for et **HÅRDT** slag.
+  - mission:
+      title: Lydopdager
+      items:
+      - "Find 3 trommesæt, du kan lide. Skriv dem her: ______________________"
+      - Find en baslyd, der får højttaleren til at ryste.
+      - "Find den mærkeligste lyd i FM-1'eren. (Tip: kig efter SCRATCH, ROBOT eller RISER.)"
