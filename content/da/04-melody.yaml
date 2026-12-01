@@ -1,0 +1,358 @@
+part: 4
+pages:
+
+- layout: opener
+  title: Melodi
+  sub: Baslinjer, akkorder og melodier. Det er her, beats bliver til MUSIK.
+  learn:
+  - Vælge bas-, akkord- og lead-lyde
+  - Bruge de magiske tangenter, så alle toner passer
+  - Optage en baslinje
+  - Spille store akkorder med én finger
+  - Lave en wobble-bas
+
+- title: Synthlyde
+  lead: >-
+    Spor 1, 2 og 3 er synths. Her er en god måde at bruge dem på: **1 = bas**, **2 = akkorder**,
+    **3 = melodi**.
+  blocks:
+  - soundtab:
+      head: [1 · BAS, 2 · AKKORDER, 3 · MELODI]
+      rows:
+      - [Techno, [ACID 303, MONO BASS], [RAVE STAB, DUB CHORD], [FM PLUCK, SUPERSAW]]
+      - [Dubstep, [WOBBLE, SUB BASS], [DARK STR, ATMOS PAD], [HOOVER, SYNC LEAD]]
+      - [Drum & bass, [REESE, SUB BASS], [WARM PAD, RHODES], [GLASS BELL, PWM LEAD]]
+      - [Chill, [808 BOOM, UP BASS], [RHODES, LOFI KEYS], [LOFI FLUTE, KALIMBA]]
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - turn: "[knob:ALGORITHM] til sporet."
+        - turn: >-
+            [knob:PRESETS], indtil du ser lydens navn. Lydene er sorteret efter type: basser, keys,
+            orgler, pads, leads, plucks & klokker, stabs, FX.
+        - tap: "[btn:OCT-] / [btn:OCT+], hvis den er for dyb eller for lys."
+      right:
+      - tip:
+          title: FAVORITTER
+          body: >-
+            Har du fundet en lyd, du elsker? Gør den til en **favorit**, så den kommer først på listen:
+            klik på [btn:GLO], klik på [btn:SAVE], drej [knob:SELECT], indtil der står [scr:PRESETS] på skærmen,
+            og drej så [knob:KNOB 4] til højre. [scr:FAV ADDED]!
+  - oops:
+      title: STABS SPILLER ALLEREDE AKKORDER
+      body: >-
+        Lyde, der hedder STAB eller CHORD (som RAVE STAB), spiller selv en hel akkord med én tangent.
+        Tænd ikke akkord-tilstand til dem. Alt for mange toner!
+
+- title: De magiske tangenter
+  lead: >-
+    Normalt lyder nogle toner godt sammen, og nogle lyder… forkert. Lad os indstille FM-1'eren, så
+    **alle hvide tangenter lyder godt**.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: sel-layer, width: 58mm, caption: "KEY-laget (hold SEL). I SLOOP 2.8 lyser C på hvid tangent 5 og 12."}
+      right:
+      - steps:
+        - hold: "[btn:SEL] (den anden knap, ved siden af FX)."
+        - press: "Bliv ved med at holde, og tryk på [w:5]. Der står [scr:KEY C] på skærmen. Nu går din sang i C."
+        - turn: >-
+            Bliv ved med at holde, og drej [knob:KNOB 2] (SCALE) til [scr:MIN]. Mol = dyster og mørk.
+            Perfekt til elektronisk musik.
+        - turn: "Bliv ved med at holde, og drej [knob:KNOB 3] (KEYS) til [scr:WHITE]."
+  - panel:
+      width: 80%
+      screen: sel-layer
+      marks: ["1 SEL hold", "2 W5 press", "3 K2 turn", "4 K3 turn"]
+      lit: {W5: green}
+  - cols:
+      left:
+      - tip:
+          title: HVAD SKETE DER LIGE?
+          body: >-
+            Nu spiller de hvide tangenter kun toner fra skalaen. [w:5] er **hjemtonen**.
+            Melodier elsker at slutte på den. De sorte tangenter bliver stille.
+      right:
+      - oops:
+          title: GØR DET FOR HVERT SPOR
+          body: Gør trin 4 igen for spor 1, 2 og 3. Vælg først sporet med [knob:ALGORITHM].
+
+- title: Optag en baslinje
+  lead: Dit beat spiller, og du spiller bas ovenpå. Ligesom i et rigtigt band.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: tracks-rec
+          marks: ["1 ALGORITHM turn", "2 PLAY tap", "3 REC tap @829,371", "4 W5 press", "5 REC tap"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] til spor **1** (blå)."
+        - tap: "[btn:PLAY] for at starte dit beat. Øv dig et par gange først!"
+        - tap: "[btn:REC] præcis på **1**. (PLAY-lyset blinker på hvert slag. Hold øje med det!)"
+        - press: Spil din baslinje. Hold en tangent nede for en lang tone.
+        - tap: "[btn:REC] igen for at stoppe optagelsen."
+      - oops:
+          title: KUNNE DU IKKE LIDE DEN?
+          body: >-
+            Hold [btn:EDIT] + [btn:OCT-] for at fortryde, og prøv igen. Eller hold [btn:REC] nede i
+            2 sekunder for at rydde spor 1 helt.
+  - h3: "Eller: sæt toner i gitteret"
+  - p: "Nemmere til hurtige, hoppende baslinjer:"
+  - steps:
+      small: true
+      items:
+      - press: Spil den tone, du vil have, én gang, for eksempel [w:5].
+      - hold: "[btn:SEQ]. Nu er de hvide tangenter trin igen, ligesom i trommegitteret."
+      - press: Tryk på de trin, hvor tonen skal spille. Slip SEQ.
+      - say: Spil en anden tone, hold så SEQ nede igen, og tilføj dens trin. Gentag!
+
+- title: Baslinje-opskrifter
+  lead: >-
+    Brug de **magiske tangenter** (toneart C, skala MIN, tangenter WHITE). Brug så gitter-metoden: spil
+    tangenten, hold [btn:SEQ] nede, tryk på trinnene.
+  blocks:
+  - cols3:
+    - - brec:
+          title: ACID TECHNO
+          colour: orange
+          meta: "[scr:ACID 303] · 130"
+          table:
+            head: [Spil, Så SEQ + trin]
+            rows:   # [white key, [steps]]
+            - [5, [1, 3, 4, 7, 9, 11, 15]]
+            - [12, [6, 14]]
+            - [11, [12, 16]]
+          after: >-
+            **Få den til at squelche:** klik på [btn:EDIT], indtil der står [scr:FLT] på skærmen. Drej
+            [knob:KNOB 1] (CUT) og [knob:KNOB 2] (RES), mens den spiller. Det er acid-lyden!
+    - - brec:
+          title: DUBSTEP
+          colour: violet
+          meta: "[scr:WOBBLE] · 140"
+          intro: "Wobble-basser skal have **lange** toner, så optag den her live:"
+          table:
+            head: [Hold, Hvor længe]
+            rows:
+            - [5, slag 1 og 2]
+            - [3, slag 3]
+            - [4, slag 4]
+          after: >-
+            Tryk først på [btn:OCT-]: dybere = tungere. Vend så siden, og få den til at **wobble** i takt.
+    - - brec:
+          title: DRUM & BASS
+          colour: blue
+          meta: "[scr:REESE] · 174"
+          intro: "Lange, knurrende toner. Optag live, én tone for hver takt eller to:"
+          table:
+            head: [Hold, Hvor længe]
+            rows:
+            - [5, 1 takt]
+            - [3, 1 takt]
+            - [1, 1 takt]
+            - [2, 1 takt]
+          after: >-
+            Den her er 4 takter lang. Stop først, vælg spor 1, klik på [btn:REC], drej [knob:KNOB 2] til
+            **4** (og [knob:KNOB 3] til [scr:COUNT]), og klik så på [btn:PLAY] for indtællingen.
+  - tip:
+      title: LAV DIN EGEN
+      body: >-
+        Regel 1: start på [w:5], hjemtonen. Regel 2: sæt bastonerne dér, hvor **kicken** ikke er,
+        så de skiftes. Regel 3: mindre er mere. Store huller lyder fedt.
+  - mission:
+      title: Bas
+      items:
+      - Lav acid-baslinjen, og få den til at squelche.
+      - "Skriv din egen baslinje. Giv den et navn: ________________"
+
+- title: Wobble-lab
+  lead: >-
+    Dubstep-wobblen laves af en **LFO**: en usynlig hånd, der drejer en knap op og ned for dig,
+    rigtig hurtigt. Lad os styre den.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: lfo2-page
+          marks: ["1 ALGORITHM turn", "2 LFO tap @698,371", "3 K1 turn @528,226", "4 LFO tap @748,371", "5 K1 turn @578,226"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] til dit basspor med [scr:WOBBLE] på."
+        - tap: "[btn:LFO], indtil der står [scr:LFO] øverst på skærmen."
+        - turn: "[knob:KNOB 1] RATE: langsomt wob… wob… eller hurtigt wububububub."
+        - tap: "[btn:LFO] igen for **LFO 2**-siden."
+        - turn: >-
+            [knob:KNOB 1] SYNC til [scr:1/8]. Nu låser wobblen sig til dit beat! Prøv [scr:1/4],
+            [scr:1/16] og [scr:8T].
+  - cols:
+      left:
+      - tip:
+          title: HVOR KRAFTIGT?
+          body: >-
+            Klik på [btn:LFO] én gang til for **LFO DEST**. [knob:KNOB 2] (FLT) er, hvor meget wobblen
+            åbner og lukker lyden. Skru helt op for maksimal WUB.
+      right:
+      - tip:
+          title: ALLE LYDE KAN WOBBLE
+          body: >-
+            Prøv LFO'en på en pad eller en akkord. Sæt FLT på LFO DEST, og sæt farten helt ned. Det lyder,
+            som om lyden trækker vejret.
+  - mission:
+      title: Wobble
+      items:
+      - "Lav en wobble, der skifter fart: 1/8 et stykke tid, så 1/16."
+      - Få en pad til at trække vejret langsomt.
+
+- title: Akkorder med én finger
+  lead: >-
+    En **akkord** er flere toner, der spilles samtidig. Normalt kræver det mange fingre. På FM-1'eren
+    kræver det **én**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {screen: sel-layer, marks: ["1 ALGORITHM turn", "2 SEL hold", "3 K1 turn", "4 W5 press @296,782"]}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] til spor **2** (grøn). Vælg en pad- eller keys-lyd."
+        - hold: "[btn:SEL]."
+        - turn: "[knob:KNOB 1] (CHORD) til [scr:TRIAD]. Slip SEL."
+        - press: >-
+            Tryk på [w:5]. En hel akkord! Hver hvid tangent spiller en ny akkord, og de passer alle
+            sammen til din toneart.
+  - h3: Den "episke" akkordrække
+  - p: "Spil akkorderne efter hinanden, én takt hver. Den bliver brugt i masser af dansenumre:"
+  - prog: [[5, C-mol], [10, A♭], [8, F-mol], [9, G-mol]]
+  - cols:
+      left:
+      - tip:
+          title: AKKORD-SMAGE
+          body: >-
+            CHORD har også [scr:7TH] (blød), [scr:9TH] (drømmende), [scr:SUS4] (svævende) og
+            [scr:POWER] (rock!).
+      right:
+      - tip:
+          title: SORT TANGENT-MAGI
+          body: >-
+            Når akkorder er slået til, kan du **holde en sort tangent nede**, mens du trykker på en hvid.
+            Det ændrer akkorden: [b:1] bytter om på dur og mol, [b:2] tilføjer en 7'er. Eksperimentér!
+
+- title: Akkord-puls
+  lead: Lad os lægge den episke akkordrække på spor 2 som et **loop på 4 takter**, der pulserer på hvert slag.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - hold: >-
+            På spor **2** (med akkorder slået til): hold [btn:SEQ] nede, og drej [knob:KNOB 2] (DIV) til [scr:1/4].
+            Nu varer hvert trin et helt slag, så 16 trin = 4 takter.
+        - press: Slip. Tryk på [w:5] (C-mol-akkorden) én gang.
+        - hold: "[btn:SEQ], og tryk på trin [w:1] [w:2] [w:3] [w:4]. Slip."
+        - press: "Tryk på [w:10]. Hold [btn:SEQ] nede, tryk på trin [w:5] [w:6] [w:7] [w:8]."
+        - press: "Tryk på [w:8]. Hold [btn:SEQ] nede, tryk på trin [w:9] [w:10] [w:11] [w:12]."
+        - press: "Tryk på [w:9]. Hold [btn:SEQ] nede, tryk på trin [w:13] [w:14] [w:15] [w:16]."
+        - tap: "[btn:PLAY]. Store, dystre akkorder under dit beat!"
+      right:
+      - screen: {img: seq-layer, width: 58mm, caption: "Når du holder SEQ på et synthspor: felter, der lyser, er trin med toner."}
+      - tip:
+          title: GØR DET BLØDT
+          body: >-
+            Klik to gange på [btn:SEL] for **SEL 2**-siden. Drej [knob:KNOB 3] VLEAD til [scr:ON].
+            Akkorderne glider over i hinanden i stedet for at hoppe rundt.
+  - cols:
+      left:
+      - oops:
+          title: HJÆLP, AKKORDERNE ER FOR LANGE/KORTE
+          body: >-
+            Klik to gange på [btn:SEQ] for **PATTERN**-siden. [knob:KNOB 4] GATE bestemmer, hvor længe hver tone varer.
+      right:
+      - mission:
+          title: Akkorder
+          items:
+          - Lav akkord-pulsen.
+          - Prøv den med RAVE STAB (akkord-tilstand SLÅET FRA!).
+          - Skift én akkord med en sort tangent.
+
+- title: Skriv en melodi
+  lead: >-
+    Melodien er den del, folk nynner på vej hjem. Brug spor 3 (gul) med de **magiske
+    tangenter** slået til og akkord-tilstand slået **fra**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: Et hook til at starte med
+      - p: "Brug gitter-metoden: spil tonen, hold [btn:SEQ] nede, tryk på trinnene."
+      - notetable:
+          style: wide
+          head: [Spil, Så SEQ + trin]
+          rows:
+          - [12, [1, 4]]
+          - [11, [3]]
+          - [9, [7, 11]]
+          - [10, [9]]
+          - [7, [12]]
+          - [8, [15]]
+      - p: >-
+          Lyder fedt med [scr:GLASS BELL], [scr:FM PLUCK] eller [scr:KALIMBA] og lidt ekko
+          (DLY på FX-siden).
+      right:
+      - h3: Arpeggiatoren
+      - p: "En **arp** spiller tonerne i en akkord én ad gangen: da-da-da-da-da. Trance på et øjeblik!"
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:ARP]. ARP-siden åbner."
+          - turn: "[knob:KNOB 1] MODE til [scr:UP]. [knob:KNOB 2] RATE til [scr:1/16]. [knob:KNOB 3] OCT til **2**."
+          - press: Hold en akkord nede (eller bare én tangent, hvis akkord-tilstand er slået til). Da-da-da-da!
+      - tip:
+          title: HÆNDERNE FRI
+          body: >-
+            Klik på [btn:ARP] igen for ARP 2. [knob:KNOB 3] HOLD [scr:ON] holder arpen i gang, efter
+            du har sluppet. Jam hen over dit beat!
+  - tip:
+      title: MELODI-REGLER
+      body: >-
+        Brug få toner, ikke en masse. Gentag dine idéer. Slut på [w:5] eller [w:12] (hjemtonerne), så
+        lyder det færdigt. Og kopiér trommernes rytme en gang imellem. Så hænger det sammen.
+
+- title: Lyd-lab
+  lead: >-
+    Alle lyde kan drejes om til en ny. Prøv disse sider på et synthspor. Drej på knapperne, mens
+    en tone spiller, og **lyt**.
+  blocks:
+  - cards:
+    - title: "[btn:EDIT] — motoren"
+      body: >-
+        Klik én gang for side 1, to gange for side 2. De 8 knapper her er lydens indmad, og
+        de er forskellige for hver type. Bare drej på tingene!
+    - title: "[btn:ENV] — formen"
+      body: >-
+        [knob:KNOB 1] ATTACK: langsom fade-ind eller med det samme. [knob:KNOB 4] RELEASE: hvor længe
+        den klinger, efter du har sluppet. Kort = plukket, lang = drømmende.
+    - title: "[btn:LFO] — bevægelse"
+      body: Wobble-maskinen fra Wobble-lab. Peg den på PIT (tonehøjde) på LFO DEST-siden for en sirene.
+    - title: "[btn:FX] — effekter"
+      body: DST for knas, DLY for ekko, REV for rum. Og så siderne FILTER, SLICER og INSERT.
+  - oops:
+      title: JEG HAR ØDELAGT LYDEN
+      body: >-
+        Har du drejet på for mange knapper, og nu lyder det forfærdeligt? Drej bare [knob:PRESETS] ét hak
+        og tilbage igen. Så bliver lyden hentet frisk ind.
+  - tip:
+      title: SLICEREN
+      body: >-
+        Klik på [btn:FX], indtil du når **SLICER**. Sæt [knob:KNOB 1] til [scr:GATE]. Nu bliver en lang
+        pad hakket op i en rytme: trance gate! [knob:KNOB 2] vælger et af 16 mønstre.
+  - mission:
+      title: Lyddesigner
+      items:
+      - Lav et klaver om til noget, der ikke lyder som et klaver.
+      - Lav en lyd med en meget langsom attack.
+      - Hak en pad op med SLICER.

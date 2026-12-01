@@ -1,0 +1,32 @@
+# Labels the layout uses on many pages. Translate the values, keep the keys.
+book_title: BEAT LAB
+part_word: DEL
+parts:
+  1: DEL 1 · MØD DIN FM-1
+  2: DEL 2 · BEATS
+  3: DEL 3 · LYD & FX
+  4: DEL 4 · MELODI
+  5: DEL 5 · SANGE
+  6: HJÆLP!
+learn_title: I DENNE DEL SKAL DU…
+actions:          # the words on the coloured dots
+  tap: KLIK
+  press: TRYK
+  hold: HOLD
+  turn: DREJ
+  look: SE
+box:              # default box titles
+  tip: PROFTIP
+  oops: UPS!
+mission: MISSION
+level_up: LEVEL UP
+recipe_kicker: BEAT-OPSKRIFT
+grid_label: LYD · VÆLG MED
+soft: blødt
+tempo: TEMPO
+kit: KIT
+# {kit} and {bpm} are filled in for each recipe
+howto: >-
+  **Gør klar:** [knob:ALGORITHM] → spor 4 · [knob:PRESETS] → [scr:{kit}] · på [scr:TRACKS]-skærmen
+  drejer du [knob:SELECT] til **{bpm}** · klik på [btn:SEQ] for gitteret · og så for hver række:
+  sort tangent, derefter hvide tangenter · [btn:PLAY]!

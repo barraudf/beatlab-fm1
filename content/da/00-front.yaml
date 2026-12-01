@@ -1,0 +1,49 @@
+part: 0
+pages:
+
+- layout: cover
+  title: BEAT LAB
+  tagline: Lav beats, drops og hele sange på din **FM-1**
+  screen: tracks-26
+  owner: "Dette beat lab tilhører:"
+  footer: Til M-VAVE FM-1 med SLOOP 2.8.5-firmware
+
+- title: Sådan virker bogen
+  lead: >-
+    Bogen her er som en LEGO-byggevejledning til musik. Hvert billede af FM-1'eren har **prikker med tal**.
+    Følg prikkerne i rækkefølge, så sker der noget sejt.
+  blocks:
+  - cols:
+      left:
+      - h3: Prikkernes farver
+      - legend:
+          tap: Tryk og slip med det samme. Hurtigt!
+          press: Tryk på en tangent (en hvid eller en sort).
+          hold: Hold fingeren NEDE, mens du gør det næste.
+          turn: Drej på en drejeknap. Ét hak ad gangen, eller snur den rundt.
+          look: Tjek skærmen.
+      right:
+      - h3: Sådan skriver vi tingene
+      - notation:
+        - ["[btn:PLAY]", "en knap"]
+        - ["[knob:KNOB 2]", "en drejeknap"]
+        - ["[w:5]", "hvid tangent nummer 5"]
+        - ["[b:1]", "sort tangent nummer 1"]
+        - ["[scr:KEY C]", "ord på skærmen"]
+        - ["[btn:SEQ] + [w:3]", "**hold** SEQ nede, og tryk på tangent 3 imens"]
+  - h3: Boksene
+  - cols:
+      left:
+      - tip: Ekstra tricks, som rigtige producere bruger.
+      right:
+      - oops: Sådan fikser du det, når noget går galt. (Det gør det. Det er helt okay.)
+  - mission:
+      title: Missioner
+      items:
+      - Sidst i hvert afsnit er der en mission. Sæt kryds i boksen, når du har klaret den.
+      - Der er ingen forkerte svar. Hvis det lyder fedt, så ER det fedt.
+  - road:
+      title: Din rejse
+      items: [1 · Mød den, 2 · Beats, 3 · Lyd & FX, 4 · Melodi, 5 · Sange]
+      body: >-
+        Sidder du fast? Gå til **HJÆLP!**-siderne bagerst. Der er et snydeark på de allersidste sider.
