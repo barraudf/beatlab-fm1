@@ -1,0 +1,139 @@
+part: 6
+pages:
+
+- title: AU SECOURS ! Page de dépannage
+  lead: Il se passe un truc bizarre ? Trouve-le ici.
+  blocks:
+  - table:
+      style: help
+      rows:
+      - ["Tout est confus et je suis perdu dans un écran", "Tape [btn:HOME]. Te voilà de retour sur l'écran TRACKS. Ça marche à tous les coups."]
+      - ["Pas de son du tout", "Monte [knob:MASTER]. Maintiens [btn:GLO] et vérifie que rien n'est coupé (la case MUTE d'une piste coupée est gris foncé : appuie sur sa touche pour qu'elle se rallume en couleur). Un casque est branché ?"]
+      - ["Les touches font des choses bizarres, un bouton clignote", "Une couche est verrouillée. Tape [btn:HOME] pour la déverrouiller."]
+      - ["Les touches noires ne font aucun son", "Les accords ou les touches magiques sont activés. Maintiens [btn:SEL] : [knob:KNOB 1] sur [scr:OFF] et [knob:KNOB 3] sur [scr:OFF]. (Ou alors c'est toi qui l'as réglé comme ça. Dans ce cas, tout va bien !)"]
+      - ["Une seule touche joue un accord entier", "Le mode accords est activé : maintiens [btn:SEL], [knob:KNOB 1] sur [scr:OFF]. Ou alors c'est un son STAB."]
+      - ["J'ai enregistré un truc horrible", "[btn:EDIT] + [btn:OCT-] = annuler. Ou maintiens [btn:REC] 2 secondes pour vider la piste."]
+      - ["Ça enregistre et je ne veux pas", "Le voyant REC est allumé. Tape [btn:REC] pour arrêter d'enregistrer."]
+      - ["Mes notes ont un tout petit peu bougé après l'enregistrement", "C'est normal. Le FM-1 les cale sur le temps pour qu'elles sonnent bien en place."]
+      - ["Un son que j'ai retouché sonne horrible maintenant", "Tourne [knob:PRESETS] d'un cran puis reviens. Il se recharge."]
+      - ["L'écran affiche [scr:STOP THE SONG FIRST]", "Appuie sur [btn:PLAY] pour arrêter, puis réessaie."]
+      - ["L'écran affiche [scr:EMPTY SECTION: REC]", "Rien n'est sauvegardé dans cette section. Sauvegarde d'abord une boucle dedans ([btn:SAVE] + [w:5]–[w:8])."]
+      - ["L'écran affiche [scr:AGAIN: ...]", "Il veut que tu sois sûr. Tourne la molette d'un cran de plus pour le faire, ou laisse tomber pour annuler."]
+      - ["Le FM-1 ne s'allume pas", "Recharge-le avec le câble USB-C."]
+      - ["Les boutons ou les molettes ne font pas ce qu'il faut", "Va chercher un adulte et montre-lui la page suivante."]
+
+- title: Pour les adultes
+  lead: >-
+    Quelques informations dont un parent pourrait avoir besoin. La référence complète est le guide SLOOP sur GitHub
+    (isod89/sloop-fm1, GUIDE.md, en anglais).
+  blocks:
+  - cols:
+      left:
+      - h3: Sauvegardes et plusieurs morceaux
+      - p: >-
+          Le FM-1 garde un seul morceau (sections A–D). Pour en conserver plus, ouvrez l'éditeur web dans Chrome ou
+          Edge sur un ordinateur, branchez le FM-1 en USB-C (un câble de données, sans hub) et cliquez sur **Connect** :
+      - url: isod89.github.io/sloop-fm1/webapp/editor/
+      - p: >-
+          **Song & sections** → Backup → **Save a backup** enregistre tout dans un seul fichier.
+          **Restore from a file** recharge un fichier (arrêtez d'abord la lecture). Faites une sauvegarde avant toute mise à jour du firmware.
+      - h3: Enregistrer leurs morceaux
+      - p: >-
+          En USB, le FM-1 apparaît comme une entrée audio nommée **Felucca**. Enregistrez-la dans GarageBand,
+          Audacity ou un logiciel similaire. Gardez MASTER assez haut, ou réglez menu HOME (maintenir HOME) → AUDIO → USB AUDIO sur FULL.
+      - h3: Version
+      - p: Maintenez HOME → SYSTEM → ABOUT. Ce livre a été écrit pour SLOOP 2.8.5.
+      right:
+      - h3: Dépannage
+      - table:
+          rows:
+          - ["Boutons/molettes qui se comportent mal", "Maintenez OCT− et OCT+ en allumant : calibration matérielle. Ou menu HOME → SYSTEM → HARDWARE CALIBRATION."]
+          - ["SLOOP ne démarre pas", "Maintenez OCT− en allumant (USB RESCUE), puis réinstallez depuis isod89.github.io/sloop-fm1"]
+          - ["Installation interrompue en cours de route", "Cliquez à nouveau sur INSTALL sur la page de l'installateur."]
+          - ["« UPDATE MODE » lancé par accident", "Maintenir OCT− et OCT+ pendant 5 s à l'arrêt le déclenche. Relâchez pendant le compte à rebours pour annuler."]
+      - h3: Réglages utiles (maintenir HOME)
+      - p: >-
+          **SCREEN → COLOR** change la palette de l'écran. **LIGHTS** règle l'éclairage des touches.
+          **AUDIO → SPEAKER LOWCUT** évite que le petit haut-parleur sature sur les grosses basses.
+      - h3: Revenir au firmware d'origine
+      - p: >-
+          Utilisez l'outil M-UPGRADE de M-VAVE avec le firmware officiel du FM-1. Les détails sont dans le guide
+          SLOOP, section 25.
+  - note: >-
+      SLOOP est un firmware libre et open source créé par isod89, basé sur Felucca de Leo Kuroshita / Hügelton
+      Instruments. M-VAVE et FM-1 sont des marques de leurs propriétaires. Les images d'écran proviennent du
+      projet SLOOP.
+
+- title: Antisèche
+  blocks:
+  - cols:
+      left:
+      - h3: Les boutons seuls
+      - table:
+          style: cs
+          rows:
+          - ["[btn:PLAY]", "lancer / arrêter"]
+          - ["[btn:REC]", "enregistrer / arrêter d'enregistrer"]
+          - ["maintenir [btn:REC] 2 s", "vider cette piste"]
+          - ["[btn:HOME]", "retour à TRACKS"]
+          - ["[btn:OCT-] [btn:OCT+]", "octave en dessous / au-dessus (les deux : milieu)"]
+          - ["[btn:SEQ] sur la batterie", "la grille rythmique (encore : kit, son)"]
+          - ["[btn:SAVE] sur TRACKS", "écran SONG"]
+      - h3: Les molettes
+      - table:
+          style: cs
+          rows:
+          - ["[knob:ALGORITHM]", "choisir la piste 1–4"]
+          - ["[knob:PRESETS]", "son / kit de batterie"]
+          - ["[knob:SELECT]", "tempo (sur TRACKS)"]
+          - ["[knob:MASTER]", "volume"]
+          - ["[knob:KNOB 1] sur TRACKS", "swing"]
+          - ["[knob:KNOB 2] sur TRACKS", "volume de la piste"]
+      - h3: Réparer
+      - table:
+          style: cs
+          rows:
+          - ["[btn:EDIT] + [btn:OCT-]", "ANNULER"]
+          - ["[btn:EDIT] + [btn:OCT+]", "rétablir"]
+          - ["[btn:EDIT] + touche", "effacer ce son / cette note"]
+          - ["pages SAVE → TOOLS → NEW", "boucle vide toute neuve"]
+      right:
+      - h3: Maintiens + …
+      - table:
+          style: cs
+          rows:
+          - ["[btn:FX] + touche", "effet instantané"]
+          - ["[btn:FX] + [knob:KNOB 1]", "filtre DJ"]
+          - ["[btn:FX] + [knob:KNOB 3]", "duck / pompe"]
+          - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "lancer de réverb / d'écho"]
+          - ["[btn:ARP] + touche", "roulement / note répétée"]
+          - ["[btn:SEQ] + touche", "allumer / éteindre un pas"]
+          - ["[btn:SEQ] + [knob:KNOB 2]", "vitesse des pas (DIV)"]
+          - ["[btn:SEQ] + [knob:KNOB 4]", "nombre de pas"]
+          - ["[btn:SEL] + touche", "tonalité du morceau"]
+          - ["[btn:SEL] + [knob:KNOB 1]", "accords"]
+          - ["[btn:SEL] + [knob:KNOB 2]", "gamme"]
+          - ["[btn:SEL] + [knob:KNOB 3]", "touches magiques (WHITE)"]
+          - ["[btn:GLO] + [w:1]–[w:4]", "couper (mute)"]
+          - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
+          - ["[btn:GLO] + [w:9]", "fill"]
+          - ["[btn:GLO] + [w:16]", "tap tempo"]
+          - ["[btn:SAVE] + [w:1]–[w:4]", "jouer la section A–D"]
+          - ["[btn:SAVE] + [w:5]–[w:8]", "sauvegarder la section A–D"]
+          - ["[btn:SAVE] + [w:13]", "mode boucle ↔ morceau"]
+          - ["[btn:SAVE] + [w:14]", "enregistrer l'ordre du morceau"]
+          - ["n'importe quelle couche + [btn:HOME]", "la verrouiller ouverte"]
+
+- title: "Antisèche : les touches"
+  blocks:
+  - h3: Sons de batterie (piste 4)
+  - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
+  - note: Les noms au-dessus des touches noires = le son de batterie qu'elles choisissent sur la grille rythmique.
+  - h3: Effets instantanés (maintiens FX)
+  - fxkeys: true
+  - h3: Tempos
+  - tempos: [[Hip hop, 85–95], [House, 120–126], [Techno, 125–135], [Dubstep, "140"], [Trap, "140"], [Drum & bass, 170–176]]
+  - h3: Touches magiques (tonalité C, MIN, WHITE)
+  - p: >-
+      [w:5] et [w:12] = notes maison. Accords : [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm ·
+      [w:9] Gm · [w:10] A♭ · [w:11] B♭

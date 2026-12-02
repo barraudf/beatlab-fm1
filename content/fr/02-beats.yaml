@@ -1,0 +1,379 @@
+part: 2
+pages:
+
+- layout: opener
+  title: Beats
+  sub: La batterie, c'est le cœur de chaque morceau. On va en construire.
+  learn:
+  - Apprendre les 16 sons de batterie
+  - Enregistrer un beat en le jouant
+  - Construire des beats sur la **grille rythmique**, pas à pas
+  - Faire de la techno, du dubstep, de la drum & bass et un amen break
+  - Corriger les erreurs et recommencer
+
+- title: Les 16 sons de batterie
+  lead: >-
+    Sur la piste 4, chaque touche blanche est un son de batterie. Retiens où sont les plus importants : **kick**, **caisse claire** et **charley**.
+  blocks:
+  - panel: {view: keys, lit: drums, key_numbers: true}
+  - drumtable: true
+  - cols:
+      left:
+      - h3: Les trois grands
+      - text: |
+          Le **KICK** ([w:1]), c'est le BOUM. La **SNARE** ([w:3]) et le **CLAP** ([w:4]), c'est le CLAC.
+          Le **HAT** ([w:5]), c'est le tss-tss-tss qui garde le rythme.
+
+          Presque tous les beats du monde, ce sont juste ces trois-là placés à des endroits différents.
+      right:
+      - h3: Des kits pour ton style
+      - table:
+          rows:
+          - [Techno, "[scr:TECHNO] [scr:909] [scr:MINIMAL]"]
+          - [Dubstep, "[scr:DUBSTEP] [scr:TRAP]"]
+          - [Drum & bass, "[scr:JUNGLE] [scr:BOOMBAP]"]
+          - [House, "[scr:HOUSE] [scr:D.HOUSE]"]
+          - [Bizarre, "[scr:GLITCH] [scr:CHIP] [scr:INDUSTR]"]
+
+- title: Enregistre un beat (avec un clic)
+  lead: >-
+    Tu joues, le FM-1 enregistre, puis il tourne en boucle à l'infini. On va le régler pour que tu
+    aies d'abord un **décompte**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: tracks-26
+          marks: ["1 ALGORITHM turn", "2 SELECT turn", "3 REC tap", "4 K1 turn", "5 K2 turn", "6 K3 turn", "7 PLAY tap"]
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] sur la piste **4** (batterie)."
+        - turn: "[knob:SELECT] règle le tempo. Commence à **100**. C'est plus facile lentement."
+        - tap: "[btn:REC]. L'écran affiche [scr:REC READY] et le voyant REC clignote."
+        - turn: "[knob:KNOB 1] sur [scr:TEMPO]. <small>(Visible seulement sur une boucle toute neuve et vide.)</small>"
+        - turn: "[knob:KNOB 2] sur **1** mesure."
+        - turn: "[knob:KNOB 3] sur [scr:COUNT]."
+        - tap: "[btn:PLAY]. Tu entends 4 clics : **4, 3, 2, 1**… et C'EST PARTI ! Joue ton beat."
+        - tap: "[btn:REC] quand tu as fini. Ton beat continue en boucle. [btn:PLAY] l'arrête."
+  - cols:
+      left:
+      - h3: "Ton premier beat : « boum tchak »"
+      - text: |
+          Dis-le à voix haute : **BOUM** et **TCHAK** et **BOUM** et **TCHAK**.
+
+          BOUM = kick [w:1]. TCHAK = caisse claire [w:3]. Puis ajoute du charley [w:5] sur chaque « et ».
+      right:
+      - tip:
+          title: GARDE LE CLIC
+          body: |
+            Tu veux entendre le clic **pendant** que tu enregistres ? Tape [btn:GLO] pour ouvrir la page GLOBAL et
+            tourne [knob:KNOB 3] (CLICK) sur [scr:REC].
+
+            Le FM-1 cale tes coups sur le temps pour toi, donc pas besoin d'être parfait.
+
+- title: Ajoute des choses par-dessus
+  lead: >-
+    Appuie sur [btn:REC] pendant que ton beat joue, et tout ce que tu joues s'**ajoute** au beat.
+    Les producteurs appellent ça l'**overdub**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: "[btn:PLAY] pour lancer ton beat."
+        - tap: "[btn:REC]. Tu enregistres tout de suite (le voyant REC reste allumé)."
+        - press: Joue un peu plus de batterie. Un clap sur les temps 2 et 4 ? Une crash au début ?
+        - tap: "[btn:REC] encore pour arrêter d'enregistrer. Le beat continue."
+      - h3: Des roulements !
+      - steps:
+          start: 5
+          items:
+          - hold: "[btn:ARP] et maintiens le charley [w:5]. Roulement de charley **brrrrrrt** instantané, parfaitement en rythme."
+          - turn: Tu maintiens toujours [btn:ARP] ? Tourne [knob:KNOB 1] pour accélérer ou ralentir le roulement.
+      - note: Fais les étapes 5 et 6 pendant l'enregistrement et le roulement est enregistré aussi.
+      right:
+      - panel:
+          screen: tracks-rec
+          marks: ["1 PLAY tap", "2 REC tap @829,371", "5 ARP hold", "5 W5 press", "6 K1 turn"]
+      - tip:
+          title: COUPS DOUX ET FORTS
+          body: >-
+            Maintiens [btn:OCT-] pendant que tu frappes pour des notes fantômes (des coups tout doux). Maintiens [btn:OCT+] pour des coups
+            FORTS. Les vrais batteurs mélangent coups doux et forts. C'est ce qui donne du **groove** à un beat.
+  - mission:
+      title: Enregistre
+      items:
+      - Enregistre « boum tchak » à 100 BPM.
+      - Ajoute un clap ou un charley ouvert par-dessus.
+      - Enregistre un roulement de charley avec ARP.
+
+- title: Oups ! Corriger les erreurs
+  lead: Tout le monde rate ses enregistrements. Les pros le font toute la journée. Voici comment réparer.
+  blocks:
+  - fixes:
+    - title: ANNULER LA DERNIÈRE CHOSE
+      panel: {marks: ["1 EDIT hold", "2 OCT- press"], view: top, tags: true}
+      body: |
+        Maintiens [btn:EDIT], appuie sur [btn:OCT-]. La dernière chose que tu as faite disparaît.<br>Tu as changé d'avis ?
+        Maintiens [btn:EDIT], appuie sur [btn:OCT+] pour **rétablir**.
+
+        *Annuler ne revient en arrière que d'**une** étape, alors annule tout de suite.*
+    - title: EFFACER UN SON DE BATTERIE
+      panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
+      body: |
+        Maintiens [btn:EDIT], appuie sur le son que tu veux enlever (ici le charley [w:5]).
+
+        **À l'arrêt :** ce son est effacé de tout le beat.<br>**Pendant la lecture :** il n'efface que tant que
+        tu gardes la touche appuyée. Comme une gomme !
+  - cols:
+      left:
+      - oops:
+          title: RECOMMENCER CETTE PISTE
+          body: |
+            Maintiens [btn:REC] environ 2 secondes. Un cercle se remplit à l'écran. Quand il est plein, la
+            piste choisie est **vidée**. Lâche avant et il ne se passe rien.
+
+            Tu as changé d'avis ? Annuler la fait revenir.
+      right:
+      - oops:
+          title: TOUT RECOMMENCER
+          body: >-
+            Tu veux une boucle toute neuve et vide ? C'est sur la page **Repars de zéro** de la partie 5.
+            Elle garde les morceaux que tu as sauvegardés.
+
+- title: La grille rythmique
+  lead: >-
+    Enregistrer, c'est amusant. Mais la **grille rythmique**, c'est comme ça qu'on construit des beats PARFAITS. Une mesure de musique est
+    coupée en **16 pas**, et les 16 touches blanches SONT ces pas.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: drums-grid, width: 62mm, caption: "La grille DRUMS. Chaque ligne est un son de batterie, chaque colonne est un pas."}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM] sur la piste **4**."
+        - tap: "[btn:SEQ]. La grille rythmique s'ouvre. (Tu vois des pads au lieu d'une grille ? Tape [btn:SEQ] jusqu'à voir la grille.)"
+        - press: >-
+            Une **touche noire** choisit le son de batterie sur lequel tu travailles. [b:1] = kick.
+            Le cadran [scr:SOUND] affiche son nom.
+        - press: >-
+            Maintenant chaque **touche blanche** est un pas. Appuie sur [w:1] pour mettre un kick sur le pas 1. Appuie
+            encore pour l'enlever. Touches allumées = pas qui jouent.
+        - tap: "[btn:PLAY] pour l'écouter. Tu peux continuer à ajouter des pas pendant que ça joue."
+  - panel:
+      screen: drums-grid
+      width: 86%
+      marks: ["1 ALGORITHM turn", "2 SEQ tap", "3 B1 press", "4 W1 press", "4 W5 press", "4 W9 press", "4 W13 press", "5 PLAY tap"]
+      lit: {W1: orange, W5: orange, W9: orange, W13: orange}
+      caption: Quatre kicks sur les pas 1, 5, 9 et 13. C'est le début de presque tous les morceaux de dance !
+
+- title: Choisir les sons avec les touches noires
+  lead: >-
+    Sur la grille rythmique, les touches noires choisissent le son de batterie **sans faire de bruit**. Voici qui est qui.
+  blocks:
+  - panel: {view: keys, key_text: black-numbers, black_labels: grid, lit: grid}
+  - cols:
+      left:
+      - h3: Les paires
+      - p: "Certaines touches noires ont **deux** sons. Appuie une fois pour le premier, encore pour le second :"
+      - p: >-
+          [b:1] KICK ↔ KICK 2 · [b:2] SNARE ↔ SNARE 2<br>[b:5] HAT ↔ PEDAL HAT ·
+          [b:7] LOW TOM ↔ HI TOM<br>[b:10] SHAKER ↔ CONGA
+      right:
+      - oops:
+          title: REGARDE TOUJOURS L'ÉCRAN
+          body: >-
+            Regarde le cadran [scr:SOUND] avant d'appuyer sur les touches blanches. S'il affiche [scr:KICK 2] alors que
+            tu voulais [scr:KICK], appuie encore sur la touche noire.
+  - h3: Lire les fiches recettes
+  - p: >-
+      Les pages suivantes contiennent des recettes de beats. Chaque ligne est un son de batterie. Les carrés colorés sont les pas à
+      allumer. Le numéro dans le carré est la touche blanche sur laquelle appuyer.
+  - grid: [[KICK, [1, 5, 9, 13]]]
+  - p: >-
+      Donc cette ligne veut dire : appuie sur [b:1] pour choisir KICK, puis appuie sur [w:1] [w:5] [w:9] [w:13].
+      Un carré **pâle** veut dire un coup **doux**. Regarde la page Amen pour savoir comment faire.
+
+- layout: recipe
+  title: TECHNO
+  sub: Le four-on-the-floor. Le kick ne s'arrête jamais.
+  bpm: 130
+  kit: TECHNO
+  rows:
+  - [KICK, [1, 5, 9, 13]]
+  - [CLAP, [5, 13]]
+  - [OPEN HAT, [3, 7, 11, 15]]
+  - [RIM, [4, 11, 14]]
+  vibe: >-
+    La techno, c'est le kick qui frappe sur chaque temps : **BOUM BOUM BOUM BOUM**. Le charley ouvert
+    sur les contretemps fait **boum-TSS boum-TSS**.
+  level_up: >-
+    Ajoute un **SHAKER** ([b:10]) sur chaque pas, de 1 à 16. Plus tard, quand tu auras ajouté une basse ou des accords (partie 4),
+    maintiens [btn:FX] et tourne [knob:KNOB 3] (DUCK) pour que les synthés pompent avec le kick, comme un vrai morceau de club.
+  mission:
+    title: Techno
+    items:
+    - Entre la recette et appuie sur PLAY.
+    - Essaie les kits 909 et MINIMAL. Lequel frappe le plus fort ?
+    - Déplace le RIM sur d'autres pas jusqu'à ce que ça rebondisse.
+
+- layout: recipe
+  title: DUBSTEP
+  sub: Demi-tempo. Lent et LOURD.
+  bpm: 140
+  kit: DUBSTEP
+  rows:
+  - [KICK, [1, 11]]
+  - [SNARE, [9]]
+  - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - [OPEN HAT, [16]]
+  vibe: >-
+    Le dubstep est rapide (140) mais on le **sent** lent, parce que la caisse claire ne frappe qu'une fois par mesure, pile au
+    milieu sur le pas 9. Tout cet espace, c'est la place pour l'énorme basse wobble (partie 4).
+  level_up: >-
+    Mets un deuxième kick sur le pas **8** ou **12** pour que ça rebondisse. Ajoute aussi un CLAP ([b:4]) sur le pas 9,
+    pour que la caisse claire et le clap frappent ensemble. Ça fait un CLAC beaucoup plus gros.
+  mission:
+    title: Dubstep
+    items:
+    - Entre la recette.
+    - Essaie le kit TRAP avec le même motif.
+    - Enregistre un roulement de charley avec ARP sur les pas 13 à 16.
+
+- layout: recipe
+  title: DRUM & BASS
+  sub: Le two-step. Rapide et roulant.
+  bpm: 174
+  kit: JUNGLE
+  rows:
+  - [KICK, [1, 11]]
+  - [SNARE, [5, 13]]
+  - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+  - [SHAKER, [2, 4, 6, 8, 10, 12, 14, 16]]
+  vibe: >-
+    La drum & bass file à environ **174**. Le kick et la caisse claire dansent l'un autour de l'autre :
+    **BOUM - CLAC - - BOUM - CLAC**. Ce motif s'appelle le **two-step**.
+  level_up: >-
+    Monte un peu le swing : sur l'écran [scr:TRACKS], tourne [knob:KNOB 1] (swing) à environ
+    **20 %**. Le charley se met à chalouper. Puis essaie un RIDE ([b:9]) à la place du HAT.
+  mission:
+    title: DnB
+    items:
+    - Entre le two-step à 174.
+    - Ralentis à 140, puis accélère à 180. Où est-ce que ça sonne le mieux ?
+    - Ajoute un kick fantôme sur le pas 14.
+
+- class: rec
+  blocks:
+  - recipe_head:
+      kicker: RECETTE DE BEAT · LÉGENDAIRE
+      title: L'AMEN BREAK
+      sub: Le beat de batterie le plus célèbre de l'histoire (notre version).
+      bpm: 170
+      kit: JUNGLE
+  - lead: >-
+      En 1969, un batteur nommé Gregory Coleman a joué un solo de batterie de 6 secondes. Des dizaines d'années plus tard, des producteurs
+      l'ont découpé et ont inventé la **jungle** et la **drum & bass** avec. Voici une version que tu peux entrer.
+  - grid: &amen
+    - [KICK, [1, 3, 11, 12]]
+    - [SNARE, [5, 8, 10, 13, 16], [8, 10, 16]]   # third list = soft (ghost) hits
+    - [RIDE, [1, 3, 5, 7, 9, 11, 13, 15]]
+    - [CRASH, [1]]
+  - keylist: *amen
+  - cols:
+      ratio: w55
+      left:
+      - h3: Faire les caisses claires douces
+      - p: "Les caisses claires pâles (8, 10, 16) sont des **notes fantômes** : de petits coups tout doux. Sur la grille :"
+      - steps:
+          small: true
+          items:
+          - turn: "[knob:KNOB 1] sur [scr:SNARE]."
+          - turn: "[knob:KNOB 2] sur le pas **8**."
+          - turn: "[knob:KNOB 4] (LEVEL) sur [scr:SOFT] ou [scr:GHOST]."
+          - say: Fais pareil pour les pas 10 et 16.
+      right:
+      - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
+      - tip:
+          title: PASSE À DEUX MESURES
+          body: >-
+            Maintiens [btn:EDIT] et tourne [knob:KNOB 2] d'un cran vers la droite : le beat double et passe à 32 pas
+            (une copie de lui-même). Sur la grille, tape [btn:OCT+] pour voir les pas 17–32. Sur cette page, choisis
+            KICK ([b:1]) et appuie sur [w:12] pour l'enlever. Puis choisis SNARE ([b:2]) : appuie sur [w:13]
+            (éteint) et [w:15] (allumé). Maintenant il se répète beaucoup moins.
+
+- class: rec
+  kicker: PLUS DE RECETTES
+  title: Beats bonus
+  lead: Même idée, styles différents. Choisis le kit, règle le tempo, entre la recette.
+  blocks:
+  - minirec:
+      title: HOUSE
+      bpm: 124
+      kit: HOUSE
+      rows:
+      - [KICK, [1, 5, 9, 13]]
+      - [CLAP, [5, 13]]
+      - [OPEN HAT, [3, 7, 11, 15]]
+      - [SHAKER, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]]
+  - minirec:
+      title: TRAP
+      bpm: 140
+      kit: TRAP
+      rows:
+      - [KICK, [1, 7, 11]]
+      - [CLAP, [9]]
+      - [HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
+      note: "En trap, le charley, c'est surtout des roulements : enregistre un roulement ARP ([btn:ARP] + [w:5]) sur les pas 13–16."
+  - minirec:
+      title: BREAKBEAT
+      bpm: 132
+      kit: BOOMBAP
+      rows:
+      - [KICK, [1, 8, 11]]
+      - [SNARE, [5, 13]]
+      - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
+      - [OPEN HAT, [16]]
+
+- title: Les outils du groove
+  lead: Ton beat marche. Maintenant, rends-le **agréable** à écouter.
+  blocks:
+  - cards:
+    - title: Tempo
+      body: >-
+        Sur l'écran [scr:TRACKS], tourne [knob:SELECT]. Ou maintiens [btn:GLO] et tape [w:16] en rythme,
+        4 fois. C'est le **tap tempo**.
+    - title: Swing
+      body: >-
+        Sur [scr:TRACKS], [knob:KNOB 1] règle le swing. À 0, c'est droit comme un robot. Monte-le et le beat
+        chaloupe. Le hip hop adore ça. La techno, en général, non.
+    - title: Décale le beat
+      body: >-
+        Maintiens [btn:EDIT] et tourne [knob:KNOB 1]. Chaque coup glisse d'un pas plus tard ou plus tôt.
+        On dirait un tout nouveau beat !
+    - title: Fills
+      body: >-
+        Maintiens [btn:GLO] + maintiens [w:9] : la batterie joue un **fill** tant que tu maintiens.
+        [btn:GLO] + [w:10] : toute la mesure suivante est un fill.
+    - title: Double-le
+      body: >-
+        Maintiens [btn:EDIT] et tourne [knob:KNOB 2] vers la droite : le beat devient deux fois plus long (copié).
+        Vers la gauche : deux fois plus court.
+    - title: Retouche les sons
+      body: >-
+        Sur la grille, tape [btn:SEQ] jusqu'à la page [scr:SOUND]. Appuie sur une touche pour choisir un son, puis
+        [knob:KNOB 2] TUNE le rend plus aigu ou plus grave, [knob:KNOB 3] DECAY le rend plus court ou plus long.
+  - tip:
+      title: UN FILL QUI NE JOUE QUE DE TEMPS EN TEMPS
+      body: >-
+        Tu veux un roulement de caisse claire qui ne joue que quand tu le demandes ? Maintiens [btn:SEQ], maintiens le pas, et
+        tape [btn:OCT+] jusqu'à voir un petit [scr:F]. Ce pas est maintenant **FILL ONLY**. Il ne joue
+        que quand tu maintiens [btn:GLO] + [w:9]. Technique de pro !
+  - mission:
+      title: Groove
+      items:
+      - Fais un beat à 90 BPM avec plein de swing.
+      - Utilise EDIT + KNOB 1 pour décaler un beat, et décide si c'est mieux.
+      - Rends le kick plus grave avec TUNE jusqu'à ce qu'il sonne ÉNORME.

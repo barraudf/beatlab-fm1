@@ -1,0 +1,193 @@
+part: 1
+pages:
+
+- layout: opener
+  title: Découvre ton<br>FM-1
+  sub: Un mini studio de musique qui tient dans ton sac à dos.
+  learn:
+  - L'allumer et trouver chaque bouton
+  - Découvrir les quatre pistes de couleur
+  - "Percer le grand secret : TAPER ou MAINTENIR"
+  - Jouer de la batterie et des synthés pour la première fois
+
+- title: Voici le FM-1
+  lead: Voici toutes les commandes. N'essaie pas de tout retenir. Tu les découvriras une par une.
+  blocks:
+  - panel:
+      view: labels
+      screen: tracks-26
+      callouts:   # [control, label, label x, label y, text anchor]
+      - [MASTER, Volume, 30, 262, end]
+      - [SELECT, Tempo, 30, 310, end]
+      - [PRESETS, Sounds & kits, 30, 380, end]
+      - [ALGORITHM, Pick a track, 30, 440, end]
+      - [OCT-, Octave, 30, 500, end]
+      - [SCREEN, Screen, 395, 225, middle]
+      - [K4, 4 knobs, 975, 290, start]
+      - [GLO, Buttons, 975, 400, start]
+      - [REC, REC + PLAY, 975, 473, start]
+      - [B11, Black keys, 975, 585, start]
+      - [W16, White keys, 975, 668, start]
+  - cols:
+      left:
+      - h3: Les molettes (les rondes)
+      - text: |
+          [knob:MASTER], c'est le **volume**. [knob:ALGORITHM] choisit la **piste** que tu joues.
+          [knob:PRESETS] choisit le **son**. [knob:SELECT] règle le **tempo** (la vitesse).
+
+          [knob:KNOB 1] à [knob:KNOB 4] changent ce qu'indiquent les quatre petits cadrans en bas de
+          l'écran. Leur rôle change sur chaque écran !
+      right:
+      - h3: Les boutons
+      - p: >-
+          [btn:PLAY] lance et arrête. [btn:REC] enregistre. [btn:HOME] te ramène toujours à
+          l'écran principal. Les autres boutons ouvrent des outils que tu découvriras dans ce livre.
+      - h3: Les touches
+      - p: Les touches jouent des notes et de la batterie. Mais elles font aussi PLEIN d'autres choses. Tu verras.
+
+- title: Connais tes touches
+  lead: >-
+    Ce livre désigne les touches par leur **numéro**. Les touches blanches vont de 1 à 16, de gauche à droite.
+    Les touches noires vont de B1 à B11.
+  blocks:
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers}
+  - cols:
+      left:
+      - tip:
+          title: TROUVER LES TOUCHES SANS REGARDER
+          body: >-
+            Sur la piste batterie (ou quand tu maintiens un bouton de couche), les touches **1, 5, 9 et 13 brillent faiblement**.
+            Elles coupent les 16 touches blanches en **4 groupes de 4** : 1–4, 5–8, 9–12, 13–16. Les musiciens
+            comptent par quatre, alors c'est super pratique.
+      right:
+      - oops:
+          title: IGNORE LES MOTS IMPRIMÉS
+          body: >-
+            Sous les touches noires, il y a écrit des choses comme **OP1**, **PIT** et **POLY**. C'est pour
+            l'ancien logiciel du FM-1. Ton FM-1 utilise **SLOOP**, qui se sert des touches autrement.
+            Utilise simplement les numéros de ce livre.
+  - h3: Écrire les numéros sur des autocollants ?
+  - p: >-
+      Si tu veux, colle des petites étiquettes numérotées au-dessus des touches blanches (1 à 16). Plein de vrais
+      producteurs étiquettent leur matériel.
+
+- title: Allume-le
+  blocks:
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - press: Fais glisser l'**interrupteur** à l'arrière du FM-1 (à côté de la prise USB-C).
+        - look: Le logo SLOOP en forme de voilier apparaît, puis l'écran principal. On l'appelle l'écran [scr:TRACKS].
+        - turn: Tourne [knob:MASTER] à peu près à moitié. C'est le volume.
+        - press: Appuie sur quelques touches blanches. Tu joues de la musique !
+      - oops:
+          title: IL NE SE PASSE RIEN ?
+          body: |
+            La batterie est peut-être vide. Branche le câble USB-C sur un chargeur ou un ordinateur et réessaie.
+
+            Pas de son ? Monte MASTER. Un casque est branché ? Le son part dedans au lieu du haut-parleur.
+      right:
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - tip:
+          title: IL SE SOUVIENT
+          body: >-
+            Quand tu arrêtes de jouer, le FM-1 sauvegarde ta musique tout seul au bout de quelques secondes.
+            Éteins, rallume : tout est encore là.
+
+- title: Les quatre pistes
+  lead: Le FM-1, c'est comme un groupe de **4 musiciens**. Chacun s'appelle une **piste** et a sa propre couleur.
+  blocks:
+  - tracks:
+    - {name: BLEU, kind: un synthé, hint: top pour la basse}
+    - {name: VERT, kind: un synthé, hint: top pour les accords}
+    - {name: JAUNE, kind: un synthé, hint: top pour la mélodie}
+    - {name: ORANGE, kind: la batterie !, hint: 16 sons de batterie}
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: tracks-26
+          width: 66mm
+          caption: "L'écran TRACKS : quatre pistes, une par ligne. Celle qui est en surbrillance est celle que tu joues."
+      right:
+      - steps:
+        - turn: Tourne [knob:ALGORITHM] pour choisir une piste. L'écran change de couleur pour aller avec.
+        - press: Joue sur les touches. Tu entends le son de **cette** piste.
+        - turn: Tourne [knob:PRESETS] pour changer le son de la piste. Il y en a plus de 150 !
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
+  - note: >-
+      Les écrans de ce livre viennent des créateurs de SLOOP. Le tien affiche peut-être un numéro
+      de version plus récent ou est un tout petit peu différent. C'est pareil.
+
+- title: "Le grand secret : TAPER ou MAINTENIR"
+  lead: Chaque bouton fait **deux choses différentes**. Ça dépend de la façon dont tu appuies.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          colour: tap
+          title: TAPE
+          body: |
+            Appuie et lâche vite.
+
+            Ça ouvre des **pages** de réglages à l'écran. Tape encore pour la page suivante.
+
+            [btn:HOME] te ramène au début.
+      right:
+      - bigcard:
+          colour: hold
+          title: MAINTIENS
+          body: |
+            Garde ton doigt dessus.
+
+            Les touches et les molettes ont de **nouveaux rôles** tant que tu maintiens. Ça s'appelle une **couche**.
+            Lâche et tout redevient normal.
+  - h3: "Essaie : la couche mixeur"
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      right:
+      - steps:
+        - hold: "[btn:GLO]. L'écran montre 16 cases. Une case pour chaque touche blanche."
+        - press: "Sans lâcher, appuie sur [w:4]. La case orange **MUTE 4** s'éteint : la batterie est coupée !"
+        - press: "Appuie encore sur [w:4]. Elle se rallume en orange : la batterie est revenue."
+        - say: Lâche [btn:GLO]. Tout est normal !
+      - tip:
+          title: VERROUILLE UNE COUCHE
+          body: >-
+            Besoin de tes deux mains ? Maintiens un bouton de couche et **tape** [btn:HOME]. La couche reste ouverte
+            (l'écran affiche [scr:LOCK]). Tape encore [btn:HOME] pour déverrouiller.
+
+- title: Premier jam
+  lead: Avant de créer quoi que ce soit, joue. Chaque son du FM-1 attend d'être découvert.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: La piste batterie
+      - steps:
+        - turn: "[knob:ALGORITHM] sur la piste **4** (orange)."
+        - press: Chaque touche blanche est un son de batterie différent. [w:1] est un kick, [w:3] une caisse claire, [w:5] un charley.
+        - turn: "[knob:PRESETS] choisit un autre **kit de batterie**. Essaie [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
+      - h3: Les synthés
+      - steps:
+          start: 4
+          items:
+          - turn: "[knob:ALGORITHM] sur la piste **1**, **2** ou **3**."
+          - turn: "[knob:PRESETS] : basses, pianos, pads, leads, cloches, bruits bizarres…"
+          - tap: "[btn:OCT-] / [btn:OCT+] rendent les touches plus graves ou plus aiguës. Tape les deux ensemble pour revenir au milieu."
+      right:
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
+      - tip:
+          title: L'ASTUCE DU BOUTON MAINTENU
+          body: >-
+            Sur la piste batterie, maintiens [btn:OCT-] pendant que tu frappes pour un coup **doux**.
+            Maintiens [btn:OCT+] pour un coup **FORT**.
+  - mission:
+      title: Explorateur de sons
+      items:
+      - "Trouve 3 kits de batterie que tu aimes. Écris-les ici : ______________________"
+      - Trouve un son de basse qui fait trembler le haut-parleur.
+      - "Trouve le son le plus bizarre du FM-1. (Indice : cherche SCRATCH, ROBOT ou RISER.)"
