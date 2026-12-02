@@ -1,0 +1,211 @@
+part: 6
+pages:
+- title: POMOC! Jak to napravit
+  lead: Děje se něco divného? Tady najdeš pomoc.
+  blocks:
+  - table:
+      style: help
+      rows:
+      - - Ztratil jsem se v nabídkách
+        - Ťukni na [btn:HOME] a jsi zpátky na hlavní obrazovce TRACKS. Funguje to vždycky.
+      - - Vůbec nic neslyším
+        - Přidej hlasitost ovladačem [knob:MASTER]. Podrž [btn:GLO] a zkontroluj ztlumené stopy. Jejich políčka
+          MUTE jsou tmavě šedá. Stiskni příslušnou klávesu, ať se políčko rozsvítí barevně. Nemáš zapojená
+          sluchátka?
+      - - Klávesy dělají divné věci a tlačítko bliká
+        - Máš zamčenou vrstvu. Ťukni na [btn:HOME] a odemkneš ji.
+      - - Černé klávesy nehrají
+        - Máš zapnuté akordy nebo kouzelné klávesy. Podrž [btn:SEL], nastav [knob:KNOB 1] na [scr:OFF] a [knob:KNOB
+          3] na [scr:OFF]. Pokud sis je tak nastavil schválně, je všechno v pořádku.
+      - - Jedna klávesa hraje celý akord
+        - Buď je zapnutý akordový režim, nebo hraješ zvuk STAB. Akordový režim vypneš tak, že podržíš [btn:SEL]
+          a nastavíš [knob:KNOB 1] na [scr:OFF].
+      - - Nahrál jsem něco příšerného
+        - '[btn:EDIT] + [btn:OCT-] vrátí poslední změnu. Nebo podrž [btn:REC] dvě sekundy a vymaž stopu.'
+      - - Přístroj nahrává, i když nechci
+        - Svítí kontrolka REC. Ťukni na [btn:REC] a nahrávání se zastaví.
+      - - Po nahrání se tóny trochu posunuly
+        - To je běžné. FM-1 je zarovnává do rytmu, aby seděly do beatu.
+      - - Upravoval jsem zvuk a teď zní hrozně
+        - Otoč [knob:PRESETS] o jedno cvaknutí a zase zpátky. Zvuk se načte znovu.
+      - - Displej hlásí [scr:STOP THE SONG FIRST]
+        - Pomocí [btn:PLAY] zastav přehrávání a zkus to znovu.
+      - - 'Displej hlásí [scr:EMPTY SECTION: REC]'
+        - V sekci zatím nic není. Nejdřív do ní ulož smyčku ([btn:SAVE] + [w:5]–[w:8]).
+      - - 'Displej hlásí [scr:AGAIN: ...]'
+        - FM-1 se ptá, jestli to myslíš vážně. Otoč ovladačem ještě o jedno cvaknutí, nebo ho nech být a povel
+          se zruší.
+      - - FM-1 nejde zapnout
+        - Nabij ho přes kabel USB-C.
+      - - Tlačítka nebo ovladače nefungují správně
+        - Zavolej dospělého a ukaž mu další stránku.
+- title: Pro dospělé
+  lead: Pár věcí, které se můžou hodit rodičům. Úplná dokumentace SLOOP je na GitHubu (isod89/sloop-fm1, GUIDE.md).
+  blocks:
+  - cols:
+      left:
+      - h3: Zálohy a více skladeb
+      - p: 'FM-1 uchová jednu skladbu (sekce A–D). Chcete-li jich uchovat víc, otevřete na počítači webový
+          editor v Chromu nebo Edge. Připojte FM-1 datovým kabelem USB-C přímo, bez rozbočovače, a klikněte
+          na **Connect**:'
+      - url: isod89.github.io/sloop-fm1/webapp/editor/
+      - p: '**Song & sections** → Backup → **Save a backup** zapíše vše do jednoho souboru. **Restore from
+          a file** načte zálohu zpět, nejdřív ale zastavte přehrávání. Před aktualizací firmwaru uložte zálohu.'
+      - h3: Nahrávání skladeb do počítače
+      - p: Přes USB se FM-1 zobrazí jako zvukový vstup **Felucca**. Nahrávat můžete v GarageBandu, Audacity
+          nebo podobném programu. Nastavte vyšší hlasitost MASTER nebo v nabídce HOME (podržte HOME) nastavte
+          AUDIO → USB AUDIO na FULL.
+      - h3: Verze
+      - p: Podržte HOME → SYSTEM → ABOUT. Tato příručka byla napsaná pro SLOOP 2.8.5.
+      right:
+      - h3: Obnova
+      - table:
+          rows:
+          - - Tlačítka či ovladače zlobí
+            - Při zapínání podržte OCT− a OCT+, spustí se kalibrace hardwaru. Nebo použijte nabídku HOME →
+              SYSTEM → HARDWARE CALIBRATION.
+          - - SLOOP se nespustí
+            - Při zapínání podržte OCT− (USB RESCUE) a přeinstalujte SLOOP z isod89.github.io/sloop-fm1.
+          - - Instalace se přerušila
+            - Na instalační stránce znovu stiskněte INSTALL.
+          - - Nechtěný režim UPDATE MODE
+            - Při zastaveném přehrávání se spustí po pěti sekundách podržení OCT− a OCT+. Pokud klávesy pustíte
+              během odpočtu, akce se zruší.
+      - h3: Užitečná nastavení (podržte HOME)
+      - p: '**SCREEN → COLOR** mění barvy displeje. **LIGHTS** nastavuje podsvícení kláves. **AUDIO → SPEAKER
+          LOWCUT** omezuje hluboké basy, aby malý reproduktor nezkresloval.'
+      - h3: Návrat k původnímu firmwaru
+      - p: Použijte nástroj M-UPGRADE od M-VAVE a oficiální firmware pro FM-1. Podrobnosti jsou v kapitole
+          25 dokumentace SLOOP.
+  - note: SLOOP je svobodný firmware s otevřeným kódem od isod89, založený na Felucca od Lea Kuroshity / Hügelton
+      Instruments. M-VAVE a FM-1 jsou ochranné známky svých vlastníků. Snímky obrazovek pocházejí z projektu
+      SLOOP. Původní příručka © 2026 přispěvatelé BEAT LAB
+      (<a href="https://github.com/mateusz-michalik/beatlab-fm1">zdroj příručky</a>). Český překlad, text a ilustrace pod licencí
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+- title: Tahák
+  blocks:
+  - cols:
+      left:
+      - h3: Samostatná tlačítka
+      - table:
+          style: cs
+          rows:
+          - - '[btn:PLAY]'
+            - spustit / zastavit
+          - - '[btn:REC]'
+            - spustit / zastavit nahrávání
+          - - podrž [btn:REC] 2 s
+            - vymazat stopu
+          - - '[btn:HOME]'
+            - zpět na TRACKS
+          - - '[btn:OCT-] [btn:OCT+]'
+            - 'oktáva dolů / nahoru (obě: střed)'
+          - - '[btn:SEQ] na stopě bicích'
+            - 'rytmická mřížka (další stisky: sada, zvuk)'
+          - - '[btn:SAVE] na TRACKS'
+            - obrazovka SONG
+      - h3: Otočné ovladače
+      - table:
+          style: cs
+          rows:
+          - - '[knob:ALGORITHM]'
+            - vybrat stopu 1–4
+          - - '[knob:PRESETS]'
+            - zvuk / sada bicích
+          - - '[knob:SELECT]'
+            - tempo (na TRACKS)
+          - - '[knob:MASTER]'
+            - hlasitost
+          - - '[knob:KNOB 1] na TRACKS'
+            - swing
+          - - '[knob:KNOB 2] na TRACKS'
+            - hlasitost stopy
+      - h3: Opravy
+      - table:
+          style: cs
+          rows:
+          - - '[btn:EDIT] + [btn:OCT-]'
+            - ZPĚT
+          - - '[btn:EDIT] + [btn:OCT+]'
+            - obnovit změnu
+          - - '[btn:EDIT] + klávesa'
+            - smazat tento zvuk bicích nebo tón
+          - - stránky SAVE → TOOLS → NEW
+            - nová prázdná smyčka
+      right:
+      - h3: Podrž + …
+      - table:
+          style: cs
+          rows:
+          - - '[btn:FX] + klávesa'
+            - okamžitý efekt
+          - - '[btn:FX] + [knob:KNOB 1]'
+            - DJ filtr
+          - - '[btn:FX] + [knob:KNOB 3]'
+            - duck / pumpování
+          - - '[btn:FX] + [btn:OCT-] / [btn:OCT+]'
+            - záplava dozvuku nebo ozvěny
+          - - '[btn:ARP] + klávesa'
+            - bubnový vír / opakování tónu
+          - - '[btn:SEQ] + klávesa'
+            - zapnout / vypnout krok
+          - - '[btn:SEQ] + [knob:KNOB 2]'
+            - délka kroku (DIV)
+          - - '[btn:SEQ] + [knob:KNOB 4]'
+            - počet kroků
+          - - '[btn:SEL] + klávesa'
+            - tónina skladby
+          - - '[btn:SEL] + [knob:KNOB 1]'
+            - akordy
+          - - '[btn:SEL] + [knob:KNOB 2]'
+            - stupnice
+          - - '[btn:SEL] + [knob:KNOB 3]'
+            - kouzelné klávesy (WHITE)
+          - - '[btn:GLO] + [w:1]–[w:4]'
+            - ztlumit
+          - - '[btn:GLO] + [w:5]–[w:8]'
+            - solo
+          - - '[btn:GLO] + [w:9]'
+            - přechod
+          - - '[btn:GLO] + [w:16]'
+            - tap tempo
+          - - '[btn:SAVE] + [w:1]–[w:4]'
+            - přehrát sekci A–D
+          - - '[btn:SAVE] + [w:5]–[w:8]'
+            - uložit sekci A–D
+          - - '[btn:SAVE] + [w:13]'
+            - režim smyčka ↔ skladba
+          - - '[btn:SAVE] + [w:14]'
+            - zaznamenat pořadí sekcí
+          - - libovolná vrstva + [btn:HOME]
+            - zamknout otevřenou vrstvu
+- title: 'Tahák: klávesy'
+  blocks:
+  - h3: Zvuky bicích (stopa 4)
+  - panel:
+      view: keys
+      lit: drums
+      key_numbers: true
+      white_labels: drums
+      key_text: black-numbers
+      black_labels: grid
+  - note: Popisky nad černými klávesami ukazují, který zvuk bicích vyberou v mřížce.
+  - h3: Okamžité efekty (podrž FX)
+  - fxkeys: true
+  - h3: Tempa
+  - tempos:
+    - - Hip hop
+      - 85–95
+    - - House
+      - 120–126
+    - - Techno
+      - 125–135
+    - - Dubstep
+      - '140'
+    - - Trap
+      - '140'
+    - - Drum & bass
+      - 170–176
+  - h3: Kouzelné klávesy (KEY C, MIN, WHITE)
+  - p: '[w:5] a [w:12] jsou základní tóny. Akordy: [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm · [w:9] Gm · [w:10]
+      A♭ · [w:11] B♭'

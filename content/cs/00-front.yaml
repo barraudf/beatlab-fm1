@@ -1,0 +1,56 @@
+part: 0
+pages:
+- layout: cover
+  title: BEAT LAB
+  tagline: Vytvářej beaty, dropy i celé skladby na svém **FM-1**
+  screen: tracks-26
+  owner: 'Tahle beatová dílna patří:'
+  footer: Pro M-VAVE FM-1 s firmwarem SLOOP 2.8.5
+- title: Jak se v návodu vyznat
+  lead: Tahle příručka je jako návod k LEGO stavebnici, jen pro hudbu. Na obrázcích FM-1 jsou **očíslované
+    tečky**. Postupuj podle čísel a uslyšíš, co vznikne.
+  blocks:
+  - cols:
+      left:
+      - h3: Barvy teček
+      - legend:
+          tap: Stiskni a hned pusť. Rychle!
+          press: Stiskni bílou nebo černou klávesu.
+          hold: Drž tlačítko stisknuté, zatímco uděláš další krok.
+          turn: Otoč ovladačem. O jedno cvaknutí, nebo klidně víc.
+          look: Podívej se na displej.
+      right:
+      - h3: Jak číst značky
+      - notation:
+        - - '[btn:PLAY]'
+          - tlačítko
+        - - '[knob:KNOB 2]'
+          - otočný ovladač
+        - - '[w:5]'
+          - bílá klávesa číslo 5
+        - - '[b:1]'
+          - černá klávesa číslo 1
+        - - '[scr:KEY C]'
+          - text na displeji
+        - - '[btn:SEQ] + [w:3]'
+          - '**podrž** SEQ a přitom stiskni klávesu 3'
+  - h3: Rámečky
+  - cols:
+      left:
+      - tip: Triky, které používají i hudební producenti.
+      right:
+      - oops: Jak napravit, když se něco nepovede. To se stává každému.
+  - mission:
+      title: Úkoly
+      items:
+      - Na konci každé části tě čeká úkol. Až ho splníš, zaškrtni políčko.
+      - Tady nejsou špatné odpovědi. Když to zní dobře, je to dobře.
+  - road:
+      title: Co tě čeká
+      items:
+      - 1 · Seznámení
+      - 2 · Beaty
+      - 3 · Zvuk a efekty
+      - 4 · Melodie
+      - 5 · Skladby
+      body: Nevíš si rady? Na konci najdeš část **POMOC!** a na posledních stránkách je tahák.

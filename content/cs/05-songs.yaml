@@ -1,0 +1,231 @@
+part: 5
+pages:
+- layout: opener
+  title: Skladby
+  sub: Smyčka je fajn. Skladba posluchače někam zavede.
+  learn:
+  - 'Poznáš části skladby: intro, gradaci, drop a outro'
+  - Uložíš smyčky do pozic A, B, C a D
+  - Upravíš a opravíš uloženou smyčku
+  - Zahraješ skladbu živě nebo zaznamenáš pořadí částí
+  - Začneš od nuly
+- title: Jak fungují skladby
+  lead: 'Skladba je několik smyček přehrávaných za sebou. FM-1 má čtyři pozice pro smyčky. Říká jim **sekce**:
+    **A**, **B**, **C** a **D**.'
+  blocks:
+  - sections:
+    - letter: A
+      name: INTRO
+      hint: jen bicí a akordy
+    - letter: B
+      name: GRADACE
+      hint: přidej basu, otoč filtrem nahoru
+    - letter: C
+      name: DROP
+      hint: hraje všechno!
+    - letter: D
+      name: BREAK
+      hint: bez bicích, na pohodu
+  - h3: 'Skladba pak může vypadat třeba takhle:'
+  - songline:
+    - - A
+      - 4 takty
+    - - B
+      - '4'
+    - - C
+      - '8'
+    - - D
+      - '4'
+    - - B
+      - '4'
+    - - C
+      - '8'
+  - h3: 'Trik: začni DROPEM'
+  - p: 'Nejdřív udělej nejlepší, nejplnější smyčku: beat, basu, akordy a melodii. Pak vytvoř ostatní sekce
+      tím, že z ní **něco ubereš**. Je to snazší než pokaždé začínat od nuly.'
+  - cols:
+      left:
+      - tip:
+          title: PRACOVNÍ SMYČKA
+          body: To, co právě hraješ a upravuješ, je tvoje **pracovní smyčka**. Sekce A–D jsou jako pozice pro
+            uložení hry. Pracovní smyčku zkopíruješ do sekce a uloženou sekci můžeš načíst zpět jako pracovní
+            smyčku.
+      right:
+      - oops:
+          title: JEDNA SKLADBA NAJEDNOU
+          body: FM-1 uchová jednu skladbu se čtyřmi sekcemi. Chceš hotovou skladbu zachovat a začít novou?
+            Popros dospělého, ať uloží zálohu do počítače podle návodu na konci příručky.
+- title: Ulož smyčky
+  lead: Podrž [btn:SAVE] a horní dvě řady políček začnou ovládat sekce.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: save-layer
+          width: 60mm
+          caption: Při podrženém SAVE první řada přehrává sekce A–D a druhá řada je ukládá.
+      right:
+      - table:
+          style: mini big
+          rows:
+          - - '[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]'
+            - '**Uložit** smyčku do A, B, C nebo D'
+          - - '[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]'
+            - '**Přehrát** sekci A, B, C nebo D'
+          - - '[btn:SAVE] + [w:13]'
+            - Přepnout režim **smyčka** ↔ **skladba**
+          - - '[btn:SAVE] + [w:14]'
+            - '**Zaznamenat** pořadí sekcí'
+          - - '[btn:SAVE] + [w:16]'
+            - Obrazovka **SONG**
+  - h3: Vytvoř sekce z dropu
+  - steps:
+    - hold: Pomocí [btn:SAVE] + [w:7] ulož plnou smyčku jako **C** (drop). Na displeji uvidíš [scr:SAVED C].
+    - hold: Připrav **intro**. Zastav přehrávání, vyber stopu 4 a smaž kopák ([btn:EDIT] + [w:1]). Vymaž basu
+        (stopa 1, podrž [btn:REC]). Pak ulož výsledek jako **A** pomocí [btn:SAVE] + [w:5].
+    - hold: Při zastaveném přehrávání načti drop zpět pomocí [btn:SAVE] + [w:3]. Uprav ho na **gradaci**. Pak
+        ho ulož jako **B** pomocí [btn:SAVE] + [w:6].
+    - hold: Znovu načti C a vymaž bicí (stopa 4, podrž [btn:REC]). Výsledek ulož jako **D** pomocí [btn:SAVE]
+        + [w:8].
+  - oops:
+      title: PŘEPSÁNÍ SEKCÍ
+      body: Pokud už v sekci něco je, FM-1 si vyžádá potvrzení. Pro přepsání stiskni stejnou klávesu **ještě
+        jednou do tří sekund**.
+- title: Změň uloženou smyčku
+  lead: Už máš uloženou sekci B, ale chceš ji opravit? Načti ji, uprav a ulož zpátky.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: save-layer
+          marks:
+          - 1 PLAY tap
+          - 2 SAVE hold @596,522
+          - 2 W2 press
+          - 4 SAVE hold @640,522
+          - 4 W6 press
+          lit:
+            W2: green
+            W6: green
+      right:
+      - steps:
+        - tap: Pomocí [btn:PLAY] **zastav přehrávání**.
+        - hold: Použij [btn:SAVE] + [w:2]. Sekce B je teď tvoje pracovní smyčka.
+        - press: 'Uprav, co chceš: bicí, basu, zvuky, efekty nebo tempo.'
+        - hold: Použij [btn:SAVE] + [w:6] a do tří sekund znovu stiskni [w:6]. Sekce B je přepsaná.
+  - h3: Přepínání smyček při hraní
+  - p: Během přehrávání přeskočíš do další sekce pomocí [btn:SAVE] + [w:1]–[w:4]. FM-1 počká na konec taktu,
+      takže přepnutí zůstane v rytmu. Takhle skladbu zahraješ **živě**.
+  - tip:
+      title: RYCHLÁ ŘADA SEKCÍ
+      body: 'Drž [btn:SAVE] a ťukni postupně na několik kláves sekcí, třeba [w:1] [w:1] [w:2] [w:3]. Pusť tlačítko.
+        FM-1 bude sekce hrát v tomto pořadí pořád dokola: A A B C A A B C…'
+  - oops:
+      title: NEJDE TO ZMĚNIT?
+      body: Když displej hlásí [scr:STOP THE SONG FIRST], zastav přehrávání pomocí [btn:PLAY]. Některé změny
+        jdou dělat jen při zastavené hudbě.
+- title: Seřaď sekce skladby
+  lead: Pořadí skladby jde nastavit dvěma způsoby. Vyber si, který ti sedí.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          title: 1. ZAHRAJ JI
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: Pomocí [btn:PLAY] spusť hudbu.
+              - hold: Použij [btn:SAVE] + [w:14]. Od dalšího taktu si FM-1 zapisuje, které sekce spouštíš.
+              - hold: Kdykoli přepni sekci pomocí [btn:SAVE] + [w:1]–[w:4].
+              - tap: Stiskni [btn:PLAY] pro zastavení. Skladba je uložená.
+      right:
+      - bigcard:
+          title: 2. SESTAV JI RUČNĚ
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: Stiskni [btn:PLAY] pro zastavení. Vrať se na [scr:TRACKS] ([btn:HOME]) a ťukni na [btn:SAVE].
+                  Otevře se obrazovka SONG.
+              - turn: '[knob:KNOB 4] určuje počet částí skladby, až 16.'
+              - turn: '[knob:KNOB 1] vybírá část. [knob:KNOB 2] vybírá její sekci A–D. [knob:KNOB 3] určuje
+                  počet taktů.'
+              - tap: Pomocí [btn:SAVE] ulož skladbu.
+  - h3: Přehraj skladbu
+  - panel:
+      width: 78%
+      tags: true
+      marks:
+      - 1 SAVE hold
+      - 2 W13 press
+      - 3 PLAY tap
+      lit:
+        W13: yellow
+  - p: Podrž [btn:SAVE] a stiskni [w:13]. Obrazovka přejde do režimu **skladby**. Stiskni [btn:PLAY] a skladba
+      zahraje od začátku do konce! Pomocí [btn:SAVE] + [w:13] se vrátíš do režimu **smyčky**.
+- title: Začneš od nuly
+  lead: Chceš úplně novou, prázdnou smyčku? Tady je postup. Uložené sekce A–D **zůstanou v bezpečí**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          marks:
+          - 1 PLAY tap
+          - 2 GLO tap
+          - 3 SAVE tap
+          - 4 SELECT turn
+          - 5 K4 turn
+      right:
+      - steps:
+        - tap: Pomocí [btn:PLAY] zastav hudbu.
+        - tap: Ťukni na [btn:GLO]. Stačí libovolná stránka, jen potřebujeme opustit TRACKS.
+        - tap: Ťukni na [btn:SAVE]. Otevřou se stránky SAVE.
+        - turn: Otáčej [knob:SELECT], až nahoře na displeji uvidíš [scr:TOOLS].
+        - turn: 'Otoč [knob:KNOB 4] (NEW) o jedno cvaknutí. Displej ukáže [scr:AGAIN: NEW]. Hned otoč **ještě
+            o jedno cvaknutí**.'
+      - p: Hotovo! Máš čtyři prázdné stopy s výchozími zvuky a tempem 90 BPM.
+  - cards:
+    - title: Jen jednu stopu?
+      body: Podrž [btn:REC] dvě sekundy. Vymaže se jen vybraná stopa.
+    - title: Jen jeden zvuk bicích?
+      body: Při zastaveném přehrávání podrž [btn:EDIT] a stiskni klávesu daného zvuku. Zvuk zmizí z celého
+        beatu.
+    - title: Jejda, jiný zvuk!
+      body: Hned použij [btn:EDIT] + [btn:OCT-] a vrátíš poslední změnu.
+  - oops:
+      title: POZOR
+      body: Než začneš od nuly, ulož si oblíbené smyčky do sekcí. Příkaz NEW zachová jen to, co je v A, B,
+        C a D.
+- kicker: ZÁVĚREČNÝ ÚKOL
+  title: Vytvoř celou skladbu
+  lead: Všechno potřebné už umíš. Naplánuj si skladbu a pak ji vytvoř. Tahle stránka je na poznámky tužkou!
+  blocks:
+  - plan:
+    - 'Název skladby:'
+    - - 'Styl:'
+      - 'Tempo:'
+    - 'Sada bicích:'
+    - 'Zvuk basy (1):'
+    - 'Zvuk akordů (2):'
+    - 'Zvuk melodie (3):'
+  - h3: Pořadí skladby (do každého políčka napiš sekci a počet taktů)
+  - slots:
+      count: 8
+      label: taktů
+  - mission:
+      title: Velké finále
+      items:
+      - Vytvoř smyčku pro DROP a ulož ji jako C.
+      - Uber z ní různé stopy nebo zvuky a vytvoř A, B a D.
+      - Seřaď části skladby a ulož ji.
+      - Přehraj ji v režimu skladby od začátku do konce.
+      - Zahraj ji své rodině. A nezapomeň se uklonit!
+  - cert:
+      title: ★ CERTIFIKOVANÝ PRODUCENT ★
+      line: 'Podpis: ______________________ &nbsp;&nbsp; Datum: ____________'

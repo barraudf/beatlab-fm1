@@ -15,12 +15,16 @@ FONTS = [('Fredoka', 'fredoka', 500, 'normal'), ('Fredoka', 'fredoka', 600, 'nor
          ('Poppins', 'poppins', 600, 'normal'), ('Poppins', 'poppins', 700, 'normal')]
 
 
-def font_css():
+def font_css(lang=None):
     out = []
     for fam, stem, w, st in FONTS:
+        # Use a complete Czech typeface for headings and SVG labels. Fredoka's
+        # Latin Extended subset omits Czech glyphs such as č, ř and ů.
+        source_stem = 'poppins' if lang == 'cs' and stem == 'fredoka' else stem
+        source_weight = 400 if source_stem != stem and w == 500 else w
         for sub, rng in (('latin', LATIN), ('latin-ext', LATIN_EXT)):
             out.append(f"@font-face{{font-family:'{fam}';font-weight:{w};font-style:{st};"
-                       f"src:url(../theme/fonts/{stem}-{sub}-{w}-{st}.woff2) format('woff2');unicode-range:{rng}}}")
+                       f"src:url(../theme/fonts/{source_stem}-{sub}-{source_weight}-{st}.woff2) format('woff2');unicode-range:{rng}}}")
     return ''.join(out)
 
 
@@ -88,7 +92,7 @@ def build_html(lang):
     strings, pages = load(lang)
     c = Ctx(strings)
     css = open(os.path.join(ROOT, 'theme', 'style.css'), encoding='utf-8').read()
-    fonts = font_css()
+    fonts = font_css(lang)
     out = [f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{strings["book_title"]}</title>'
            f'<style>{fonts}{css}</style></head><body>']
     for n, pg in enumerate(pages, 1):

@@ -1,0 +1,253 @@
+part: 1
+pages:
+- layout: opener
+  title: Seznam se se svým<br>FM-1
+  sub: Malé hudební studio, které se ti vejde do batohu.
+  learn:
+  - Zapneš přístroj a najdeš všechna tlačítka
+  - Poznáš čtyři barevné stopy
+  - Zjistíš, kdy ťuknout a kdy podržet
+  - Poprvé si zahraješ na bicí a syntezátory
+- title: Seznam se s FM-1
+  lead: Tady jsou všechny ovládací prvky. Nemusíš si je pamatovat hned. Poznáš je jeden po druhém.
+  blocks:
+  - panel:
+      view: labels
+      screen: tracks-26
+      callouts:
+      - - MASTER
+        - Hlasitost
+        - 30
+        - 262
+        - end
+      - - SELECT
+        - Tempo
+        - 30
+        - 310
+        - end
+      - - PRESETS
+        - Zvuky a sady bicích
+        - 30
+        - 380
+        - end
+      - - ALGORITHM
+        - Výběr stopy
+        - 30
+        - 440
+        - end
+      - - OCT-
+        - Oktáva
+        - 30
+        - 500
+        - end
+      - - SCREEN
+        - Displej
+        - 395
+        - 225
+        - middle
+      - - K4
+        - 4 ovladače
+        - 975
+        - 290
+        - start
+      - - GLO
+        - Tlačítka
+        - 975
+        - 400
+        - start
+      - - REC
+        - REC + PLAY
+        - 975
+        - 473
+        - start
+      - - B11
+        - Černé klávesy
+        - 975
+        - 585
+        - start
+      - - W16
+        - Bílé klávesy
+        - 975
+        - 668
+        - start
+  - cols:
+      left:
+      - h3: Otočné ovladače
+      - text: '[knob:MASTER] nastavuje **hlasitost**. [knob:ALGORITHM] vybírá **stopu**, na kterou hraješ.
+          [knob:PRESETS] vybírá **zvuk**. [knob:SELECT] nastavuje **tempo** neboli rychlost.
+
+
+          [knob:KNOB 1] až [knob:KNOB 4] mění čtyři hodnoty ukázané dole na displeji. Jejich funkce se mění
+          podle obrazovky.'
+      right:
+      - h3: Tlačítka
+      - p: '[btn:PLAY] spouští a zastavuje přehrávání. [btn:REC] nahrává. [btn:HOME] tě vrátí na hlavní obrazovku.
+          Další tlačítka otevírají nástroje, které poznáš v příručce.'
+      - h3: Klávesy
+      - p: Klávesy hrají tóny a bicí. A umí toho ještě mnohem víc. Uvidíš.
+- title: Vyznáš se v klávesách?
+  lead: V příručce používáme **čísla kláves**. Bílé jsou zleva doprava 1 až 16. Černé jsou B1 až B11.
+  blocks:
+  - panel:
+      view: keys
+      key_numbers: true
+      key_text: black-numbers
+  - cols:
+      left:
+      - tip:
+          title: NAJDI KLÁVESY POSLEPU
+          body: 'Na stopě bicích nebo při podržení tlačítka vrstvy **klávesy 1, 5, 9 a 13 slabě svítí**. Rozdělují
+            16 bílých kláves do **4 skupin po 4**: 1–4, 5–8, 9–12 a 13–16. Při počítání do čtyř se tak snadno
+            zorientuješ.'
+      right:
+      - oops:
+          title: ŘIĎ SE ČÍSLY V PŘÍRUČCE
+          body: Pod černými klávesami jsou nápisy jako **OP1**, **PIT** a **POLY**. Patří k původnímu softwaru
+            FM-1. **SLOOP** používá klávesy jinak. Stačí sledovat čísla v příručce.
+  - h3: Pomůžou ti samolepky?
+  - p: Chceš-li, nalep nad bílé klávesy malé štítky s čísly 1 až 16. Své nástroje si takhle značí i spousta
+      producentů.
+- title: Zapni FM-1
+  blocks:
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - press: Posuň **vypínač** na zadní straně FM-1 vedle konektoru USB-C.
+        - look: Objeví se plachetnice SLOOP a pak hlavní obrazovka [scr:TRACKS].
+        - turn: Otoč [knob:MASTER] zhruba do poloviny. Tím nastavíš hlasitost.
+        - press: Stiskni pár bílých kláves. Už hraješ!
+      - oops:
+          title: NIC SE NEDĚJE?
+          body: 'Baterie může být vybitá. Připoj nabíječku nebo počítač kabelem USB-C a zkus to znovu.
+
+
+            Nic neslyšíš? Přidej hlasitost ovladačem MASTER. Pokud máš zapojená sluchátka, zvuk uslyšíš v nich.'
+      right:
+      - panel:
+          marks:
+          - 2 SCREEN look @395,226
+          - 3 MASTER turn
+          view: top
+          screen: logo
+      - tip:
+          title: PAMATUJE SI TVOU HUDBU
+          body: Když přestaneš hrát, FM-1 za pár sekund hudbu sám uloží. Po vypnutí a zapnutí na tebe počká.
+- title: Čtyři stopy
+  lead: FM-1 je jako kapela se **čtyřmi hráči**. Každý hráč má vlastní **stopu** a barvu.
+  blocks:
+  - tracks:
+    - name: MODRÁ
+      kind: syntezátor
+      hint: skvělý na basy
+    - name: ZELENÁ
+      kind: syntezátor
+      hint: skvělý na akordy
+    - name: ŽLUTÁ
+      kind: syntezátor
+      hint: skvělý na melodie
+    - name: ORANŽOVÁ
+      kind: bicí!
+      hint: 16 zvuků bicích
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: tracks-26
+          width: 66mm
+          caption: Na obrazovce TRACKS má každá stopa svůj řádek. Zvýrazněný řádek ukazuje, na kterou právě
+            hraješ.
+      right:
+      - steps:
+        - turn: Vyber stopu ovladačem [knob:ALGORITHM]. Displej se zbarví podle ní.
+        - press: Zahraj na klávesy. Slyšíš zvuk **vybrané** stopy.
+        - turn: Otočením [knob:PRESETS] změníš zvuk stopy. Zvuků je přes 150!
+      - panel:
+          marks:
+          - 1 ALGORITHM turn
+          - 3 PRESETS turn
+          view: top
+          screen: tracks-26
+  - note: Snímky obrazovek v příručce pocházejí od tvůrců SLOOP. Na tvém přístroji může být novější číslo verze
+      nebo se může vzhled trochu lišit.
+- title: 'Hlavní trik: ťukni, nebo podrž'
+  lead: Každé tlačítko má **dvě funkce** podle toho, jak ho stiskneš.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          colour: tap
+          title: ŤUKNI
+          body: 'Krátce stiskni a pusť.
+
+
+            Otevřeš **stránku nastavení**. Dalším ťuknutím přejdeš na následující stránku.
+
+
+            [btn:HOME] tě vrátí zpátky.'
+      right:
+      - bigcard:
+          colour: hold
+          title: PODRŽ
+          body: 'Nech tlačítko stisknuté.
+
+
+            Klávesy a ovladače dočasně dostanou **nové funkce**. Tomu se říká **vrstva**. Jakmile tlačítko
+            pustíš, vše se vrátí do normálu.'
+  - h3: Vyzkoušej vrstvu mixu
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          marks:
+          - 1 GLO hold
+          - 2 W4 press
+          - 3 W4 press @240,782
+          screen: mix-layer
+      right:
+      - steps:
+        - hold: '[btn:GLO]. Na displeji uvidíš 16 políček, jedno pro každou bílou klávesu.'
+        - press: Při podržení stiskni [w:4]. Oranžové políčko **MUTE 4** zhasne a bicí ztichnou.
+        - press: Stiskni [w:4] znovu. Políčko se rozsvítí oranžově a bicí se vrátí.
+        - say: Pusť [btn:GLO]. Vše je zase jako předtím.
+      - tip:
+          title: ZAMKNI VRSTVU
+          body: Potřebuješ obě ruce? Podrž tlačítko vrstvy a **ťukni** na [btn:HOME]. Vrstva zůstane otevřená
+            a na displeji uvidíš [scr:LOCK]. Dalším ťuknutím na [btn:HOME] ji odemkneš.
+- title: První hraní
+  lead: Nejdřív si jen tak zahraj a prozkoumej, jaké zvuky FM-1 nabízí.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: Stopa bicích
+      - steps:
+        - turn: '[knob:ALGORITHM] na oranžovou stopu **4**.'
+        - press: Každá bílá klávesa hraje jiný zvuk bicích. [w:1] je kopák, [w:3] virbl a [w:5] hi-hat.
+        - turn: '[knob:PRESETS] vybírá **sadu bicích**. Zkus [scr:808], [scr:TECHNO], [scr:JUNGLE] nebo [scr:DUBSTEP].'
+      - h3: Syntezátory
+      - steps:
+          start: 4
+          items:
+          - turn: '[knob:ALGORITHM] na stopu **1**, **2** nebo **3**.'
+          - turn: '[knob:PRESETS] vybírá basy, piana, plochy, sólové zvuky, zvonky i podivné ruchy…'
+          - tap: '[btn:OCT-] a [btn:OCT+] posouvají klávesy o oktávu dolů a nahoru. Ťuknutím na obě najednou
+              se vrátíš doprostřed.'
+      right:
+      - panel:
+          marks:
+          - 1 ALGORITHM turn
+          - 2 W1 press
+          - 3 PRESETS turn
+          - 6 OCT+ tap
+          screen: tracks-26
+      - tip:
+          title: TRIK S PODRŽENÍM
+          body: Na stopě bicích drž [btn:OCT-] a zahraj **tichý** úder. S podrženým [btn:OCT+] zahraješ **silný**
+            úder.
+  - mission:
+      title: Průzkumník zvuků
+      items:
+      - 'Najdi tři sady bicích, které se ti líbí, a napiš je sem: ______________________'
+      - Najdi basu, která rozvibruje reproduktor.
+      - 'Najdi nejpodivnější zvuk v FM-1. Nápověda: zkus SCRATCH, ROBOT nebo RISER.'

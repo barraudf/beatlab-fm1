@@ -1,0 +1,29 @@
+book_title: BEAT LAB
+part_word: ČÁST
+parts:
+  1: ČÁST 1 · SEZNAM SE S FM-1
+  2: ČÁST 2 · BEATY
+  3: ČÁST 3 · ZVUK A EFEKTY
+  4: ČÁST 4 · MELODIE
+  5: ČÁST 5 · SKLADBY
+  6: POMOC!
+learn_title: V TÉTO ČÁSTI SE NAUČÍŠ…
+actions:
+  tap: ŤUKNI
+  press: STISKNI
+  hold: PODRŽ
+  turn: OTOČ
+  look: KOUKNI
+box:
+  tip: TIP
+  oops: JEJDA!
+mission: ÚKOL
+level_up: ZKUS VÍC
+recipe_kicker: RECEPT NA BEAT
+grid_label: ZVUK · VYBER POMOCÍ
+soft: tiše
+tempo: TEMPO
+kit: KIT
+howto: '**Nastavení:** [knob:ALGORITHM] → stopa 4 · [knob:PRESETS] → [scr:{kit}] · na obrazovce [scr:TRACKS]
+  nastav ovladačem [knob:SELECT] tempo **{bpm}** · ťukni na [btn:SEQ] a otevři mřížku · pro každý řádek stiskni
+  černou a pak bílé klávesy · nakonec [btn:PLAY]!'
