@@ -1,0 +1,414 @@
+part: 4
+pages:
+- layout: opener
+  title: Melodie
+  sub: Basy, akordy a melodie. Tady se z beatů stává hudba.
+  learn:
+  - Vybereš zvuky pro basu, akordy a melodii
+  - Nastavíš kouzelné klávesy, aby všechny tóny ladily
+  - Nahraješ basovou linku
+  - Zahraješ plné akordy jedním prstem
+  - Vytvoříš kolísavou basu
+- title: Zvuky syntezátoru
+  lead: 'Stopy 1, 2 a 3 jsou syntezátory. Zkus je použít takhle: **1 = basa**, **2 = akordy**, **3 = melodie**.'
+  blocks:
+  - soundtab:
+      head:
+      - 1 · BASA
+      - 2 · AKORDY
+      - 3 · MELODIE
+      rows:
+      - - Techno
+        - - ACID 303
+          - MONO BASS
+        - - RAVE STAB
+          - DUB CHORD
+        - - FM PLUCK
+          - SUPERSAW
+      - - Dubstep
+        - - WOBBLE
+          - SUB BASS
+        - - DARK STR
+          - ATMOS PAD
+        - - HOOVER
+          - SYNC LEAD
+      - - Drum & bass
+        - - REESE
+          - SUB BASS
+        - - WARM PAD
+          - RHODES
+        - - GLASS BELL
+          - PWM LEAD
+      - - Chill
+        - - 808 BOOM
+          - UP BASS
+        - - RHODES
+          - LOFI KEYS
+        - - LOFI FLUTE
+          - KALIMBA
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - turn: Ovladačem [knob:ALGORITHM] vyber stopu.
+        - turn: 'Otáčej [knob:PRESETS], až uvidíš název zvuku. Zvuky jsou seřazené podle typu: basy, klávesy,
+            varhany, plochy, sólové zvuky, drnknutí a zvonky, krátké zvukové údery a efekty.'
+        - tap: Použij [btn:OCT-] nebo [btn:OCT+], pokud je zvuk moc hluboký nebo vysoký.
+      right:
+      - tip:
+          title: OBLÍBENÉ ZVUKY
+          body: 'Našel jsi zvuk, který se ti líbí? Přidej ho do **oblíbených**, ať je na začátku seznamu. Ťukni
+            na [btn:GLO] a pak na [btn:SAVE]. Otáčej [knob:SELECT], až uvidíš [scr:PRESETS], a otoč [knob:KNOB
+            4] doprava. Hotovo: [scr:FAV ADDED]!'
+  - oops:
+      title: ZVUKY STAB UŽ HRAJÍ AKORDY
+      body: Zvuky označené STAB nebo CHORD, třeba RAVE STAB, už samy zahrají celý akord na jedné klávese. Akordový
+        režim u nich nech vypnutý, jinak by hrálo moc tónů najednou.
+- title: Kouzelné klávesy
+  lead: Některé tóny spolu normálně znějí skvěle a jiné se trochu perou. Nastavíme FM-1 tak, aby **každá bílá
+    klávesa ladila**.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: sel-layer
+          width: 58mm
+          caption: Vrstva KEY se otevře podržením SEL. V SLOOP 2.8 svítí tón C na bílých klávesách 5 a 12.
+      right:
+      - steps:
+        - hold: Podrž [btn:SEL], druhé tlačítko vedle FX.
+        - press: Pořád drž tlačítko a stiskni [w:5]. Na displeji uvidíš [scr:KEY C]. Skladba má teď základní
+            tón C.
+        - turn: Pořád drž a ovladačem [knob:KNOB 2] nastav SCALE na [scr:MIN]. Moll zní temně a tajemně. Skvěle
+            se hodí k elektronické hudbě.
+        - turn: Pořád drž a ovladačem [knob:KNOB 3] nastav KEYS na [scr:WHITE].
+  - panel:
+      width: 80%
+      screen: sel-layer
+      marks:
+      - 1 SEL hold
+      - 2 W5 press
+      - 3 K2 turn
+      - 4 K3 turn
+      lit:
+        W5: green
+  - cols:
+      left:
+      - tip:
+          title: CO SE PRÁVĚ STALO?
+          body: Bílé klávesy teď hrají jen tóny vybrané stupnice. [w:5] je **základní tón**. Melodie na něm
+            rády končí. Černé klávesy jsou potichu.
+      right:
+      - oops:
+          title: UDĚLEJ TO PRO KAŽDOU STOPU
+          body: Zopakuj krok 4 pro stopy 1, 2 a 3. Vždy nejdřív vyber stopu ovladačem [knob:ALGORITHM].
+- title: Nahraješ basovou linku
+  lead: Beat hraje a ty k němu přidáš basu. Jako v opravdové kapele.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: tracks-rec
+          marks:
+          - 1 ALGORITHM turn
+          - 2 PLAY tap
+          - 3 REC tap @829,371
+          - 4 W5 press
+          - 5 REC tap
+      right:
+      - steps:
+        - turn: '[knob:ALGORITHM] nastav na modrou stopu **1**.'
+        - tap: Pomocí [btn:PLAY] spusť beat. Nejdřív si párkrát zahraj nanečisto.
+        - tap: Stiskni [btn:REC] přesně na **první dobu**. Sleduj kontrolku PLAY, bliká na každou dobu.
+        - press: Zahraj basovou linku. Pro dlouhý tón klávesu podrž.
+        - tap: Dalším stisknutím [btn:REC] nahrávání ukončíš.
+      - oops:
+          title: NELÍBÍ SE TI VÝSLEDEK?
+          body: Podrž [btn:EDIT] + [btn:OCT-], vrať změnu a zkus to znovu. Nebo podrž [btn:REC] dvě sekundy
+            a úplně vymaž stopu 1.
+  - h3: Můžeš také zadat tóny do mřížky
+  - p: 'Takhle jdou snáz rychlé, skákavé basové linky:'
+  - steps:
+      small: true
+      items:
+      - press: Zahraj jednou tón, který chceš použít, třeba [w:5].
+      - hold: Podrž [btn:SEQ]. Bílé klávesy jsou zase jednotlivé kroky, stejně jako v mřížce bicích.
+      - press: Stiskni kroky, na kterých má tón zaznít. Pak pusť SEQ.
+      - say: Zahraj jiný tón, znovu podrž SEQ a přidej jeho kroky. A znova!
+- title: Recepty na basové linky
+  lead: 'Zapni **kouzelné klávesy** (KEY C, SCALE MIN a KEYS WHITE). Pak použij mřížku: zahraj klávesu, podrž
+    [btn:SEQ] a stiskni kroky.'
+  blocks:
+  - cols3:
+    - - brec:
+          title: ACID TECHNO
+          colour: orange
+          meta: '[scr:ACID 303] · 130'
+          table:
+            head:
+            - Zahraj
+            - Pak SEQ + kroky
+            rows:
+            - - 5
+              - - 1
+                - 3
+                - 4
+                - 7
+                - 9
+                - 11
+                - 15
+            - - 12
+              - - 6
+                - 14
+            - - 11
+              - - 12
+                - 16
+          after: '**Ať to zabublá:** ťukej na [btn:EDIT], až displej ukáže [scr:FLT]. Při přehrávání otáčej
+            [knob:KNOB 1] (CUT) a [knob:KNOB 2] (RES). Takhle zní acid!'
+    - - brec:
+          title: DUBSTEP
+          colour: violet
+          meta: '[scr:WOBBLE] · 140'
+          intro: 'Kolísavé basy potřebují **dlouhé** tóny, takže tuhle nahraj hraním:'
+          table:
+            head:
+            - Podrž
+            - Po dobu
+            rows:
+            - - 5
+              - 1. a 2. doby
+            - - 3
+              - 3. doby
+            - - 4
+              - 4. doby
+          after: Nejdřív stiskni [btn:OCT-]. Hlubší zvuk má větší váhu. Na další stránce basu rozvlníš do rytmu.
+    - - brec:
+          title: DRUM & BASS
+          colour: blue
+          meta: '[scr:REESE] · 174'
+          intro: 'Dlouhé, vrčivé tóny. Nahraj je hraním, jeden na takt nebo dva:'
+          table:
+            head:
+            - Podrž
+            - Po dobu
+            rows:
+            - - 5
+              - 1 takt
+            - - 3
+              - 1 takt
+            - - 1
+              - 1 takt
+            - - 2
+              - 1 takt
+          after: Tahle linka má čtyři takty. Zastav přehrávání, vyber stopu 1, ťukni na [btn:REC], nastav [knob:KNOB
+            2] na **4** (a [knob:KNOB 3] na [scr:COUNT]). Pak ťukni na [btn:PLAY] a počkej na odpočítání.
+  - tip:
+      title: VYMYSLI VLASTNÍ LINKU
+      body: Začni na základním tónu [w:5]. Tóny basy dávej tam, kde nehraje **kopák**, aby se mohly střídat.
+        Pár dobře umístěných tónů a dlouhé mezery často zní skvěle.
+  - mission:
+      title: Basa
+      items:
+      - Vytvoř acidovou basovou linku a nech ji zabublat.
+      - 'Vymysli vlastní basovou linku a pojmenuj ji: ________________'
+- title: Dílna kolísavých basů
+  lead: Dubstepové kolísání dělá **LFO**. Představ si neviditelnou ruku, která za tebe rychle otáčí ovladačem
+    tam a zpátky. Teď si ji nastavíš.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: lfo2-page
+          marks:
+          - 1 ALGORITHM turn
+          - 2 LFO tap @698,371
+          - 3 K1 turn @528,226
+          - 4 LFO tap @748,371
+          - 5 K1 turn @578,226
+      right:
+      - steps:
+        - turn: Ovladačem [knob:ALGORITHM] vyber basovou stopu se zvukem [scr:WOBBLE].
+        - tap: Ťukej na [btn:LFO], až v horní části displeje uvidíš [scr:LFO].
+        - turn: '[knob:KNOB 1] (RATE) nastavuje rychlost. Pomalu dělá „vů… vů…“, rychle „vuvuvuvu“.'
+        - tap: Ťukni na [btn:LFO] znovu a otevři stránku **LFO 2**.
+        - turn: Ovladačem [knob:KNOB 1] nastav SYNC na [scr:1/8]. Kolísání teď běží do rytmu! Zkus i [scr:1/4],
+            [scr:1/16] a [scr:8T].
+  - cols:
+      left:
+      - tip:
+          title: JAK SILNĚ?
+          body: Ťukni na [btn:LFO] ještě jednou a otevři **LFO DEST**. [knob:KNOB 2] (FLT) určuje, jak moc
+            kolísání otevírá a zavírá filtr. Dej ho naplno, ať to pořádně zavrčí.
+      right:
+      - tip:
+          title: ROZVLNIT JDE KAŽDÝ ZVUK
+          body: Zkus LFO na ploše nebo akordu. Nastav FLT na stránce LFO DEST a LFO pořádně zpomal. Zvuk jako
+            by dýchal.
+  - mission:
+      title: Wobble
+      items:
+      - 'Měň rychlost kolísání: chvíli 1/8, pak 1/16.'
+      - Nech zvuk plochy pomalu dýchat.
+- title: Akordy jedním prstem
+  lead: '**Akord** je několik tónů hraných současně. Obvykle na něj potřebuješ víc prstů. Na FM-1 ti stačí
+    **jeden**.'
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: sel-layer
+          marks:
+          - 1 ALGORITHM turn
+          - 2 SEL hold
+          - 3 K1 turn
+          - 4 W5 press @296,782
+      right:
+      - steps:
+        - turn: Ovladačem [knob:ALGORITHM] vyber zelenou stopu **2**. Vyber zvuk plochy nebo kláves.
+        - hold: '[btn:SEL].'
+        - turn: Ovladačem [knob:KNOB 1] nastav CHORD na [scr:TRIAD]. Pusť SEL.
+        - press: Stiskni [w:5]. Hraje celý akord! Každá bílá klávesa hraje jiný akord a všechny se hodí k vybrané
+            tónině.
+  - h3: Epický sled akordů
+  - p: 'Zahraj tyhle akordy za sebou, každý na jeden takt. Uslyšíš je ve spoustě tanečních skladeb:'
+  - prog:
+    - - 5
+      - c moll
+    - - 10
+      - As dur
+    - - 8
+      - f moll
+    - - 9
+      - g moll
+  - cols:
+      left:
+      - tip:
+          title: DRUHY AKORDŮ
+          body: CHORD nabízí i [scr:7TH] (jemný), [scr:9TH] (zasněný), [scr:SUS4] (vznášivý) a [scr:POWER]
+            (rockový!).
+      right:
+      - tip:
+          title: KOUZLO ČERNÝCH KLÁVES
+          body: 'V akordovém režimu **podrž černou klávesu** a stiskni bílou. Černá klávesa změní akord: [b:1]
+            přepíná dur a moll, [b:2] přidá septimu. Vyzkoušej si to!'
+- title: Akordy do rytmu
+  lead: Epický sled akordů dáme na stopu 2 jako **čtyřtaktovou smyčku**, která pulzuje na každou dobu.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - hold: Na stopě **2** se zapnutými akordy podrž [btn:SEQ] a ovladačem [knob:KNOB 2] nastav DIV na
+            [scr:1/4]. Krok teď trvá celou dobu, takže 16 kroků jsou čtyři takty.
+        - press: Pusť tlačítko a jednou stiskni [w:5] (akord c moll).
+        - hold: Podrž [btn:SEQ] a stiskni kroky [w:1] [w:2] [w:3] [w:4]. Pusť tlačítko.
+        - press: Stiskni [w:10]. Podrž [btn:SEQ] a stiskni kroky [w:5] [w:6] [w:7] [w:8].
+        - press: Stiskni [w:8]. Podrž [btn:SEQ] a stiskni kroky [w:9] [w:10] [w:11] [w:12].
+        - press: Stiskni [w:9]. Podrž [btn:SEQ] a stiskni kroky [w:13] [w:14] [w:15] [w:16].
+        - tap: Stiskni [btn:PLAY]. Pod beatem zazní velké, temné akordy!
+      right:
+      - screen:
+          img: seq-layer
+          width: 58mm
+          caption: Při podrženém SEQ na syntezátorové stopě svítí políčka kroků, které mají tóny.
+      - tip:
+          title: ZAHLAĎ PŘECHODY
+          body: Dvakrát ťukni na [btn:SEL] a otevři **SEL 2**. Ovladačem [knob:KNOB 3] nastav VLEAD na [scr:ON].
+            Přechody mezi akordy budou plynulejší.
+  - cols:
+      left:
+      - oops:
+          title: POMOC, AKORDY JSOU MOC DLOUHÉ NEBO KRÁTKÉ
+          body: Dvakrát ťukni na [btn:SEQ] a otevři **PATTERN**. Ovladač [knob:KNOB 4] (GATE) určuje délku
+            každého tónu.
+      right:
+      - mission:
+          title: Akordy
+          items:
+          - Vytvoř pulzující akordy.
+          - Vyzkoušej si to se zvukem RAVE STAB a vypnutým akordovým režimem.
+          - Změň jeden akord černou klávesou.
+- title: Napiš melodii
+  lead: Melodie je ta část, kterou si lidi pobrukují cestou domů. Použij žlutou stopu 3, zapni **kouzelné klávesy**
+    a **vypni** akordový režim.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: První chytlavá melodie
+      - p: 'Použij mřížku: zahraj tón, podrž [btn:SEQ] a stiskni kroky.'
+      - notetable:
+          style: wide
+          head:
+          - Zahraj
+          - Pak SEQ + kroky
+          rows:
+          - - 12
+            - - 1
+              - 4
+          - - 11
+            - - 3
+          - - 9
+            - - 7
+              - 11
+          - - 10
+            - - 9
+          - - 7
+            - - 12
+          - - 8
+            - - 15
+      - p: Dobře zní se zvuky [scr:GLASS BELL], [scr:FM PLUCK] nebo [scr:KALIMBA] a trochou ozvěny (DLY na
+          stránce FX).
+      right:
+      - h3: Arpeggiátor
+      - p: '**Arpeggiátor** hraje tóny akordu jeden po druhém: da-da-da-da-da. Hned to zní jako trance!'
+      - steps:
+          small: true
+          items:
+          - tap: Ťukni na [btn:ARP]. Otevře se stránka ARP.
+          - turn: Ovladačem [knob:KNOB 1] nastav MODE na [scr:UP]. Ovladačem [knob:KNOB 2] nastav RATE na [scr:1/16].
+              Ovladačem [knob:KNOB 3] nastav OCT na **2**.
+          - press: Podrž akord, nebo jen jednu klávesu, pokud máš zapnutý akordový režim. Da-da-da-da!
+      - tip:
+          title: RUCE VOLNÉ
+          body: Ťukni na [btn:ARP] znovu a otevři ARP 2. Ovladačem [knob:KNOB 3] nastav HOLD na [scr:ON]. Arpeggio
+            bude pokračovat, i když klávesy pustíš. Zkus do toho hrát s beatem!
+  - tip:
+      title: TIPY PRO MELODII
+      body: Použij pár tónů a nápady opakuj. Když skončíš na základním tónu [w:5] nebo [w:12], melodie působí
+        dokončeně. Zkus občas převzít rytmus bicích. Melodie a beat pak do sebe zapadnou.
+- title: Zvuková dílna
+  lead: Každý zvuk můžeš proměnit v nový. Na syntezátorové stopě zkus tyhle stránky. Otáčej ovladači, zatímco
+    zní tón, a **poslouchej**.
+  blocks:
+  - cards:
+    - title: '[btn:EDIT] · jak vzniká zvuk'
+      body: Ťukni jednou pro stránku 1 a dvakrát pro stránku 2. Osm ovladačů tu nastavuje samotný zvuk a u
+        každého typu dělají něco jiného. Zkus s nimi otáčet!
+    - title: '[btn:ENV] · tvar tónu'
+      body: '[knob:KNOB 1] (ATTACK) nastaví, jestli tón nastoupí hned, nebo pomalu zesílí. [knob:KNOB 4] (RELEASE)
+        určuje, jak dlouho zní po puštění klávesy. Krátce pro drnknutí, dlouze pro snový zvuk.'
+    - title: '[btn:LFO] · pohyb zvuku'
+      body: Tohle je ovladač kolísání z basové dílny. Na stránce LFO DEST ho nasměruj na PIT (výšku tónu) a
+        získáš sirénu.
+    - title: '[btn:FX] · efekty'
+      body: DST přidává zkreslení, DLY ozvěnu a REV prostor. Na dalších stránkách najdeš FILTER, SLICER a INSERT.
+  - oops:
+      title: ROZBIL JSEM ZVUK
+      body: Zkoušel jsi moc ovladačů a zvuk je příšerný? Otoč [knob:PRESETS] o jedno cvaknutí a zase zpátky.
+        Původní zvuk se načte znovu.
+  - tip:
+      title: EFEKT SLICER
+      body: Ťukej na [btn:FX], až otevřeš **SLICER**. Nastav [knob:KNOB 1] na [scr:GATE]. Dlouhá plocha se
+        rozseká do rytmu jako v trancu! Ovladačem [knob:KNOB 2] vybereš jeden ze 16 vzorů.
+  - mission:
+      title: Tvůrce zvuků
+      items:
+      - Předělej piano na zvuk, který piano vůbec nepřipomíná.
+      - Vytvoř zvuk s velmi pomalým náběhem.
+      - Rozsekej plochu do rytmu pomocí SLICER.

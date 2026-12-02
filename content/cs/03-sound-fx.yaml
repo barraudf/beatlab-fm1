@@ -1,0 +1,138 @@
+part: 3
+pages:
+- layout: opener
+  title: Zvuk<br>a efekty
+  sub: Otoč, rozdrť, nech znít ozvěnu nebo přehraj zvuk pozpátku. Najdi si vlastní zvuk.
+  learn:
+  - Použiješ 27 okamžitých efektů během přehrávání
+  - Přejedeš filtrem jako DJ
+  - Přidáš ozvěnu a dozvuk
+  - Ztlumíš stopy, pustíš sólo a uděláš drop
+- title: Okamžité efekty
+  lead: Podrž [btn:FX] a každá klávesa spustí jiný **efekt**. Jakmile ji pustíš, efekt skončí. Tyhle efekty se nenahrávají.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: punch-26
+          width: 60mm
+          caption: Při podržení FX jsou bílé klávesy široká políčka. Černé leží nad nimi.
+      right:
+      - panel:
+          marks:
+          - 1 PLAY tap
+          - 2 FX hold
+          - 3 W7 press
+      - steps:
+          small: true
+          items:
+          - tap: Pomocí [btn:PLAY] spusť beat.
+          - hold: '[btn:FX].'
+          - press: Podrž [w:7] pro **tape stop**. Celá skladba zpomalí a zastaví jako magnetofon.
+  - fxkeys: true
+  - tip:
+      title: ZKUS I ČERNÉ KLÁVESY
+      body: Při podrženém [btn:FX] mají černé klávesy dalších 11 efektů. Zkus [b:1] **kill low** (basy zmizí a vrátí se),
+        [b:4] **rewind** (přetočení), [b:8] **freeze** (zmrazení) nebo [b:11] **fade out** (ztichnutí).
+- title: Ovladače pro DJ
+  lead: Při podrženém [btn:FX] čtyři ovladače mění zvuk celé skladby.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: punch-26
+          marks:
+          - 1 FX hold
+          - 2 K1 turn
+          - 3 K2 turn
+          - 4 K3 turn
+          - 5 K4 turn
+      right:
+      - steps:
+        - hold: 'Podrž [btn:FX] (nebo vrstvu zamkni: podrž [btn:FX] a ťukni na [btn:HOME]).'
+        - turn: '[knob:KNOB 1] **FILTER**. Doleva je zvuk tlumený jako pod vodou, doprava tenký a plechový.
+            Uprostřed je filtr vypnutý. Pomalým otáčením vystupňuješ napětí!'
+        - turn: '[knob:KNOB 2] **DUST**. Zvuk zapraská jako stará gramofonová deska.'
+        - turn: '[knob:KNOB 3] **DUCK**. Syntezátorové stopy pumpují podle kopáku. Jako v technu.'
+        - turn: '[knob:KNOB 4] **TRACK FILTER**. Funguje jako KNOB 1, ale jen na vybrané stopě.'
+  - cols:
+      left:
+      - tip:
+          title: ZÁPLAVA EFEKTŮ
+          body: Podrž [btn:FX] + [btn:OCT-] a všechno zalije **dozvuk**. Kombinace [btn:FX] + [btn:OCT+] přidá
+            obrovskou **ozvěnu**. Zkus to na poslední dobu před dropem.
+      right:
+      - mission:
+          title: DJ
+          items:
+          - Přejeď filtrem zleva do středu během čtyř taktů.
+          - Na konci taktu udělej tape stop.
+          - Potlač basy a vrať je přesně na první dobu.
+- title: Ozvěna a dozvuk
+  lead: 'Dozvuk (reverb) dodá zvuku pocit velké místnosti. Ozvěna (delay) ho opakuje: hej… hej… hej…'
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: fx-page
+          marks:
+          - 1 ALGORITHM turn
+          - 2 FX tap
+          - 3 K3 turn
+          - 4 K4 turn
+      right:
+      - steps:
+        - turn: Ovladačem [knob:ALGORITHM] vyber syntezátorovou stopu (1, 2 nebo 3).
+        - tap: Ťukni na [btn:FX]. Otevře se stránka FX.
+        - turn: '[knob:KNOB 3] **DLY** přidává ozvěnu.'
+        - turn: '[knob:KNOB 4] **REV** přidává dozvuk.'
+      - p: '[knob:KNOB 1] (DST) přidává drsné **zkreslení**. [knob:KNOB 2] (CHO) přidává chorus, který zvuk
+          rozšíří a rozechvěje.'
+  - tip:
+      title: DALŠÍ STRÁNKY FX
+      body: Opakovaným ťuknutím na [btn:FX] prolistuješ **FILTER**, **SLICER** (rozseká zvuk do rytmu), **INSERT**
+        (fuzz, crush, phaser…) a nastavení ozvěny a dozvuku. Otoč [knob:SELECT], když chceš o stránku zpátky.
+  - oops:
+      title: BICÍ MAJÍ EFEKTY JINDE
+      body: Dozvuk bicích najdeš v jejich mřížce. Na stopě 4 ťukej na [btn:SEQ], až se dostaneš na stránku
+        **sady bicích**. [knob:KNOB 3] nastavuje jejich dozvuk.
+- title: Mix a DROP
+  lead: Podrž [btn:GLO] a otevřeš **mix**. DJové a producenti oživují skladbu vypínáním a zapínáním stop.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: mix-layer
+          width: 60mm
+          caption: Ve vrstvě MIX horní řada ztlumuje stopy a druhá řada je pouští sólově.
+      right:
+      - table:
+          style: mini big
+          rows:
+          - - '[btn:GLO] + [w:1]–[w:4]'
+            - '**Ztlumit** stopu 1–4'
+          - - '[btn:GLO] + [w:5]–[w:8]'
+            - '**Sólo** stopy 1–4 (hraje jen ona)'
+          - - '[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]'
+            - '**Hlasitost** stopy 1–4'
+          - - '[btn:GLO] + [w:9]'
+            - '**Přechod** bicích'
+          - - '[btn:GLO] + [w:16]'
+            - '**Tap** tempo'
+  - h3: Jak udělat DROP
+  - steps:
+    - hold: Podrž [btn:GLO] a ztlum bicí ([w:4]) a basu ([w:1]). Zůstanou jen akordy nebo melodie.
+    - hold: Podrž [btn:FX] a několik taktů pomalu otáčej [knob:KNOB 1] doprava. Napětí roste…
+    - hold: Na poslední dobu podrž [btn:FX] + [btn:OCT-] pro pořádnou dávku dozvuku.
+    - press: Přesně na **první dobu** vrať filtr doprostřed a zapni bicí a basu. **DROP!**
+  - mission:
+      title: Pusť to naplno
+      items:
+      - Udělej drop v techno nebo dubstepovém beatu.
+      - Pusť ho někomu a sleduj, jak zareaguje.

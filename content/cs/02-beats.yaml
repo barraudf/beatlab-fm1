@@ -1,0 +1,540 @@
+part: 2
+pages:
+- layout: opener
+  title: Beaty
+  sub: Bicí jsou srdcem každé skladby. Pojďme si pár rytmů vytvořit.
+  learn:
+  - Poznáš 16 zvuků bicích
+  - Nahraješ beat hraním na klávesy
+  - Poskládáš beat krok za krokem v **rytmické mřížce**
+  - Zkusíš techno, dubstep, drum & bass a Amen break
+  - Opravíš chyby a naučíš se začít znovu
+- title: 16 zvuků bicích
+  lead: 'Na stopě 4 hraje každá bílá klávesa jiný zvuk bicích. Najdi tři hlavní: **kopák**, **virbl** a **hi-hat**.'
+  blocks:
+  - panel:
+      view: keys
+      lit: drums
+      key_numbers: true
+  - drumtable: true
+  - cols:
+      left:
+      - h3: Tři hlavní zvuky
+      - text: '**KICK** ([w:1]) je kopák: BUM. **SNARE** ([w:3]) a **CLAP** ([w:4]) jsou virbl a tlesknutí:
+          PRÁSK. **HAT** ([w:5]) je hi-hat: c-c-c, který drží rytmus.
+
+
+          Z těchto tří zvuků poskládáš skoro každý beat. Stačí je dát na jiná místa.'
+      right:
+      - h3: Sady podle stylu
+      - table:
+          rows:
+          - - Techno
+            - '[scr:TECHNO] [scr:909] [scr:MINIMAL]'
+          - - Dubstep
+            - '[scr:DUBSTEP] [scr:TRAP]'
+          - - Drum & bass
+            - '[scr:JUNGLE] [scr:BOOMBAP]'
+          - - House
+            - '[scr:HOUSE] [scr:D.HOUSE]'
+          - - Ujeté
+            - '[scr:GLITCH] [scr:CHIP] [scr:INDUSTR]'
+- title: Nahraj beat s metronomem
+  lead: Ty hraješ, FM-1 nahrává a potom smyčku přehrává pořád dokola. Nejdřív si nastavíme **odpočítání**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: tracks-26
+          marks:
+          - 1 ALGORITHM turn
+          - 2 SELECT turn
+          - 3 REC tap
+          - 4 K1 turn
+          - 5 K2 turn
+          - 6 K3 turn
+          - 7 PLAY tap
+      right:
+      - steps:
+        - turn: '[knob:ALGORITHM] nastav na stopu **4** (bicí).'
+        - turn: '[knob:SELECT] nastaví tempo. Začni na **100**. Pomalu to jde snáz.'
+        - tap: '[btn:REC]. Na displeji se objeví [scr:REC READY] a kontrolka REC bliká.'
+        - turn: '[knob:KNOB 1] nastav na [scr:TEMPO]. <small>(Zobrazí se jen u nové, prázdné smyčky.)</small>'
+        - turn: '[knob:KNOB 2] nastav na **1** takt.'
+        - turn: '[knob:KNOB 3] nastav na [scr:COUNT].'
+        - tap: '[btn:PLAY]. Uslyšíš čtyři cvaknutí: **4, 3, 2, 1**… a teď začni hrát!'
+        - tap: Až dohraješ, stiskni [btn:REC]. Beat běží dál ve smyčce. [btn:PLAY] ho zastaví.
+  - cols:
+      left:
+      - h3: 'První beat: „bum a prásk“'
+      - text: 'Řekni nahlas: **BUM** a **PRÁSK** a **BUM** a **PRÁSK**.
+
+
+          BUM je kopák [w:1] a PRÁSK je virbl [w:3]. Na každé „a“ přidej hi-hat [w:5].'
+      right:
+      - tip:
+          title: NECH METRONOM CVAKAT
+          body: 'Chceš slyšet metronom i **během nahrávání**? Ťukni na [btn:GLO], otevři stránku GLOBAL a ovladačem
+            [knob:KNOB 3] nastav CLICK na [scr:REC].
+
+
+            FM-1 údery zarovná do rytmu, takže se nemusíš trefit dokonale.'
+- title: Přihraj další zvuky
+  lead: Stiskni [btn:REC], zatímco beat běží. Všechno, co zahraješ, se k němu **přidá**. Tomu se říká **overdub**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - steps:
+        - tap: '[btn:PLAY] spustí beat.'
+        - tap: '[btn:REC]. Nahráváš hned a kontrolka REC svítí.'
+        - press: Přihraj něco dalšího. Třeba tlesknutí na druhou a čtvrtou dobu nebo činel na začátek.
+        - tap: Dalším stisknutím [btn:REC] ukončíš nahrávání. Beat hraje dál.
+      - h3: Bubnové víry!
+      - steps:
+          start: 5
+          items:
+          - hold: Podrž [btn:ARP] a hi-hat [w:5]. Ozve se přesné rytmické **trrrrr**.
+          - turn: Pořád držíš [btn:ARP]? Ovladačem [knob:KNOB 1] zrychlíš nebo zpomalíš opakování.
+      - note: Zopakuj kroky 5 a 6 při nahrávání a vír se nahraje také.
+      right:
+      - panel:
+          screen: tracks-rec
+          marks:
+          - 1 PLAY tap
+          - 2 REC tap @829,371
+          - 5 ARP hold
+          - 5 W5 press
+          - 6 K1 turn
+      - tip:
+          title: TICHÉ A SILNÉ ÚDERY
+          body: Při úderu drž [btn:OCT-] pro tichý úder neboli ghost note. Drž [btn:OCT+] pro SILNÝ úder. Bubeníci
+            střídají tiché a hlasité údery, aby měl beat **groove**.
+  - mission:
+      title: Nahraj to
+      items:
+      - Nahraj „bum a prásk“ při 100 BPM.
+      - Přihraj tlesknutí nebo otevřený hi-hat.
+      - Nahraj hi-hatový vír pomocí ARP.
+- title: Jejda! Jak opravit chybu
+  lead: Chyby při nahrávání dělá každý, i profíci. Takhle je napravíš.
+  blocks:
+  - fixes:
+    - title: VRAŤ POSLEDNÍ ZMĚNU
+      panel:
+        marks:
+        - 1 EDIT hold
+        - 2 OCT- press
+        view: top
+        tags: true
+      body: 'Podrž [btn:EDIT] a stiskni [btn:OCT-]. Poslední změna zmizí.<br>Rozmyslel sis to? Podrž [btn:EDIT]
+        a stiskni [btn:OCT+], aby se změna **obnovila**.
+
+
+        *Vrátit jde jen **jeden** krok, takže to udělej hned.*'
+    - title: SMAŽ JEDEN ZVUK BICÍCH
+      panel:
+        marks:
+        - 1 EDIT hold
+        - 2 W5 press @382,600
+        tags: true
+      body: 'Podrž [btn:EDIT] a stiskni klávesu bicích, které chceš smazat. Tady hi-hat [w:5].
+
+
+        **Při zastaveném přehrávání:** zvuk zmizí z celého beatu.<br>**Při přehrávání:** maže se jen tak dlouho,
+        jak klávesu držíš. Jako gumou!'
+  - cols:
+      left:
+      - oops:
+          title: ZAČNI TUTO STOPU ZNOVU
+          body: 'Podrž [btn:REC] asi dvě sekundy. Na displeji se plní kruh. Až se naplní, vybraná stopa se
+            **smaže**. Když pustíš dřív, nic se nestane.
+
+
+            Rozmyslel sis to? Vrácením změny dostaneš stopu zpátky.'
+      right:
+      - oops:
+          title: ZAČNI ÚPLNĚ ZNOVU
+          body: Chceš úplně prázdnou smyčku? Najdeš ji na stránce **Začni od nuly** v části 5. Uložené skladby
+            zůstanou.
+- title: Rytmická mřížka
+  lead: Nahrávání je zábava. V **rytmické mřížce** ale sestavíš beat přesně podle plánu. Jeden takt má **16
+    kroků**, jeden pro každou bílou klávesu.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: drums-grid
+          width: 62mm
+          caption: V mřížce DRUMS představuje každý řádek jeden zvuk bicích a každý sloupec jeden krok.
+      right:
+      - steps:
+        - turn: '[knob:ALGORITHM] nastav na stopu **4**.'
+        - tap: '[btn:SEQ] otevře mřížku. Vidíš místo ní pady? Ťukej na [btn:SEQ], dokud se neobjeví mřížka.'
+        - press: '**Černou klávesou** vybereš zvuk. [b:1] vybere kopák. Jeho název ukazuje ovladač [scr:SOUND]
+            na displeji.'
+        - press: Každá **bílá klávesa** je teď jeden krok. Stiskni [w:1] a přidáš kopák na první krok. Dalším
+            stisknutím ho odebereš. Svítící klávesy označují kroky, které hrají.
+        - tap: Stiskni [btn:PLAY] a poslechni si beat. Kroky můžeš přidávat i během přehrávání.
+  - panel:
+      screen: drums-grid
+      width: 86%
+      marks:
+      - 1 ALGORITHM turn
+      - 2 SEQ tap
+      - 3 B1 press
+      - 4 W1 press
+      - 4 W5 press
+      - 4 W9 press
+      - 4 W13 press
+      - 5 PLAY tap
+      lit:
+        W1: orange
+        W5: orange
+        W9: orange
+        W13: orange
+      caption: Čtyři kopáky na krocích 1, 5, 9 a 13. Tak začíná skoro každá taneční skladba!
+- title: Výběr bicích černými klávesami
+  lead: V rytmické mřížce černé klávesy vybírají zvuk bicích **potichu**. Tady je jejich přehled.
+  blocks:
+  - panel:
+      view: keys
+      key_text: black-numbers
+      black_labels: grid
+      lit: grid
+  - cols:
+      left:
+      - h3: Dvojice
+      - p: Některé černé klávesy mají **dva** zvuky. Prvním stiskem vybereš první, dalším druhý.
+      - p: '[b:1] KICK ↔ KICK 2 · [b:2] SNARE ↔ SNARE 2<br>[b:5] HAT ↔ PEDAL HAT · [b:7] LOW TOM ↔ HI TOM<br>[b:10]
+          SHAKER ↔ CONGA'
+      right:
+      - oops:
+          title: VŽDY KOUKNI NA DISPLEJ
+          body: Než stiskneš bílé klávesy, zkontroluj [scr:SOUND]. Když vidíš [scr:KICK 2] a chceš [scr:KICK],
+            stiskni černou klávesu znovu.
+  - h3: Jak číst recepty na beaty
+  - p: Na dalších stránkách jsou recepty na beaty. Každý řádek patří jednomu zvuku bicích. Barevná políčka
+      jsou kroky, které zapneš. Číslo v políčku ukazuje bílou klávesu, kterou stiskneš.
+  - grid:
+    - - KICK
+      - - 1
+        - 5
+        - 9
+        - 13
+  - p: 'Tento řádek říká: stiskni [b:1], vyber KICK a pak stiskni [w:1] [w:5] [w:9] [w:13]. **Světlé** políčko
+      značí **tichý** úder. Postup je na stránce Amen breaku.'
+- layout: recipe
+  title: TECHNO
+  sub: Kopák na každou dobu. Ani na chvíli nepřestane.
+  bpm: 130
+  kit: TECHNO
+  rows:
+  - - KICK
+    - - 1
+      - 5
+      - 9
+      - 13
+  - - CLAP
+    - - 5
+      - 13
+  - - OPEN HAT
+    - - 3
+      - 7
+      - 11
+      - 15
+  - - RIM
+    - - 4
+      - 11
+      - 14
+  vibe: 'Techno stojí na kopáku, který hraje na každou dobu: **BUM BUM BUM BUM**. Otevřený hi-hat mezi dobami
+    přidá **bum-C bum-C**.'
+  level_up: Přidej **SHAKER** ([b:10]) na všechny kroky 1 až 16. Až přidáš basu nebo akordy (část 4), podrž
+    [btn:FX] a otoč [knob:KNOB 3] (DUCK). Syntezátory začnou pumpovat s kopákem jako v klubu.
+  mission:
+    title: Techno
+    items:
+    - Zadej kroky podle receptu a stiskni PLAY.
+    - Zkus sady 909 a MINIMAL. Která má větší říz?
+    - Přesouvej RIM na jiné kroky, dokud rytmus nezačne pěkně poskakovat.
+- layout: recipe
+  title: DUBSTEP
+  sub: Poloviční rytmus. Pomalý a pořádně těžký.
+  bpm: 140
+  kit: DUBSTEP
+  rows:
+  - - KICK
+    - - 1
+      - 11
+  - - SNARE
+    - - 9
+  - - HAT
+    - - 1
+      - 3
+      - 5
+      - 7
+      - 9
+      - 11
+      - 13
+      - 15
+  - - OPEN HAT
+    - - 16
+  vibe: Dubstep je rychlý (140 BPM), ale **působí** pomalu. Virbl totiž udeří jen jednou za takt, přesně uprostřed
+    na kroku 9. Ve zbylém prostoru může pořádně zahřmít kolísavá basa (část 4).
+  level_up: Přidej druhý kopák na krok **8** nebo **12**, ať beat víc poskakuje. Na krok 9 přidej také CLAP
+    ([b:4]). Virbl a tlesknutí dohromady udělají mnohem větší PRÁSK.
+  mission:
+    title: Dubstep
+    items:
+    - Zadej kroky podle receptu.
+    - Zkus stejný rytmus se sadou TRAP.
+    - Nahraj vír hi-hatu pomocí ARP na kroky 13 až 16.
+- layout: recipe
+  title: DRUM & BASS
+  sub: Two-step. Rychlý a svižný.
+  bpm: 174
+  kit: JUNGLE
+  rows:
+  - - KICK
+    - - 1
+      - 11
+  - - SNARE
+    - - 5
+      - 13
+  - - HAT
+    - - 1
+      - 3
+      - 5
+      - 7
+      - 9
+      - 11
+      - 13
+      - 15
+  - - SHAKER
+    - - 2
+      - 4
+      - 6
+      - 8
+      - 10
+      - 12
+      - 14
+      - 16
+  vibe: 'Drum & bass uhání kolem **174 BPM**. Kopák a virbl kolem sebe tančí: **BUM – PRÁSK – – BUM – PRÁSK**.
+    Tomuto rytmu se říká **two-step**.'
+  level_up: 'Přidej trochu swingu: na obrazovce [scr:TRACKS] otoč [knob:KNOB 1] (swing) asi na **20 %**. Hi-hat
+    se rytmicky zhoupne. Pak zkus RIDE ([b:9]) místo HAT.'
+  mission:
+    title: DnB
+    items:
+    - Zadej two-step při 174 BPM.
+    - Zpomal na 140 a pak zrychli na 180. Kde to zní nejlíp?
+    - Přidej tichý kopák na krok 14.
+- class: rec
+  blocks:
+  - recipe_head:
+      kicker: RECEPT NA BEAT · LEGENDA
+      title: AMEN BREAK
+      sub: Nejslavnější rytmus bicích v historii, v naší verzi.
+      bpm: 170
+      kit: JUNGLE
+  - lead: V roce 1969 zahrál bubeník Gregory Coleman šestisekundové sólo. O desítky let později ho producenti
+      rozstříhali a pomohlo jim vytvořit **jungle** a **drum & bass**. Tady je verze, kterou si můžeš naklikat.
+  - grid:
+    - - KICK
+      - - 1
+        - 3
+        - 11
+        - 12
+    - - SNARE
+      - - 5
+        - 8
+        - 10
+        - 13
+        - 16
+      - - 8
+        - 10
+        - 16
+    - - RIDE
+      - - 1
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+        - 13
+        - 15
+    - - CRASH
+      - - 1
+  - keylist:
+    - - KICK
+      - - 1
+        - 3
+        - 11
+        - 12
+    - - SNARE
+      - - 5
+        - 8
+        - 10
+        - 13
+        - 16
+      - - 8
+        - 10
+        - 16
+    - - RIDE
+      - - 1
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+        - 13
+        - 15
+    - - CRASH
+      - - 1
+  - cols:
+      ratio: w55
+      left:
+      - h3: Jak na tiché údery virblu
+      - p: 'Světlé údery virblu (8, 10, 16) jsou **ghost notes**, tedy jemná ťuknutí. V mřížce postupuj takhle:'
+      - steps:
+          small: true
+          items:
+          - turn: '[knob:KNOB 1] nastav na [scr:SNARE].'
+          - turn: '[knob:KNOB 2] nastav na krok **8**.'
+          - turn: '[knob:KNOB 4] (LEVEL) nastav na [scr:SOFT] nebo [scr:GHOST].'
+          - say: Totéž udělej s kroky 10 a 16.
+      right:
+      - panel:
+          marks:
+          - 1 K1 turn
+          - 2 K2 turn
+          - 3 K4 turn
+          view: top
+          screen: live-grid
+      - tip:
+          title: ROZTÁHNI BEAT NA DVA TAKTY
+          body: Podrž [btn:EDIT] a otoč [knob:KNOB 2] o cvaknutí doprava. Beat se zkopíruje na 32 kroků. V
+            mřížce ťukni na [btn:OCT+] a zobrazíš kroky 17–32. Vyber KICK ([b:1]) a vypni ho klávesou [w:12].
+            Pak vyber SNARE ([b:2]) a stiskni [w:13] (vypnout) a [w:15] (zapnout). Teď se beat neopakuje úplně
+            stejně.
+- class: rec
+  kicker: DALŠÍ RECEPTY
+  title: Bonusové beaty
+  lead: Stejný postup, jiné styly. Vyber sadu, nastav tempo a zadej kroky.
+  blocks:
+  - minirec:
+      title: HOUSE
+      bpm: 124
+      kit: HOUSE
+      rows:
+      - - KICK
+        - - 1
+          - 5
+          - 9
+          - 13
+      - - CLAP
+        - - 5
+          - 13
+      - - OPEN HAT
+        - - 3
+          - 7
+          - 11
+          - 15
+      - - SHAKER
+        - - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+  - minirec:
+      title: TRAP
+      bpm: 140
+      kit: TRAP
+      rows:
+      - - KICK
+        - - 1
+          - 7
+          - 11
+      - - CLAP
+        - - 9
+      - - HAT
+        - - 1
+          - 3
+          - 5
+          - 7
+          - 9
+          - 11
+          - 13
+          - 14
+          - 15
+          - 16
+      note: V trapu jsou důležité víry hi-hatu. Nahraj vír ([btn:ARP] + [w:5]) přes kroky 13–16.
+  - minirec:
+      title: BREAKBEAT
+      bpm: 132
+      kit: BOOMBAP
+      rows:
+      - - KICK
+        - - 1
+          - 8
+          - 11
+      - - SNARE
+        - - 5
+          - 13
+      - - HAT
+        - - 1
+          - 3
+          - 5
+          - 7
+          - 9
+          - 11
+          - 13
+          - 15
+      - - OPEN HAT
+        - - 16
+- title: Jak rozhýbat beat
+  lead: Beat už hraje. Teď mu dej **groove**.
+  blocks:
+  - cards:
+    - title: Tempo
+      body: Na obrazovce [scr:TRACKS] otoč [knob:SELECT]. Nebo podrž [btn:GLO] a čtyřikrát ťukni na [w:16]
+        do rytmu. To je **tap tempo**.
+    - title: Swing
+      body: Na [scr:TRACKS] nastavuje [knob:KNOB 1] swing. Nula hraje rovně jako robot. Přidáním swingu se
+        beat zhoupne. Hip hop ho má rád, techno většinou dává přednost rovnému rytmu.
+    - title: Posuň beat
+      body: Podrž [btn:EDIT] a otoč [knob:KNOB 1]. Všechny údery se posunou o krok dopředu nebo dozadu. Najednou
+        máš úplně jiný beat!
+    - title: Přechody bicích
+      body: Podrž [btn:GLO] + [w:9] a bicí budou hrát **přechod**, dokud držíš. Kombinace [btn:GLO] + [w:10]
+        spustí přechod na celý příští takt.
+    - title: Zdvojnásob délku
+      body: Podrž [btn:EDIT] a otoč [knob:KNOB 2] doprava. Beat se zkopíruje a bude dvakrát delší. Otočením
+        doleva ho zkrátíš na polovinu.
+    - title: Doladění zvuku
+      body: V mřížce ťukej na [btn:SEQ], dokud neuvidíš stránku [scr:SOUND]. Klávesou vyber zvuk bicích. [knob:KNOB
+        2] (TUNE) změní výšku a [knob:KNOB 3] (DECAY) délku doznívání.
+  - tip:
+      title: PŘECHOD, KTERÝ HRAJE JEN NA POVEL
+      body: Chceš vír virblu jen na požádání? Podrž [btn:SEQ] a klávesu kroku. Ťukej na [btn:OCT+], až uvidíš
+        malé [scr:F]. Krok je teď **FILL ONLY**. Zahraje se jen při podržení [btn:GLO] + [w:9]. Takhle to dělají
+        profíci!
+  - mission:
+      title: Groove
+      items:
+      - Udělej beat při 90 BPM se spoustou swingu.
+      - Pomocí EDIT + KNOB 1 posuň beat a poslechni si, jestli zní líp.
+      - Podlaď kopák, až pořádně zaburácí.
