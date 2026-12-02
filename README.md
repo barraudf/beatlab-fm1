@@ -19,7 +19,7 @@ Written for **SLOOP 2.8.5**. See [`SLOOP_VERSION`](SLOOP_VERSION).
 PDFs for all languages are attached to the [latest release](../../releases/latest):
 
 - **English (`en`)** — `beatlab-en.pdf`
-- **Čeština (`cs`)** — `beatlab-cs.pdf`
+- **Čeština (`cs`)** — `beatlab-cs.pdf` (translated by [@youngfirestarter](https://github.com/youngfirestarter))
 - **Dansk (`da`)** — `beatlab-da.pdf` (translated by [@jsmpereira](https://github.com/jsmpereira))
 - **Português do Brasil (`pt-BR`)** — `beatlab-pt-BR.pdf` (translated by [@itsmegrave](https://github.com/itsmegrave))
 
